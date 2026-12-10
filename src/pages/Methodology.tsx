@@ -5,6 +5,9 @@ const SOURCES = [
   { label: 'National Bureau of Statistics — Microdata Catalogue', href: 'https://microdata.nigerianstat.gov.ng/index.php/catalog', note: 'Official statistical studies, metadata and report downloads.' },
   { label: 'Budget Office of the Federation — 2026 Budget Implementation Reports', href: 'https://budgetoffice.gov.ng/index.php/resources/internal-resources/reports/quarterly-budget-implementation/2026-budget-implementation-reports', note: 'Federal quarterly budget implementation documents.' },
   { label: 'Integrated Data Sharing Portal', href: 'https://www.nigeriadata.gov.ng/', note: 'A multi-MDA catalogue; dataset access and reuse conditions vary.' },
+  { label: 'Nigeria Health Facility Registry — API documentation', href: 'https://hfr.fmohconnect.gov.ng/developers', note: 'Read-only JSON/FHIR interfaces; API key approval is required.' },
+  { label: 'Federal Ministry of Health — MSDAT', href: 'https://fmohconnect.gov.ng/msdat/', note: 'Multi-source health indicator dashboard; data source and method vary by measure.' },
+  { label: 'Federal Ministry of Health — NHMIS annual reports', href: 'https://fmohconnect.gov.ng/nhmis-annual-reports/', note: 'Routine health information reports and reporting framework.' },
   { label: 'Nigeria SDG Data Portal', href: 'https://sdgs-nigeria.github.io/', note: 'National SDG indicator bundle with its own stated update date.' },
   { label: 'UN Global SDG Indicators Database', href: 'https://unstats.un.org/sdgs/indicators/en/', note: 'Global series and indicator metadata for cross-checking.' },
 ];
