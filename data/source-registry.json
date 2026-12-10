@@ -854,7 +854,8 @@
     "sectors": [
       "public-finance",
       "employment",
-      "governance"
+      "governance",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "Primarily national macroeconomic and financial series; geographic granularity varies by series",
@@ -984,7 +985,8 @@
     "sectors": [
       "public-finance",
       "employment",
-      "governance"
+      "governance",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "National macroeconomic indicators and international aggregates",
@@ -1120,7 +1122,8 @@
     "sectors": [
       "public-finance",
       "governance",
-      "employment"
+      "employment",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "National, urban/rural and state profiles where provided in each release",
@@ -1149,7 +1152,8 @@
       "employment",
       "governance",
       "agriculture",
-      "infrastructure"
+      "infrastructure",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "National quarterly national accounts; sectoral and industry breakdowns",
@@ -1448,7 +1452,8 @@
     "sectors": [
       "public-finance",
       "employment",
-      "governance"
+      "governance",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "Nigeria (national macroeconomic aggregates)",
