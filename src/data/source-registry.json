@@ -2694,7 +2694,7 @@
     "kind": "official-data",
     "geographicCoverage": "Nigeria",
     "geoLevel": "national",
-    "dataType": "Official Ministry economic update summarising national GDP and CPI indicators attributed to NBS; report also includes CBN and other publisher data.",
+    "dataType": "Official Ministry economic update summarising the national-accounts GDP estimate and CPI indicators attributed to NBS; report also includes CBN and other publisher data.",
     "updateFrequency": "Ad hoc Ministry update; underlying GDP series quarterly and CPI series monthly.",
     "licence": "Official government publication. Confirm document-specific reuse terms before redistribution.",
     "lastChecked": "2026-12-10",
@@ -2703,8 +2703,9 @@
       "The immediate publisher is the Federal Ministry of Finance; the report attributes GDP and CPI figures to NBS. These are not direct NBS dataset extracts.",
       "GDP is quarterly year-on-year real growth; CPI figures are monthly year-on-year inflation rates. They are different measures and periods.",
       "National aggregates do not establish state, LGA or household-specific conditions.",
-      "The Ministry update is an official summary; primary NBS tables and methodology files were not extracted in this review."
+      "The Ministry update is an official summary; primary NBS tables and methodology files were not extracted in this review.",
+      "GDP growth is an official national-accounts estimate, not a directly observed count or household welfare measure."
     ],
-    "notes": "Three national observations are transcribed from the Ministry's 7 December 2026 update: Q3 2026 real GDP growth 4.99% y/y; October 2026 headline inflation 14.06% y/y; October 2026 food inflation 19.13% y/y. Attribute to the Ministry report, which cites NBS."
+    "notes": "Three national observations are transcribed from the Ministry's 7 December 2026 update: Q3 2026 official national-accounts real GDP growth estimate 4.99% y/y; October 2026 headline inflation 14.06% y/y; October 2026 food inflation 19.13% y/y. Attribute to the Ministry report, which cites NBS."
   }
 ]
