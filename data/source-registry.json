@@ -1159,15 +1159,15 @@
     "updateFrequency": "Quarterly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
     "lastChecked": "2026-12-10",
-    "checkedHow": "NBS Microdata Catalog checked 10 December 2026: Q3 2026 GDP report listed as published 30 November 2026. Federal Ministry of Finance Nigeria Economic Update dated 7 December 2026 reproduces 4.99% real GDP growth for Q3 2026 and attributes it to NBS; original NBS tables were not extracted in this review.",
+    "checkedHow": "NBS Microdata Catalog page checked 10 December 2026 currently lists Q1 2026 as its latest GDP report. A separate Federal Ministry of Finance update dated 7 December 2026 reproduces the NBS Q3 2026 real GDP growth figure of 4.99%; the inspected NBS catalogue page does not yet link the Q3 report.",
     "limitations": [
       "GDP is a national accounts estimate; it does not measure household welfare or local public-service quality.",
       "Retain the GDP base year, current/constant price basis, sector, quarter and year-on-year/quarter-on-quarter definition.",
       "Do not compare series across the 2025 rebasing without checking NBS methodological notes.",
       "A report listing is not proof that every table has been ingested or validated.",
-      "The Q3 2026 report is located in the NBS catalogue but its original PDF/XLSX tables have not yet been extracted and validated in this review."
+      "The inspected NBS Microdata Catalog page currently lists Q1 2026 as the latest GDP report; the Q3 2026 figure is transcribed from the Ministry of Finance update, not a direct NBS file."
     ],
-    "notes": "NBS Q3 2026 GDP report is listed in the official catalogue as published 30 November 2026. The 4.99% Q3 2026 real GDP growth observation in the current snapshot is attributed to the Federal Ministry of Finance's 7 December 2026 economic update, which attributes the figure to NBS; no direct NBS table transcription is claimed."
+    "notes": "The inspected NBS Microdata Catalog currently lists the Q1 2026 GDP report as the latest related report. The Federal Ministry of Finance's 7 December 2026 economic update reports Q3 2026 real GDP growth of 4.99% and attributes it to NBS. That observation is separately attributed to the Ministry; a direct Q3 NBS file has not yet been located in the inspected catalogue."
   },
   {
     "id": "nbs-food-price-watch",
@@ -2658,7 +2658,7 @@
     "id": "cbn-mpc-communique-165-nov-2026",
     "publisher": "Central Bank of Nigeria (CBN) · Monetary Policy Committee",
     "name": "Monetary Policy Communique No.165 — November 2026",
-    "url": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+    "url": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf#page=3",
     "urlStatus": "confirmed",
     "sectors": [
       "public-finance",
@@ -2685,7 +2685,7 @@
     "id": "fmf-economic-update-2026-12-07",
     "publisher": "Federal Ministry of Finance, Nigeria",
     "name": "Nigeria Economic Update — 7 December 2026",
-    "url": "https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf",
+    "url": "https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf#page=8",
     "urlStatus": "confirmed",
     "sectors": [
       "public-finance",
@@ -2705,8 +2705,9 @@
       "This is a Ministry of Finance publication reproducing NBS national accounts; cite the Ministry as the immediate source and identify NBS as the underlying statistical publisher.",
       "National aggregate only; it does not establish state or LGA growth.",
       "4.99% is real GDP growth year-on-year for Q3 2026, not quarter-on-quarter growth or a forecast.",
-      "GDP growth alone does not establish household welfare, job creation or public-service outcomes."
+      "GDP growth alone does not establish household welfare, job creation or public-service outcomes.",
+      "The Ministry's explanations of reform effects and future job or income impacts are publisher interpretations, not independently established causal findings."
     ],
-    "notes": "The 7 December 2026 update reports real GDP growth of 4.99% in Q3 2026, up from 4.43% in Q2 2026, and attributes the figures to NBS. The original NBS Q3 report is listed in the NBS Microdata Catalog as published 30 November 2026."
+    "notes": "The 7 December 2026 update reports real GDP growth of 4.99% in Q3 2026, up from 4.43% in Q2 2026, and attributes the figures to NBS. The inspected NBS Microdata Catalog page still lists Q1 2026 as its latest GDP report; direct NBS Q3 tables were not located there."
   }
 ]
