@@ -282,3 +282,9 @@ button.chip--on, .chip--on { background: var(--g800); color: #fff; border-color:
 .data-table th:first-child, .data-table td:first-child { text-align: left; }
 .data-table tbody th { font-weight: 600; color: var(--g900); }
 .data-table tbody tr:hover { background: var(--g50); }
+
+/* Public methodology reading flow */
+.method-steps, .method-list { display: grid; gap: 12px; padding-left: 22px; }
+.method-steps li, .method-list li { line-height: 1.65; }
+.method-steps li::marker { color: var(--gold-700, #98712d); font-weight: 700; }
+.method-steps strong { color: var(--forest-950, #173c30); }
