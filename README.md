@@ -1,6 +1,6 @@
-# ISEYC Observatory
+# Nigeria Development & Evidence Observatory
 
-The Observatory is the public evidence workspace within ISEYC's civic intelligence infrastructure. It connects published community records with public datasets, source provenance, geography and documented institutional accountability.
+The Nigeria Development & Evidence Observatory (NDEO) is ISEYC's public-interest evidence workspace for examining Nigeria's development, public institutions and communities. It connects published community records with public datasets, source provenance, geography and documented institutional accountability.
 
 It is an early-stage national pilot. It is not a national statistics office, a representative survey, a government service-delivery monitor or a fully integrated national evidence system.
 
@@ -9,7 +9,7 @@ It is an early-stage national pilot. It is not a national statistics office, a r
 | Product | Responsibility |
 |---|---|
 | Civic Mandate Nigeria | Community intake, human review, publication and the system of record for CommunityRecords |
-| Civic Intelligence Observatory | Public evidence catalogue, observations, geographic exploration, source provenance and approved briefs |
+| Nigeria Development & Evidence Observatory | Public evidence catalogue, observations, geographic exploration, source provenance and approved briefs |
 | Civic Brain | Evidence-grounded analysis, related-record discovery, gap identification and draft briefs for human review |
 
 The products share versioned contracts but retain clear data ownership. See [the product operating model](docs/PRODUCT-OPERATING-MODEL-v1.md) and [national source-readiness assessment](docs/NATIONAL-SOURCE-READINESS-2026-11.md).
