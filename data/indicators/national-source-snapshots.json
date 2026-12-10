@@ -2554,7 +2554,8 @@
       "interpretation": "The Ministry's update reports an official national-accounts estimate of real GDP growth of 4.99% in Q3 2026 compared with Q3 2025. This is a national output-growth estimate, not a measure of household income or distribution.",
       "limitations": [
         "The immediate publisher is the Federal Ministry of Finance; it attributes the GDP series to NBS. The primary NBS Q3 2026 tables were not extracted in this review.",
-        "Quarterly year-on-year national growth; it does not establish state or local growth or household welfare."
+        "Quarterly year-on-year national growth; it does not establish state or local growth or household welfare.",
+        "National-accounts estimates may be revised as source data and methods are updated."
       ],
       "sourceId": "fmf-economic-update-2026-12-07",
       "sourceType": "official_source",
