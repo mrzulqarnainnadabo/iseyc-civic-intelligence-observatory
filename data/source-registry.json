@@ -2394,14 +2394,14 @@
     "dataType": "Federal Q2 2026 budget implementation, revenue and expenditure report",
     "updateFrequency": "Quarterly",
     "licence": "Official federal government report; document-specific reuse conditions not separately confirmed.",
-    "lastChecked": "2026-11-12",
-    "checkedHow": "Official Budget Office page reviewed; page lists the 2.1 MB PDF as published 7 November 2026. Both Download and View actions redirected to a login page during this review.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Budget Office Q2 2026 report detail page and quarterly report index reviewed; published 7 November 2026, PDF listed at approximately 2.1 MB. Direct extraction not completed.",
     "limitations": [
       "The PDF could not be accessed through the public Download or View actions during this review.",
       "No numeric observations have been transcribed from this report.",
       "Do not infer federal sector execution from the appropriation alone."
     ],
-    "notes": "Published 7 November 2026; document access currently redirects to a login page."
+    "notes": "Federal Q2 2026 Budget Implementation Report. Public document candidate only; no numeric observations have been transcribed from this report in this review."
   },
   {
     "id": "state-house-2025-extension-dec2026",
