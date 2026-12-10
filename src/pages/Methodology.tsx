@@ -26,6 +26,7 @@ export default function Methodology() {
       <ul className="plain">
         <li><a href="https://microdata.nigerianstat.gov.ng/index.php/catalog" target="_blank" rel="noopener noreferrer">National Bureau of Statistics — Microdata Catalogue</a></li>
         <li><a href="https://budgetoffice.gov.ng/index.php/resources/internal-resources/reports/quarterly-budget-implementation/2026-budget-implementation-reports" target="_blank" rel="noopener noreferrer">Budget Office — Quarterly Budget Implementation Reports</a></li>
+        <li><a href="https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf" target="_blank" rel="noopener noreferrer">Federal Ministry of Finance — Nigeria Economic Update (7 Dec 2026; secondary official summary citing NBS)</a></li>
         <li><a href="https://www.nigeriadata.gov.ng/" target="_blank" rel="noopener noreferrer">Integrated Data Sharing Portal</a></li>
         <li><a href="https://hfr.fmohconnect.gov.ng/developers" target="_blank" rel="noopener noreferrer">Nigeria Health Facility Registry — API documentation (approval required)</a></li>
         <li><a href="https://hfr.fmohconnect.gov.ng/datadownloads" target="_blank" rel="noopener noreferrer">Nigeria Health Facility Registry — data download request (guest form required)</a></li>
