@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
   "title": "National and state evidence snapshots",
-  "description": "Dated, source-attributed transcriptions from official publishers and published fiscal analysis. These are not live feeds; every value retains its reference period, geography, source and limitations.",
-  "checkedAt": "2026-11-12",
+  "description": "Dated, source-attributed transcriptions from official publishers and published fiscal analysis. These are not live feeds; every value retains its reference period, geography, source and limitations. The bundle was structurally and source-link reviewed on 10 December 2026; each observation retains its own reference period and source publication date. This bundle review date does not mean every underlying publisher feed was refreshed on that date.",
+  "checkedAt": "2026-12-10",
   "observations": [
     {
       "id": "who-nga-life-expectancy-male-2023",
@@ -2543,6 +2543,169 @@
         "National average hides state, rural/urban, gender, age and income gaps."
       ],
       "sourceType": "official_source"
+    },
+    {
+      "sourceId": "cbn-mpc-communique-165-nov-2026",
+      "sourceType": "official_source",
+      "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "departments": [
+        "education",
+        "health",
+        "software-technology",
+        "civic"
+      ],
+      "sourceUpdateDate": "2026-11-24",
+      "id": "cbn-headline-inflation-oct-2026",
+      "title": "Headline inflation · year-on-year",
+      "value": 14.06,
+      "unit": "%",
+      "referencePeriod": "October 2026",
+      "measurementType": "NBS headline CPI inflation, year-on-year, reproduced in CBN MPC Communique No.165",
+      "interpretation": "The CBN's 24 November 2026 communiqué reports October headline inflation of 14.06%, down from 14.63% in September 2026.",
+      "limitations": [
+        "Immediate source is the CBN communiqué reproducing NBS CPI data; NBS is the primary statistical publisher.",
+        "National year-on-year rate, not a household-specific cost-of-living measure or a Kaduna/local inflation rate.",
+        "CPI uses a 2024 price base and 2023 weight reference period; do not compare directly with pre-rebasing series without methodology."
+      ]
+    },
+    {
+      "sourceId": "cbn-mpc-communique-165-nov-2026",
+      "sourceType": "official_source",
+      "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "departments": [
+        "education",
+        "health",
+        "software-technology",
+        "civic"
+      ],
+      "sourceUpdateDate": "2026-11-24",
+      "id": "cbn-core-inflation-oct-2026",
+      "title": "Core inflation · year-on-year",
+      "value": 10.78,
+      "unit": "%",
+      "referencePeriod": "October 2026",
+      "measurementType": "NBS core CPI inflation, year-on-year, reproduced in CBN MPC Communique No.165",
+      "interpretation": "The CBN's 24 November 2026 communiqué reports core inflation of 10.78% in October 2026, down from 12.95% in September.",
+      "limitations": [
+        "Immediate source is the CBN communiqué reproducing NBS CPI data; NBS is the primary statistical publisher.",
+        "National aggregate; not a state, LGA or household-specific price measure.",
+        "Core inflation excludes specified volatile components according to the CPI methodology; do not equate it with headline inflation."
+      ]
+    },
+    {
+      "sourceId": "cbn-mpc-communique-165-nov-2026",
+      "sourceType": "official_source",
+      "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "departments": [
+        "education",
+        "health",
+        "software-technology",
+        "civic"
+      ],
+      "sourceUpdateDate": "2026-11-24",
+      "id": "cbn-food-inflation-oct-2026",
+      "title": "Food inflation · year-on-year",
+      "value": 19.13,
+      "unit": "%",
+      "referencePeriod": "October 2026",
+      "measurementType": "NBS food CPI inflation, year-on-year, reproduced in CBN MPC Communique No.165",
+      "interpretation": "The CBN's 24 November 2026 communiqué reports food inflation of 19.13% in October 2026, down from 19.59% in September.",
+      "limitations": [
+        "Immediate source is the CBN communiqué reproducing NBS CPI data; NBS is the primary statistical publisher.",
+        "National food-price aggregate; not a market-specific or household-specific price measure.",
+        "Year-on-year inflation is not the same as month-on-month price movement."
+      ]
+    },
+    {
+      "sourceId": "cbn-mpc-communique-165-nov-2026",
+      "sourceType": "official_source",
+      "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "departments": [
+        "education",
+        "health",
+        "software-technology",
+        "civic"
+      ],
+      "sourceUpdateDate": "2026-11-24",
+      "id": "cbn-composite-pmi-oct-2026",
+      "title": "Composite Purchasing Managers' Index",
+      "value": 53.2,
+      "unit": "index points",
+      "referencePeriod": "October 2026",
+      "measurementType": "CBN composite Purchasing Managers' Index",
+      "interpretation": "The CBN reports that the composite PMI expanded to 53.2 index points in October 2026, compared with 53.0 in September.",
+      "limitations": [
+        "A survey-based business-activity indicator, not a direct GDP growth rate or employment count.",
+        "National aggregate; it does not establish activity in a particular state, LGA or business.",
+        "Interpret the index using its methodology and expansion/contraction threshold; do not treat index points as a percentage."
+      ]
+    },
+    {
+      "sourceId": "cbn-mpc-communique-165-nov-2026",
+      "sourceType": "official_source",
+      "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "departments": [
+        "education",
+        "health",
+        "software-technology",
+        "civic"
+      ],
+      "sourceUpdateDate": "2026-11-24",
+      "id": "cbn-gross-reserves-2026-11-17",
+      "title": "Gross external reserves",
+      "value": 54.02,
+      "unit": "US$ billion",
+      "referencePeriod": "As of 17 November 2026",
+      "measurementType": "CBN-reported gross external reserves stock",
+      "interpretation": "The CBN reports gross external reserves of US$54.02 billion as of 17 November 2026, equivalent to 10.26 months of import cover in the communiqué.",
+      "limitations": [
+        "A dated national reserve stock; not a measure of household foreign-exchange access or private-sector liquidity.",
+        "Do not conflate gross reserves with net reserves or other reserve definitions.",
+        "Import-cover estimates depend on the stated methodology and reference period."
+      ]
+    },
+    {
+      "id": "fmf-real-gdp-growth-q3-2026",
+      "title": "Real GDP growth · year-on-year",
+      "value": 4.99,
+      "unit": "%",
+      "referencePeriod": "Q3 2026",
+      "measurementType": "NBS real GDP growth year-on-year, reproduced in Federal Ministry of Finance Nigeria Economic Update",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "fmf-economic-update-2026-12-07",
+      "sourceType": "official_source",
+      "sourcePublisher": "Federal Ministry of Finance, Nigeria",
+      "sourceUrl": "https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf",
+      "sourceUpdateDate": "2026-12-07",
+      "departments": [
+        "education",
+        "health",
+        "software-technology",
+        "civic"
+      ],
+      "interpretation": "The Ministry of Finance's 7 December 2026 economic update reports Q3 2026 real GDP growth of 4.99% year-on-year, attributing the figure to NBS; it reports 4.43% for Q2 2026.",
+      "limitations": [
+        "Immediate source is the Ministry of Finance economic update; it reproduces NBS national accounts and is not an independent statistical estimate.",
+        "National aggregate; not a state or LGA growth rate.",
+        "4.99% is year-on-year real GDP growth, not quarter-on-quarter growth or a forecast.",
+        "GDP growth alone does not establish household welfare, job creation or public-service outcomes."
+      ]
     }
   ],
   "catalogOnlySources": [
@@ -2551,8 +2714,8 @@
       "publisher": "National Bureau of Statistics (NBS)",
       "title": "Consumer Price Index and inflation reports catalogue",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
-      "status": "catalogue",
-      "note": "The official catalogue lists the September 2026 CPI report, published 15 October 2026, as a downloadable ZIP with PDF and XLSX tables. The report tables have not yet been extracted and validated into observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
+      "status": "partial",
+      "note": "The official NBS catalogue lists the October 2026 CPI report, published 16 November 2026, as a ZIP containing PDF and XLSX tables. CBN Communique No.165 dated 24 November reproduces October headline inflation 14.06%, core 10.78% and food 19.13%; these are separately attributed to CBN in the Observatory. The original NBS workbook/PDF tables have not yet been extracted and validated as direct NBS observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
       "departments": [
         "health",
         "education",
@@ -2888,6 +3051,20 @@
         "health",
         "education"
       ]
+    },
+    {
+      "id": "nbs-gdp-quarterly",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "title": "Gross Domestic Product — quarterly reports and tables",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
+      "status": "partial",
+      "note": "The official NBS catalogue lists the Q3 2026 GDP report, published 30 November 2026. The Federal Ministry of Finance's 7 December 2026 economic update reproduces 4.99% real GDP growth year-on-year and attributes it to NBS; that observation is separately attributed to the Ministry in this Observatory. The original NBS PDF/XLSX tables have not yet been extracted and validated as direct NBS observations.",
+      "departments": [
+        "education",
+        "health",
+        "software-technology",
+        "civic"
+      ]
     }
   ],
   "reconciliationNotes": [
@@ -2982,6 +3159,7 @@
     "A budget allocation is not a release; a release is not expenditure; expenditure is not proof of completed or functional service delivery.",
     "The 2025 and H1 2026 state fiscal comparisons have incomplete state coverage; their denominators are displayed with every observation.",
     "National and multi-state values do not establish conditions in a specific LGA, ward, facility or community.",
-    "BudgIT's H1 2026 total expenditure and education infographics each cover 34 states but do not name the two excluded states on their page; do not assume they match the revenue or health samples."
+    "BudgIT's H1 2026 total expenditure and education infographics each cover 34 states but do not name the two excluded states on their page; do not assume they match the revenue or health samples.",
+    "Bundle structure and source links were reviewed on 10 December 2026; source-specific publication dates and reference periods vary, and this is not a live data feed."
   ]
 }
