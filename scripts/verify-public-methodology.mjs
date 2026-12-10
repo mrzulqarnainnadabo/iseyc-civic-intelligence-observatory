@@ -16,4 +16,5 @@ assert.match(page, /2027-street-mandate\.vercel\.app\/methodology/);
 assert.match(page, /hfr\.fmohconnect\.gov\.ng\/developers/);
 assert.match(page, /fmohconnect\.gov\.ng\/msdat/);
 assert.match(page, /fmohconnect\.gov\.ng\/nhmis-annual-reports/);
+assert.match(page, /nascp\.gov\.ng\/data-and-dashboards/);
 console.log('Public methodology route, content and correction path checks passed.');
