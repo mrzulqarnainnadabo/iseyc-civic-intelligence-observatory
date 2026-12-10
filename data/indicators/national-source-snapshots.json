@@ -2548,7 +2548,7 @@
       "sourceId": "cbn-mpc-communique-165-nov-2026",
       "sourceType": "official_source",
       "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
-      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf#page=3",
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
@@ -2572,7 +2572,7 @@
       "sourceId": "cbn-mpc-communique-165-nov-2026",
       "sourceType": "official_source",
       "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
-      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf#page=3",
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
@@ -2596,7 +2596,7 @@
       "sourceId": "cbn-mpc-communique-165-nov-2026",
       "sourceType": "official_source",
       "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
-      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf#page=3",
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
@@ -2620,7 +2620,7 @@
       "sourceId": "cbn-mpc-communique-165-nov-2026",
       "sourceType": "official_source",
       "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
-      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf#page=3",
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
@@ -2644,7 +2644,7 @@
       "sourceId": "cbn-mpc-communique-165-nov-2026",
       "sourceType": "official_source",
       "sourcePublisher": "Central Bank of Nigeria · Monetary Policy Committee",
-      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf#page=3",
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
@@ -2676,7 +2676,7 @@
       "sourceId": "fmf-economic-update-2026-12-07",
       "sourceType": "official_source",
       "sourcePublisher": "Federal Ministry of Finance, Nigeria",
-      "sourceUrl": "https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf",
+      "sourceUrl": "https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf#page=8",
       "sourceUpdateDate": "2026-12-07",
       "departments": [
         "civic"
@@ -3037,7 +3037,7 @@
       "title": "Gross Domestic Product — quarterly reports and tables",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
       "status": "partial",
-      "note": "The official NBS catalogue lists the Q3 2026 GDP report, published 30 November 2026. The Federal Ministry of Finance's 7 December 2026 economic update reproduces 4.99% real GDP growth year-on-year and attributes it to NBS; that observation is separately attributed to the Ministry in this Observatory. The original NBS PDF/XLSX tables have not yet been extracted and validated as direct NBS observations.",
+      "note": "The inspected NBS Microdata Catalog page currently lists Q1 2026 as the latest GDP report; it does not yet link a Q3 2026 file. The Federal Ministry of Finance's 7 December 2026 update reproduces Q3 2026 real GDP growth of 4.99% and attributes it to NBS; that observation is separately attributed to the Ministry. Direct NBS Q3 PDF/XLSX extraction remains pending.",
       "departments": [
         "civic"
       ]
