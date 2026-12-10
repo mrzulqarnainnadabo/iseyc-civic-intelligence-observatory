@@ -196,8 +196,8 @@
     "id": "open-treasury",
     "publisher": "Office of the Accountant-General of the Federation",
     "name": "Open Treasury Portal",
-    "url": "http://opentreasury.gov.ng",
-    "urlStatus": "documented-not-reconfirmed",
+    "url": "https://opentreasury.gov.ng/",
+    "urlStatus": "confirmed",
     "sectors": [
       "public-finance",
       "governance"
@@ -208,15 +208,15 @@
     "dataType": "Payment and budget-performance reports (daily, monthly, quarterly)",
     "updateFrequency": "Policy launched 9 December 2019 requires daily reports for payments above N10 million (OAGF) and N5 million (MDAs)",
     "licence": "Not confirmed in this research pass. Read the publisher's terms before reuse.",
-    "lastChecked": null,
-    "checkedHow": "Search-result review of news and civil-society reports",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "HTTPS portal and official Open Treasury pages located on 2026-12-10. The 2026 FGN daily-payment report page lists downloadable Excel and PDF reports for January through October 2026; the portal FAQ says Excel is provided for public analysis while PDF is the original copy. Current completeness and direct file retrieval were not independently verified.",
     "limitations": [
       "Repeatedly reported gaps: an allAfrica/UDEME review dated 24 July 2026 says many daily reports are unavailable, for example January 2026.",
       "Earlier reviews (Daily Trust, Dataphyte, BudgIT) found missing or vague payment descriptions.",
       "Federal level only: state and local spending is not covered.",
       "A payment record does not show that a project was delivered."
     ],
-    "notes": "HTTP-only URL; documented-not-reconfirmed until HTTPS confirmation."
+    "notes": "Official portal exposes daily payment reports, daily treasury statements, monthly budget performance, monthly fiscal accounts, quarterly budget performance and quarterly MDA financial statements. Current 2026 indexed page lists January–October daily payment reports. The portal's stated publication thresholds and frequency do not establish that every report is actually available. No numeric observations are integrated; check payment descriptions, completeness and reuse terms before extraction."
   },
   {
     "id": "nocopo",
@@ -2651,5 +2651,35 @@
       "This is distinct from NCC subscription-based broadband penetration and should not be directly compared without explaining the definitions."
     ],
     "notes": "2024 Nigeria value: 41.21% of individuals; underlying series is from the ITU World Telecommunication/ICT Indicators Database."
+  },
+  {
+    "id": "nigeria-idsp",
+    "publisher": "Integrated Data Sharing Portal — participating Nigerian MDAs",
+    "name": "Nigeria Integrated Data Sharing Portal (IDSP)",
+    "url": "https://www.nigeriadata.gov.ng/",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "public-finance",
+      "employment",
+      "governance",
+      "agriculture",
+      "health",
+      "education"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "National portal; geographic scope varies by individual MDA dataset",
+    "geoLevel": "varies",
+    "dataType": "Catalogue and role-controlled sharing of macroeconomic and sector datasets from participating MDAs",
+    "updateFrequency": "Publisher- and dataset-specific; no common refresh cadence confirmed",
+    "licence": "The IDSP Data Management Policy classifies data as unrestricted or restricted and applies role-based access. Confirm the individual dataset's access and reuse conditions before extraction or redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official homepage reviewed 2026-12-10. It states 18 MDAs are onboarded and lists National Accounts, Prices and Demographic Indicators catalogues. The published Data Management Policy describes restricted/unrestricted data classifications and role-based access. Public API, anonymous bulk export and the completeness of the homepage's 5,000-resource claim were not verified.",
+    "limitations": [
+      "A portal catalogue entry does not prove that a dataset is publicly downloadable or licensed for republication.",
+      "Access and reuse depend on dataset classification and participating MDA permissions.",
+      "Publisher, reference period, geography, methodology and update frequency must be verified for each dataset.",
+      "The homepage's 5,000-resource statement is not treated as a verified coverage count."
+    ],
+    "notes": "Catalogue and controlled-access discovery source only. No public API or bulk-download contract was confirmed in this review; no numeric observations are integrated."
   }
 ]
