@@ -12,8 +12,17 @@ const departments = fs.readFileSync('src/pages/Departments.tsx', 'utf8');
 const component = fs.readFileSync('src/components/NationalSnapshots.tsx', 'utf8');
 
 assert.equal(data.schemaVersion, '1.0.0');
-assert.equal(data.checkedAt, '2026-11-12');
+assert.equal(data.checkedAt, '2026-12-10');
 assert.ok(data.observations.length >= 104, 'source snapshots must cover national, state and sector domains');
+assert.ok(data.observations.some((item) => item.id === 'cbn-headline-inflation-oct-2026' && item.value === 14.06 && item.sourceUpdateDate === '2026-11-24'));
+assert.ok(data.observations.some((item) => item.id === 'cbn-core-inflation-oct-2026' && item.value === 10.78));
+assert.ok(data.observations.some((item) => item.id === 'cbn-food-inflation-oct-2026' && item.value === 19.13));
+assert.ok(data.observations.some((item) => item.id === 'cbn-composite-pmi-oct-2026' && item.value === 53.2));
+assert.ok(data.observations.some((item) => item.id === 'cbn-gross-reserves-2026-11-17' && item.value === 54.02));
+assert.ok(data.observations.some((item) => item.id === 'fmf-real-gdp-growth-q3-2026' && item.value === 4.99 && item.sourceUpdateDate === '2026-12-07'));
+assert.equal(data.catalogOnlySources.find((item) => item.id === 'nbs-cpi-monthly')?.status, 'partial');
+assert.equal(data.catalogOnlySources.find((item) => item.id === 'nbs-gdp-quarterly')?.status, 'partial');
+
 assert.ok(data.catalogOnlySources.length >= 28, 'catalogue must include all current source gaps and partial integrations');
 assert.ok(registry.length >= 105, 'registry must retain current source coverage');
 assert.deepEqual(registryCopy, registry, 'source registry copies must remain identical');
