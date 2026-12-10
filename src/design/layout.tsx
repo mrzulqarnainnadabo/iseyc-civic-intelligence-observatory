@@ -10,6 +10,7 @@ export const NAV = [
   { to: '/accountability', label: 'Accountability' },
   { to: '/briefs', label: 'Briefs' },
   { to: '/departments', label: 'Departments' },
+  { to: '/methodology', label: 'Methodology' },
 ];
 export function AppShell() {
   const adapter = useAdapter();
