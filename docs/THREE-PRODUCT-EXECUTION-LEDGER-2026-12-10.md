@@ -16,12 +16,12 @@
 
 | Product | PR / branch | Current head | State | Verified checks |
 |---|---|---|---|---|
-| Observatory identity | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/50) · `feat/ndeo-product-positioning` | `e05993ee334fc19dd6581b7144d184bd8ca6f464` | Draft / open | Registry, typecheck, tests and build passed; current Vercel preview is blocked by account build-rate limit (earlier preview passed) |
+| Observatory identity | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/50) · `feat/ndeo-product-positioning` | `ecc246f374e1205e44164ce92e4a15576c0526f7` | Draft / open | Registry, typecheck, tests and build passed; latest Vercel preview is blocked by account build-rate limit (earlier preview passed) |
 | Civic Mandate learning-first | [PR #91](https://github.com/mrzulqarnainnadabo/2027-street-mandate/pull/91) · `feat/civic-literacy-first-experience` | `c052055371f456cec21577779562873a402f27a9` | Draft / open | Test/build, verification and Vercel preview passed |
 | Civic Brain identity | [PR #48](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/48) · `feat/brain-ndeo-branding` | `49d46e7b2dd2e60ec03ce7f6653b58680b7a346b` | Draft / open | Verification and Vercel preview passed |
-| Civic Brain Observatory consumer | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/50) · `feat/brain-observatory-source-snapshots` | `ab5e6c648a66fce6540a5ae69300f604b4fff38a` | Draft / open | CI passed at head `5b053dea7225aee0d0961b0984819d4530ea54ca`; latest head has acceptance checks running and Vercel preview is rate-limited |
+| Civic Brain Observatory consumer | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/50) · `feat/brain-observatory-source-snapshots` | `e61f5368478a9ae9261008bf30c3df275b4f989f` | Draft / open | CI passed at head `e61f5368478a9ae9261008bf30c3df275b4f989f`; latest Vercel preview is rate-limited |
 | Civic Brain broader alternative | [PR #49](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/49) · `feat/observatory-source-snapshot-consumer-2026-12` | `51e463b10d0c1e033b22fa5609955cfad104f9d7` | Draft / open | CI and Vercel preview passed; broader structured-brief/UI changes and unverified candidate-source claims remain under review |
-| Observatory source audit + release ledger | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `e9d50c25e126378c1a064577fec59f14844caf3b` (pre-ledger state snapshot) | Draft / open | Source registry, typecheck, tests and build passed at this snapshot; latest ledger consolidation is pending checks |
+| Observatory source audit + release ledger | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `b72b0335b050606781c97963c04802932dcc1d98` (verified code head) | Draft / open | Source registry, typecheck, tests and build passed at verified code head `b72b0335b050606781c97963c04802932dcc1d98`; Vercel preview is rate-limited |
 
 PR numbers are repository-specific. The Observatory and Brain each have a PR #50.
 
@@ -43,7 +43,7 @@ PR numbers are repository-specific. The Observatory and Brain each have a PR #50
 
 **Current Observatory inventory, main**
 - 104 curated observations.
-- 105 registered sources.
+- 106 registered sources (including the newly catalogued NASCP public aggregate dashboard source).
 - 28 catalogue-only leads.
 - 12 reconciliation notes.
 - Source snapshot review date: 12 November 2026; this is not a current-live-feed claim.
@@ -75,14 +75,14 @@ The live production product has not been changed because PR #91 remains draft an
 
 ## Milestone 5 — public methodology
 
-PR #50 in the Observatory repository now carries the in-app `/methodology` page and navigation entry. It explains source assessment, evidence classes, geography, indicator interpretation, public finance, community-record boundaries, corrections and limitations. PR #52 is now limited to the December source-readiness audit, source-registry review metadata and this execution ledger; it does not duplicate the route or page.
+PR #50 in the Observatory repository now carries the in-app `/methodology` page and navigation entry. It explains source assessment, evidence classes, geography, indicator interpretation, public finance, community-record boundaries, corrections and limitations. PR #52 is now limited to the December source-readiness audit, source-registry review metadata and this execution ledger; it does not duplicate the route or page. After release review, merge PR #52 before PR #50 so the updated source-readiness link in the Observatory foundation document resolves.
 
 ## Blockers / not yet implemented
 
 1. Live cross-product production smoke tests and end-to-end journeys across mobile, tablet and desktop.
 2. Direct acquisition and validation of the NBS October 2026 CPI workbook.
 3. Extraction and validation of the Budget Office Q2 2026 BIR PDF.
-4. HFR API key approval and data-use terms; MSDAT/NHMIS export and methodology review; NASCP public aggregate-series vintage and reuse review.
+4. HFR API key approval or guest-form download, plus written data-use terms; MSDAT/NHMIS export and methodology review; NASCP public aggregate-series vintage and reuse review.
 5. Open Treasury HTTPS, completeness, access and reuse review.
 6. IDSP dataset-specific access and licensing review.
 7. Fresh national SDG source bundle and metadata reconciliation.
