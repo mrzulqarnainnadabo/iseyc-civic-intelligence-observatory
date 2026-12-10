@@ -20,6 +20,7 @@ assert.ok(data.observations.some((item) => item.id === 'cbn-food-inflation-oct-2
 assert.ok(data.observations.some((item) => item.id === 'cbn-composite-pmi-oct-2026' && item.value === 53.2));
 assert.ok(data.observations.some((item) => item.id === 'cbn-gross-reserves-2026-11-17' && item.value === 54.02));
 assert.ok(data.observations.some((item) => item.id === 'fmf-real-gdp-growth-q3-2026' && item.value === 4.99 && item.sourceUpdateDate === '2026-12-07'));
+assert.ok(data.observations.filter((item) => item.sourceId === 'cbn-mpc-communique-165-nov-2026' || item.sourceId === 'fmf-economic-update-2026-12-07').every((item) => item.departments.includes('civic') && !item.departments.includes('software-technology')), 'general macroeconomic indicators must not be labelled Software & Technology evidence');
 assert.equal(data.catalogOnlySources.find((item) => item.id === 'nbs-cpi-monthly')?.status, 'partial');
 assert.equal(data.catalogOnlySources.find((item) => item.id === 'nbs-gdp-quarterly')?.status, 'partial');
 
