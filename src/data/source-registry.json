@@ -1157,15 +1157,15 @@
     "dataType": "Quarterly GDP reports and downloadable PDF/Excel tables; rebased national accounts",
     "updateFrequency": "Quarterly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS GDP catalog reviewed; Q2 2026 report listed as published 31 August 2026 and Q1 2026 report as published 25 May 2026",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS GDP catalogue reviewed on 2026-12-10. It lists the Q3 2026 GDP report as published 2026-11-30, available as a 1.48 MB ZIP containing a PDF report and Excel workbook. The official source file was not successfully retrieved for table-level extraction in this review; no numeric observation is integrated.",
     "limitations": [
       "GDP is a national accounts estimate; it does not measure household welfare or local public-service quality.",
       "Retain the GDP base year, current/constant price basis, sector, quarter and year-on-year/quarter-on-quarter definition.",
       "Do not compare series across the 2025 rebasing without checking NBS methodological notes.",
       "A report listing is not proof that every table has been ingested or validated."
     ],
-    "notes": "NBS Q1 2026 release reported real GDP growth of 3.89% year-on-year. Q2 2026 report is listed in the catalogue; no Q2 rate is transcribed here until its table is extracted and checked."
+    "notes": "Q3 2026 report is now located in the official catalogue. The reported 4.99% real GDP year-on-year growth is corroborated by the Federal Ministry of Finance's 2026-11-30 release, but it is not yet transcribed as an Observatory observation because the NBS report workbook/PDF and report-specific reuse conditions still require direct review. Preserve the rebased national accounts series and definition."
   },
   {
     "id": "nbs-food-price-watch",
