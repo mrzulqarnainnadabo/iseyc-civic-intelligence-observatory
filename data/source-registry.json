@@ -165,7 +165,7 @@
       "Facility status, ownership, service availability and last-validation fields must be inspected per returned record before use.",
       "Do not equate registered facilities with operational facilities."
     ],
-    "notes": "The API documentation describes read-only REST v1 and FHIR R4 JSON interfaces covering facilities across all 36 states and the FCT. API key approval is required. Confirm data-use conditions, facility identifiers, record freshness, duplicates and completeness before ingestion. Registration is not proof of functionality or quality."
+    "notes": "The API documentation describes read-only REST v1 and FHIR R4 JSON interfaces covering facilities across all 36 states and the FCT. API key approval is required. Confirm data-use conditions, facility identifiers, record freshness, duplicates and completeness before ingestion. Registration is not proof of functionality or quality. A separate public data-download request page is available at https://hfr.fmohconnect.gov.ng/datadownloads and requires a guest form."
   },
   {
     "id": "budget-office",
@@ -1613,7 +1613,7 @@
       "Registered facility does not prove the facility is open, staffed, stocked or providing services.",
       "Facility records must be deduplicated and checked for status, ownership, coordinates and update dates."
     ],
-    "notes": "The API documentation describes read-only REST v1 and FHIR R4 JSON interfaces covering facilities across all 36 states and the FCT. API key approval is required. Confirm data-use conditions, facility identifiers, record freshness, duplicates and completeness before ingestion. Registration is not proof of functionality or quality."
+    "notes": "The API documentation describes read-only REST v1 and FHIR R4 JSON interfaces covering facilities across all 36 states and the FCT. API key approval is required. Confirm data-use conditions, facility identifiers, record freshness, duplicates and completeness before ingestion. Registration is not proof of functionality or quality. A separate public data-download request page is available at https://hfr.fmohconnect.gov.ng/datadownloads and requires a guest form."
   },
   {
     "id": "federal-ministry-health-reports",
