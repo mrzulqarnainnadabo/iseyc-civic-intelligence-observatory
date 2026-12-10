@@ -23,6 +23,10 @@ No new NBS, Budget Office, Open Treasury, IDSP, labour-force or SDG numeric seri
 | NBS Nigeria SDG data portal | Downloadable national SDG indicator bundle | Portal states data last updated 15 Dec 2025 | Nigeria indicator series; each indicator has its own custodian, period, definition and geographic coverage | 2.3 MB ZIP is advertised by the portal; dataset-specific metadata and reuse conditions must be retained | **Public structured candidate but stale.** Do not present as current 2026 evidence. Reconcile each series to the UN Global SDG database and indicator metadata before use |
 | UN Global SDG Indicators Database | Global indicator database and metadata repository | Database page states latest data update 30 Sep 2026; metadata repository indicates 1 Oct 2026 metadata vintage | Country/region series compiled by the UN system and designated data compilers; indicator-specific methods and vintages | Public dissemination interface and metadata downloads; source-specific attribution and terms apply | **Metadata and cross-check source, not a substitute for Nigerian primary releases.** Preserve country, series, compiler, period and metadata version |
 
+### Excluded health-data lead
+
+The NHCIP public "Government Health Dashboard" is explicitly labelled a **prototype UI with representative figures for demonstration**. Its displayed numbers are not admitted as Nigerian official observations. Any claimed interoperability with national systems must be independently confirmed with the relevant government data owner before it is considered as a source. See the [NHCIP dashboard notice](https://nhcip.org/gov-dashboard.html).
+
 ## What is implementable now
 
 1. **Do not add a new numeric observation solely from a search result or portal landing page.** The NBS October 2026 CPI release and Budget Office Q2 2026 BIR are document candidates, not extracted datasets.
