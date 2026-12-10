@@ -90,6 +90,19 @@ PR #50 in the Observatory repository now carries the in-app `/methodology` page 
 8. Primary NBS CPI workbook and Budget Office Q2 2026 BIR extraction; the Ministry's secondary official report is the only new numeric integration in this branch.
 9. Final public-methodology review and release acceptance.
 
+## Dependency-aware release order (not an approval to merge)
+
+After the source, privacy, runtime and UX acceptance gates are met:
+
+1. PR #52 — source audit, registry review and execution ledger.
+2. PR #59 — dependent Ministry economic observations; retarget to `main` after PR #52 is merged.
+3. Observatory PR #50 — identity and methodology page; its foundation-document link depends on the PR #52 source-readiness document.
+4. Civic Mandate PR #91 — independent learning-first product update.
+5. Civic Brain PR #48 — approved wordmark and NDEO identity.
+6. Civic Brain PR #49 — integrated source consumer and structured brief; release only after Observatory PR #59 and after reconciling its shell changes with PR #48.
+
+Do not merge PR #49 before its Observatory data dependency. Do not merge the closed narrower Brain PR #50. No item in this sequence is currently approved for production.
+
 ## Release boundary
 
 All product changes remain on draft PRs. CI success means a change passed its configured checks; preview success is not live cross-product runtime verification. The current Vercel account build-rate limit blocks fresh previews for Brain PR #50 and Observatory PR #52. These checks do not establish source freshness, live runtime correctness or public-launch readiness. No draft PR was merged and no production deployment was initiated.
