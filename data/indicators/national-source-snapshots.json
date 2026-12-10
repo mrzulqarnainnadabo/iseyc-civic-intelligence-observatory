@@ -2888,6 +2888,29 @@
         "health",
         "education"
       ]
+    },
+    {
+      "id": "nbs-sdg-indicators",
+      "title": "NBS Nigeria SDG global-indicator data portal",
+      "publisher": "National Bureau of Statistics (NBS) — Nigeria SDG Indicators",
+      "url": "https://sdgs-nigeria.github.io/",
+      "status": "partial",
+      "note": "NBS-attributed portal offers a 2.3 MB all-data ZIP and states data last updated 15 December 2025. Indicator-level reference years, definitions, underlying publishers and reuse conditions have not been reconciled; no numeric observation is integrated.",
+      "departments": [
+        "civic"
+      ]
+    },
+    {
+      "id": "federal-ministry-health-msdat",
+      "title": "Federal Ministry of Health MSDAT multi-source health indicators",
+      "publisher": "Federal Ministry of Health and Social Welfare, Nigeria",
+      "url": "https://fmohconnect.gov.ng/msdat/",
+      "status": "under_review",
+      "note": "Official MSDAT platform combines routine NHMIS/DHIS2, survey and global-estimate sources, with national, zonal, state and LGA views. Metric-level source definitions and uncertainty must be retained. No public API or bulk-download contract was confirmed.",
+      "departments": [
+        "health",
+        "civic"
+      ]
     }
   ],
   "reconciliationNotes": [
