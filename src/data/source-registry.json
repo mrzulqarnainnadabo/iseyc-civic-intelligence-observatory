@@ -155,17 +155,17 @@
     "geographicCoverage": "National, with state-validated facility records",
     "geoLevel": "facility",
     "dataType": "Facility registry (public web application)",
-    "updateFrequency": "Continuous updating by state registration offices, per the registry's own guidelines",
+    "updateFrequency": "Registry update frequency is publisher-controlled; API exposes read-only current records. Confirm timestamps and change history in an approved API response.",
     "licence": "Not confirmed in this research pass. Read the publisher's terms before reuse.",
-    "lastChecked": "2026-11-04",
-    "checkedHow": "Official Federal Ministry of Health HFR API documentation checked; read-only GET API, API-key authentication and facility endpoint documented.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official Nigeria Health Facility Registry API documentation reviewed.",
     "limitations": [
       "API access requires an approved API key sent in the X-API-Key header; unauthenticated public API ingestion is not available.",
       "The API documentation lists a national facility registry but does not establish that each facility is currently functional, staffed or stocked.",
       "Facility status, ownership, service availability and last-validation fields must be inspected per returned record before use.",
       "Do not equate registered facilities with operational facilities."
     ],
-    "notes": "API base: https://backend.hfr.fmohconnect.gov.ng/api/v1. FHIR R4 base: https://backend.hfr.fmohconnect.gov.ng/api/fhir. Key request is required; no key is stored in this repository."
+    "notes": "The API documentation describes read-only REST v1 and FHIR R4 JSON interfaces covering facilities across all 36 states and the FCT. API key approval is required. Confirm data-use conditions, facility identifiers, record freshness, duplicates and completeness before ingestion. Registration is not proof of functionality or quality."
   },
   {
     "id": "budget-office",
@@ -1581,14 +1581,14 @@
     "dataType": "Health indicator comparison and triangulation platform",
     "updateFrequency": "Underlying source-specific; not independently established",
     "licence": "See Federal Ministry of Health platform terms; reuse conditions not separately reviewed.",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "Federal Ministry of Health MSDAT page reviewed; platform purpose and source categories checked.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Current Federal Ministry of Health MSDAT landing page and legacy platform help material reviewed.",
     "limitations": [
       "The platform compares routine data, surveys and global estimates; these are not interchangeable.",
       "Every displayed indicator requires its own source, reference period, geography and method before reuse.",
       "A dashboard view is not independent verification of facility-level service availability."
     ],
-    "notes": "The Ministry describes MSDAT as a transparent view of key health indicators across routine, survey and global-estimate sources."
+    "notes": "The current FMoH page describes MSDAT as a multi-source health indicator platform drawing from routine, survey and global-estimate sources. Legacy help material describes national, zonal, state, LGA and facility views; current geographic availability, export/API and reuse terms must be revalidated. Keep source family, method and reference period distinct for each metric."
   },
   {
     "id": "health-facility-registry",
@@ -1604,16 +1604,16 @@
     "geographicCoverage": "All 36 states and FCT; facility coverage depends on registry records",
     "geoLevel": "facility",
     "dataType": "National health-facility register and read-only REST/FHIR APIs",
-    "updateFrequency": "Registry updates; cadence not stated",
+    "updateFrequency": "Registry update frequency is publisher-controlled; API exposes read-only current records. Confirm timestamps and change history in an approved API response.",
     "licence": "API key required; obtain written access and reuse conditions before ingestion.",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "Official NHFR public portal and developer documentation reviewed.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official Nigeria Health Facility Registry API documentation reviewed.",
     "limitations": [
       "External API requires an approved API key; no authenticated data has been ingested.",
       "Registered facility does not prove the facility is open, staffed, stocked or providing services.",
       "Facility records must be deduplicated and checked for status, ownership, coordinates and update dates."
     ],
-    "notes": "The public developer page documents read-only REST and FHIR endpoints with API-key authentication. Access request is a dependency for automated facility data."
+    "notes": "The API documentation describes read-only REST v1 and FHIR R4 JSON interfaces covering facilities across all 36 states and the FCT. API key approval is required. Confirm data-use conditions, facility identifiers, record freshness, duplicates and completeness before ingestion. Registration is not proof of functionality or quality."
   },
   {
     "id": "federal-ministry-health-reports",
