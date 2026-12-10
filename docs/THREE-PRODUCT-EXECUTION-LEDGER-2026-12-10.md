@@ -57,7 +57,7 @@ PR numbers are repository-specific. The Observatory and Brain each have a PR #50
 - Open Treasury: report categories are discoverable, but HTTPS, completeness, current coverage and reuse terms remain unresolved.
 - IDSP: multi-MDA catalogue and role-based sharing portal; dataset-level access class, export/API and licence must be checked individually.
 - Nigeria SDG portal: bundle states last updated 15 December 2025; stale for current 2026 claims.
-- No new numeric dataset has been integrated in this milestone. Health-source review also confirmed that the HFR API is read-only but requires an approved API key; MSDAT/NHMIS data exports require dataset-level access review; NASCP public aggregate dashboards must remain separate from restricted internal patient-level systems.
+- Three national economic observations from the Federal Ministry of Finance's 7 December 2026 update are added in this branch: Q3 2026 real GDP growth 4.99%, October headline inflation 14.06%, and October food inflation 19.13%. They are explicitly attributed to the Ministry report, which cites NBS; the primary NBS tables were not extracted. Health-source review also confirmed that the HFR API is read-only but requires an approved API key; MSDAT/NHMIS data exports require dataset-level access review; NASCP public aggregate dashboards must remain separate from restricted internal patient-level systems.
 
 ## Milestone 3 — Civic Mandate learning-first completion
 
@@ -86,7 +86,7 @@ PR #50 in the Observatory repository now carries the in-app `/methodology` page 
 5. Open Treasury HTTPS, completeness, access and reuse review.
 6. IDSP dataset-specific access and licensing review.
 7. Fresh national SDG source bundle and metadata reconciliation.
-8. Additional verified national dataset integrations; none were added in this execution.
+8. Primary NBS CPI workbook and Budget Office Q2 2026 BIR extraction; the Ministry's secondary official report is the only new numeric integration in this branch.
 9. Final public-methodology review and release acceptance.
 
 ## Release boundary
