@@ -196,8 +196,8 @@
     "id": "open-treasury",
     "publisher": "Office of the Accountant-General of the Federation",
     "name": "Open Treasury Portal",
-    "url": "http://opentreasury.gov.ng",
-    "urlStatus": "documented-not-reconfirmed",
+    "url": "https://opentreasury.gov.ng/",
+    "urlStatus": "confirmed",
     "sectors": [
       "public-finance",
       "governance"
@@ -208,15 +208,15 @@
     "dataType": "Payment and budget-performance reports (daily, monthly, quarterly)",
     "updateFrequency": "Policy launched 9 December 2019 requires daily reports for payments above N10 million (OAGF) and N5 million (MDAs)",
     "licence": "Not confirmed in this research pass. Read the publisher's terms before reuse.",
-    "lastChecked": null,
-    "checkedHow": "Search-result review of news and civil-society reports",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official HTTPS portal and report pages located on 2026-12-10. The indexed 2026 FGN daily-payment report page lists downloadable PDF/Excel reports for January through October 2026; the portal FAQ says Excel is supplied for public analysis and PDF is the original copy. Direct file retrieval and current completeness were not independently verified.",
     "limitations": [
       "Repeatedly reported gaps: an allAfrica/UDEME review dated 24 July 2026 says many daily reports are unavailable, for example January 2026.",
       "Earlier reviews (Daily Trust, Dataphyte, BudgIT) found missing or vague payment descriptions.",
       "Federal level only: state and local spending is not covered.",
       "A payment record does not show that a project was delivered."
     ],
-    "notes": "HTTP-only URL; documented-not-reconfirmed until HTTPS confirmation."
+    "notes": "HTTPS portal and PDF/Excel report formats are confirmed from official indexed pages, but current report completeness, latest available month, missing files, source integrity and reuse terms remain unverified. Do not treat the portal's reporting policy as proof that every payment is disclosed. Federal MDAs only; a payment record is not proof of project delivery."
   },
   {
     "id": "nocopo",
@@ -1157,15 +1157,15 @@
     "dataType": "Quarterly GDP reports and downloadable PDF/Excel tables; rebased national accounts",
     "updateFrequency": "Quarterly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS GDP catalog reviewed; Q2 2026 report listed as published 31 August 2026 and Q1 2026 report as published 25 May 2026",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS GDP catalogue reviewed 2026-12-10. The Q3 2026 report is listed as published 2026-11-30 and available as a 1.48 MB ZIP containing PDF and Excel workbook. The official file was not successfully retrieved for table-level extraction in this review.",
     "limitations": [
       "GDP is a national accounts estimate; it does not measure household welfare or local public-service quality.",
       "Retain the GDP base year, current/constant price basis, sector, quarter and year-on-year/quarter-on-quarter definition.",
       "Do not compare series across the 2025 rebasing without checking NBS methodological notes.",
       "A report listing is not proof that every table has been ingested or validated."
     ],
-    "notes": "NBS Q1 2026 release reported real GDP growth of 3.89% year-on-year. Q2 2026 report is listed in the catalogue; no Q2 rate is transcribed here until its table is extracted and checked."
+    "notes": "Q3 2026 report is now located in the official catalogue. A Federal Ministry of Finance release on 30 November reports 4.99% real GDP year-on-year growth, but that secondary government communication is not substituted for the NBS report workbook. No Q3 numeric observation is integrated until the NBS workbook, rebased-series definitions and report-specific reuse conditions are directly reviewed."
   },
   {
     "id": "nbs-food-price-watch",
@@ -2676,5 +2676,66 @@
       "Dashboard publication does not establish completeness or independent verification."
     ],
     "notes": "Candidate source for public aggregate HIV programme indicators only. Keep any internal restricted data outside the Observatory."
+  },
+  {
+    "id": "nigeria-idsp",
+    "publisher": "Integrated Data Sharing Portal — participating Nigerian MDAs",
+    "name": "Nigeria Integrated Data Sharing Portal (IDSP)",
+    "url": "https://www.nigeriadata.gov.ng/",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "public-finance",
+      "employment",
+      "governance",
+      "agriculture",
+      "health",
+      "education"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "National portal; geographic scope varies by individual MDA dataset",
+    "geoLevel": "varies",
+    "dataType": "Catalogue and role-controlled sharing of macroeconomic and sector datasets from participating MDAs",
+    "updateFrequency": "Publisher- and dataset-specific; no common refresh cadence confirmed",
+    "licence": "The IDSP Data Management Policy classifies data as unrestricted or restricted and applies role-based access. Confirm individual dataset access and reuse conditions before extraction or redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official IDSP homepage and published Data Management Policy reviewed 2026-12-10. The portal states 18 MDAs are onboarded and lists national accounts, prices and demographic catalogues. The policy describes restricted/unrestricted data classifications and role-based access. Public API, anonymous bulk export and completeness of the portal's resource-count claim were not verified.",
+    "limitations": [
+      "A portal catalogue entry does not prove that a dataset is publicly downloadable or licensed for republication.",
+      "Access and reuse depend on dataset classification and participating MDA permissions.",
+      "Publisher, reference period, geography, methodology and update frequency must be verified for each dataset.",
+      "Portal-level resource counts are not treated as verified dataset coverage."
+    ],
+    "notes": "Catalogue and controlled-access discovery source only. No public API or anonymous bulk-download contract was confirmed in this review; no numeric observations are integrated."
+  },
+  {
+    "id": "nbs-sdg-indicators",
+    "publisher": "National Bureau of Statistics (NBS) — Nigeria SDG Indicators",
+    "name": "Nigeria data for the Sustainable Development Goals indicators",
+    "url": "https://sdgs-nigeria.github.io/",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "public-finance",
+      "employment",
+      "governance",
+      "agriculture",
+      "health",
+      "education",
+      "infrastructure"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "National; indicator-specific disaggregation and years vary",
+    "geoLevel": "varies",
+    "dataType": "SDG global-indicator data portal with downloadable ZIP and accompanying reports",
+    "updateFrequency": "Irregular; portal states data last updated 15 December 2025",
+    "licence": "No clear reuse licence confirmed on the portal; verify NBS and underlying publisher terms before redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS-attributed Nigeria SDG portal reviewed 2026-12-10. It identifies NBS as the National Statistical Office, offers a 2.3 MB all-data ZIP and states the data were last updated 15 December 2025. The NBS Microdata Catalog's SDGs in Nigeria study describes the national SDG framework and data gaps.",
+    "limitations": [
+      "The portal's last stated data update is 15 December 2025; it is not a live 2026 feed.",
+      "Indicator reference years, definitions, data publishers and disaggregation vary by indicator.",
+      "The portal includes global indicator data and should not be treated as a complete local or state-level evidence base.",
+      "Underlying publisher and reuse terms must be checked before reproducing each indicator."
+    ],
+    "notes": "Catalogue/discovery source only in this review. Downloaded data archive and indicator-level metadata have not been extracted or reconciled into Observatory observations; no numeric observations are integrated."
   }
 ]
