@@ -2549,14 +2549,11 @@
     {
       "id": "nbs-cpi-monthly",
       "publisher": "National Bureau of Statistics (NBS)",
-      "title": "Consumer Price Index and inflation reports catalogue",
+      "title": "NBS October 2026 CPI report and monthly price-index tables",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
-      "status": "catalogue",
-      "note": "The official catalogue lists the September 2026 CPI report, published 15 October 2026, as a downloadable ZIP with PDF and XLSX tables. The report tables have not yet been extracted and validated into observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
+      "status": "partial",
+      "note": "Official NBS catalogue lists the October 2026 CPI report as published 16 November 2026, available as a ZIP containing PDF and Excel tables. The report tables have not been extracted and validated into Observatory numeric observations; preserve the 2024 price base and 2023 weight reference.",
       "departments": [
-        "health",
-        "education",
-        "software-technology",
         "civic"
       ]
     },
@@ -2887,17 +2884,6 @@
         "civic",
         "health",
         "education"
-      ]
-    },
-    {
-      "id": "nbs-cpi-monthly",
-      "title": "NBS October 2026 CPI report and monthly price-index tables",
-      "publisher": "National Bureau of Statistics (NBS)",
-      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
-      "status": "partial",
-      "note": "Official NBS catalogue lists the October 2026 CPI report as published 16 November 2026, available as a ZIP containing PDF and Excel tables. The report tables have not been extracted and validated into Observatory numeric observations; preserve the 2024 price base and 2023 weight reference.",
-      "departments": [
-        "civic"
       ]
     },
     {
