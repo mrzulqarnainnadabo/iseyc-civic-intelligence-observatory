@@ -21,6 +21,21 @@ export default function Methodology() {
       <p>For each source we record its publisher, URL, publication or update date, reference period, geography, method, update frequency, reuse conditions and known limitations where available. Repeated copies of the same announcement are not independent corroboration.</p>
     </Section>
 
+    <Section title="Reference source directories" id="source-directories">
+      <p>These official portals are starting points for source review. A link or catalogue entry does not mean that a dataset has been acquired, extracted or integrated into the Observatory.</p>
+      <ul className="plain">
+        <li><a href="https://microdata.nigerianstat.gov.ng/index.php/catalog" target="_blank" rel="noopener noreferrer">National Bureau of Statistics — Microdata Catalogue</a></li>
+        <li><a href="https://budgetoffice.gov.ng/index.php/resources/internal-resources/reports/quarterly-budget-implementation/2026-budget-implementation-reports" target="_blank" rel="noopener noreferrer">Budget Office — Quarterly Budget Implementation Reports</a></li>
+        <li><a href="https://www.nigeriadata.gov.ng/" target="_blank" rel="noopener noreferrer">Integrated Data Sharing Portal</a></li>
+        <li><a href="https://hfr.fmohconnect.gov.ng/developers" target="_blank" rel="noopener noreferrer">Nigeria Health Facility Registry — API documentation (approval required)</a></li>
+        <li><a href="https://fmohconnect.gov.ng/msdat/" target="_blank" rel="noopener noreferrer">Federal Ministry of Health — MSDAT</a></li>
+        <li><a href="https://fmohconnect.gov.ng/nhmis-annual-reports/" target="_blank" rel="noopener noreferrer">Federal Ministry of Health — NHMIS annual reports</a></li>
+        <li><a href="https://www.nascp.gov.ng/data-and-dashboards/" target="_blank" rel="noopener noreferrer">NASCP — public data and dashboards</a></li>
+        <li><a href="https://sdgs-nigeria.github.io/" target="_blank" rel="noopener noreferrer">Nigeria SDG Data Portal</a></li>
+        <li><a href="https://unstats.un.org/sdgs/indicators/en/" target="_blank" rel="noopener noreferrer">UN Global SDG Indicators Database</a></li>
+      </ul>
+    </Section>
+
     <Section title="How to read evidence status" id="evidence-status">
       <ul className="plain">
         <li><strong>Officially reported:</strong> published by the institution identified as the source. This describes provenance, not independent verification.</li>
