@@ -1581,14 +1581,14 @@
     "dataType": "Health indicator comparison and triangulation platform",
     "updateFrequency": "Underlying source-specific; not independently established",
     "licence": "See Federal Ministry of Health platform terms; reuse conditions not separately reviewed.",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "Federal Ministry of Health MSDAT page reviewed; platform purpose and source categories checked.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Federal Ministry of Health's official MSDAT platform and help pages reviewed 2026-12-10. The platform describes routine, survey and global-estimate source layers, with national, zonal, state and LGA aggregation. The help page says routine data are sourced from NHMIS/DHIS2 and that data are extracted, cleaned and reviewed before platform use. No public API or bulk-download contract was confirmed.",
     "limitations": [
       "The platform compares routine data, surveys and global estimates; these are not interchangeable.",
       "Every displayed indicator requires its own source, reference period, geography and method before reuse.",
       "A dashboard view is not independent verification of facility-level service availability."
     ],
-    "notes": "The Ministry describes MSDAT as a transparent view of key health indicators across routine, survey and global-estimate sources."
+    "notes": "Use MSDAT as a multi-source discovery and triangulation interface, not as a single dataset. Every metric must retain its underlying source class, definition, period, geographic aggregation and uncertainty/confidence range where available. Do not infer facility-level completeness from dashboard geography labels."
   },
   {
     "id": "health-facility-registry",
@@ -2651,5 +2651,36 @@
       "This is distinct from NCC subscription-based broadband penetration and should not be directly compared without explaining the definitions."
     ],
     "notes": "2024 Nigeria value: 41.21% of individuals; underlying series is from the ITU World Telecommunication/ICT Indicators Database."
+  },
+  {
+    "id": "nbs-sdg-indicators",
+    "publisher": "National Bureau of Statistics (NBS) — Nigeria SDG Indicators",
+    "name": "Nigeria data for the Sustainable Development Goals indicators",
+    "url": "https://sdgs-nigeria.github.io/",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "public-finance",
+      "employment",
+      "governance",
+      "agriculture",
+      "health",
+      "education",
+      "infrastructure"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "National; indicator-specific disaggregation and years vary",
+    "geoLevel": "varies",
+    "dataType": "SDG global-indicator data portal with downloadable ZIP and accompanying reports",
+    "updateFrequency": "Irregular; portal states data last updated 15 December 2025",
+    "licence": "No clear reuse licence confirmed on the portal; verify NBS and underlying publisher terms before redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official NBS-attributed Nigeria SDG portal reviewed 2026-12-10. It identifies NBS as the National Statistical Office, offers a 2.3 MB all-data ZIP, and states the data were last updated 15 December 2025. The NBS Microdata Catalog's 'SDGs in Nigeria' study describes 17 thematic chapters and data gaps across the SDG framework.",
+    "limitations": [
+      "The portal's last stated data update is 15 December 2025; it is not a live 2026 feed.",
+      "Indicator reference years, definitions, data publishers and disaggregation vary by indicator.",
+      "The portal includes global indicator data and should not be treated as a complete local or state-level evidence base.",
+      "Underlying publisher and reuse terms must be checked before reproducing each indicator."
+    ],
+    "notes": "Catalogue/discovery source only in this review. Downloaded data archive and indicator-level metadata have not been extracted or reconciled into Observatory observations; no numeric observations are integrated."
   }
 ]
