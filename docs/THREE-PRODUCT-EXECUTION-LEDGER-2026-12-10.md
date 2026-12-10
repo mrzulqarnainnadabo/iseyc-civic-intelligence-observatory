@@ -69,6 +69,7 @@ The live production product has not been changed because PR #91 remains draft an
 
 - Original PRs #41 and #44 are closed and unmerged.
 - PR #49 (`feat/observatory-source-snapshot-consumer-2026-12`) is currently open as a broader alternative. It includes additional structured-brief and interface changes; its body also names CBN and Ministry of Finance observations that are not present in the current Observatory main source-snapshot dataset. Those source claims must be reconciled before any acceptance.
+- PR #49 also touches Civic Brain header/footer/pilot-note components, overlapping branding PR #48. Preserve the approved official wordmark, but reconcile the overlapping shell changes before choosing a single merge sequence.
 - PR #50 (`feat/brain-observatory-source-snapshots`) is the narrower alternative. It adds the read-only consumer, source-attribution rules and fail-safe tests without the wider UI/brief-engine changes.
 - Both remain drafts. Select one after code/source review; do not merge both or duplicate the consumer. No duplicate evidence registry was introduced.
 
