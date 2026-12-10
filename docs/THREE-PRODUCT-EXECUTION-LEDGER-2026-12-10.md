@@ -16,11 +16,11 @@
 
 | Product | PR / branch | Current head | State | Verified checks |
 |---|---|---|---|---|
-| Observatory identity | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/50) · `feat/ndeo-product-positioning` | `98862402d8d221768e71371bbc09d9d43058c37d` | Draft / open | Registry, typecheck, tests, build and Vercel preview passed |
+| Observatory identity | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/50) · `feat/ndeo-product-positioning` | `e05993ee334fc19dd6581b7144d184bd8ca6f464` | Draft / open | Registry, typecheck, tests and build passed; current Vercel preview is blocked by account build-rate limit (earlier preview passed) |
 | Civic Mandate learning-first | [PR #91](https://github.com/mrzulqarnainnadabo/2027-street-mandate/pull/91) · `feat/civic-literacy-first-experience` | `c052055371f456cec21577779562873a402f27a9` | Draft / open | Test/build, verification and Vercel preview passed |
 | Civic Brain identity | [PR #48](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/48) · `feat/brain-ndeo-branding` | `49d46e7b2dd2e60ec03ce7f6653b58680b7a346b` | Draft / open | Verification and Vercel preview passed |
-| Civic Brain Observatory consumer | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/50) · `feat/brain-observatory-source-snapshots` | `5b053dea7225aee0d0961b0984819d4530ea54ca` | Draft / open | CI passed; current Vercel preview blocked by account build-rate limit (earlier preview passed) |
-| Observatory source audit + release ledger | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `6bb985a4f01baca9ce224bd115ebe14ff5019fa7` (pre-ledger consolidation) | Draft / open | Source registry, typecheck, tests and build passed at this snapshot; latest ledger consolidation is pending checks |
+| Civic Brain Observatory consumer | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/50) · `feat/brain-observatory-source-snapshots` | `ab5e6c648a66fce6540a5ae69300f604b4fff38a` | Draft / open | CI passed at head `5b053dea7225aee0d0961b0984819d4530ea54ca`; latest head has acceptance checks running and Vercel preview is rate-limited |
+| Observatory source audit + release ledger | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `e9d50c25e126378c1a064577fec59f14844caf3b` (pre-ledger state snapshot) | Draft / open | Source registry, typecheck, tests and build passed at this snapshot; latest ledger consolidation is pending checks |
 
 PR numbers are repository-specific. The Observatory and Brain each have a PR #50.
 
