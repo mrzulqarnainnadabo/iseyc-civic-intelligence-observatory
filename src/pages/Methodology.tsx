@@ -8,6 +8,7 @@ const SOURCES = [
   { label: 'Nigeria Health Facility Registry — API documentation', href: 'https://hfr.fmohconnect.gov.ng/developers', note: 'Read-only JSON/FHIR interfaces; API key approval is required.' },
   { label: 'Federal Ministry of Health — MSDAT', href: 'https://fmohconnect.gov.ng/msdat/', note: 'Multi-source health indicator dashboard; data source and method vary by measure.' },
   { label: 'Federal Ministry of Health — NHMIS annual reports', href: 'https://fmohconnect.gov.ng/nhmis-annual-reports/', note: 'Routine health information reports and reporting framework.' },
+  { label: 'NASCP — Public data and dashboards', href: 'https://www.nascp.gov.ng/data-and-dashboards/', note: 'Public aggregate HIV programme indicators; internal patient-level systems are restricted.' },
   { label: 'Nigeria SDG Data Portal', href: 'https://sdgs-nigeria.github.io/', note: 'National SDG indicator bundle with its own stated update date.' },
   { label: 'UN Global SDG Indicators Database', href: 'https://unstats.un.org/sdgs/indicators/en/', note: 'Global series and indicator metadata for cross-checking.' },
 ];
