@@ -20,7 +20,7 @@
 | Civic Mandate learning-first | [PR #91](https://github.com/mrzulqarnainnadabo/2027-street-mandate/pull/91) · `feat/civic-literacy-first-experience` | `2d5bc35b0c718f604d7be7a7eb2dfd9dba8f381d` | Draft / open | Test/build, verification and Vercel preview passed |
 | Civic Brain identity | [PR #48](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/48) · `feat/brain-ndeo-branding` | `49d46e7b2dd2e60ec03ce7f6653b58680b7a346b` | Draft / open | Verification and Vercel preview passed |
 | Civic Brain Observatory consumer | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/50) · `feat/brain-observatory-source-snapshots` | `345d78b1843f9655614e57544d50ffff4c563bfc` | Draft / open | Security/acceptance tests, build and Vercel preview passed |
-| Observatory source audit + methodology | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `4b5cc18bc2bb3d50fff86f909c7f3501ead1fd5e` | Draft / open | CI running at ledger update; not yet accepted |
+| Observatory source audit + methodology | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `4b5cc18bc2bb3d50fff86f909c7f3501ead1fd5e` (pre-ledger snapshot) | Draft / open | CI running at ledger update; not yet accepted |
 
 PR numbers are repository-specific. The Observatory and Brain each have a PR #50.
 
