@@ -2888,6 +2888,28 @@
         "health",
         "education"
       ]
+    },
+    {
+      "id": "open-treasury",
+      "title": "FGN Open Treasury daily payments and budget performance reports",
+      "publisher": "Office of the Accountant-General of the Federation",
+      "url": "https://opentreasury.gov.ng/",
+      "status": "partial",
+      "note": "Official portal lists daily payment reports and monthly/quarterly budget publications, with Excel and PDF formats. The indexed 2026 FGN daily-payment page lists January–October reports; current completeness, direct file retrieval and reuse terms still require validation.",
+      "departments": [
+        "civic"
+      ]
+    },
+    {
+      "id": "nigeria-idsp",
+      "title": "Nigeria Integrated Data Sharing Portal (IDSP)",
+      "publisher": "Integrated Data Sharing Portal — participating Nigerian MDAs",
+      "url": "https://www.nigeriadata.gov.ng/",
+      "status": "under_review",
+      "note": "Official portal states 18 MDAs are onboarded and lists macroeconomic and sector catalogues. Its Data Management Policy applies restricted/unrestricted classifications and role-based access. No public API or anonymous bulk-download contract was confirmed; assess each dataset and reuse permission individually.",
+      "departments": [
+        "civic"
+      ]
     }
   ],
   "reconciliationNotes": [
