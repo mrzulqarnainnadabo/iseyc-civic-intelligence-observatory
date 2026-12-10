@@ -4,7 +4,7 @@
 
 ## Positioning
 
-ISEYC Civic Intelligence Observatory is a **national civic intelligence platform**, not only a Civic Mandate submission dashboard. Civic Mandate published records are **one community evidence stream**.
+The **Nigeria Development & Evidence Observatory (NDEO)** is ISEYC's cross-departmental public-interest evidence and development intelligence infrastructure. It serves all ISEYC departments and public audiences. It is not a Civic Department product or only a Civic Mandate submission dashboard. Civic Mandate published records are **one community evidence stream**; the Observatory remains the shared evidence and geographic intelligence layer.
 
 ## Delivered in this branch
 
