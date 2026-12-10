@@ -2651,5 +2651,30 @@
       "This is distinct from NCC subscription-based broadband penetration and should not be directly compared without explaining the definitions."
     ],
     "notes": "2024 Nigeria value: 41.21% of individuals; underlying series is from the ITU World Telecommunication/ICT Indicators Database."
+  },
+  {
+    "id": "nascp-public-dashboards",
+    "publisher": "National AIDS, Viral Hepatitis and STI Control Programme (NASCP), Federal Ministry of Health and Social Welfare",
+    "name": "NASCP public data and dashboards",
+    "url": "https://www.nascp.gov.ng/data-and-dashboards/",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "health"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "National and subnational aggregates where exposed by each public dashboard; verify per series",
+    "geoLevel": "varies",
+    "dataType": "Public aggregated HIV programme indicators and dashboard links; internal NDR/NDARS platforms are separate access-controlled systems",
+    "updateFrequency": "Dashboard-specific; not confirmed",
+    "licence": "Not confirmed. Verify dashboard-specific reuse and attribution conditions before redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official NASCP data and dashboards index reviewed.",
+    "limitations": [
+      "Public dashboard series, definitions, reference periods and geographic coverage must be assessed individually.",
+      "Do not infer patient-level outcomes from aggregated programme indicators.",
+      "Do not access or ingest restricted internal NDR/NDARS or identifiable patient records.",
+      "Dashboard publication does not establish completeness or independent verification."
+    ],
+    "notes": "Candidate source for public aggregate HIV programme indicators only. Keep any internal restricted data outside the Observatory."
   }
 ]
