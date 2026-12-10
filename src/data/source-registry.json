@@ -14,14 +14,14 @@
     "dataType": "Household survey: quarterly reports and anonymised microdata",
     "updateFrequency": "Quarterly reports since the revised methodology (Q4 2022 / Q1 2023 onward); release lag varies",
     "licence": "Access conditions are stated on each catalogue entry; check before reuse.",
-    "lastChecked": "2026-10-30",
-    "checkedHow": "Search-result review of NBS microdata catalogue pages",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS microdata catalogue featured studies and study metadata reviewed.",
     "limitations": [
       "The catalogue describes the design as giving quarterly estimates with sufficient precision at national level; do not assume state-level precision.",
       "NBS revised the NLFS methodology in 2023; earlier labour-force figures may not be directly comparable.",
       "Survey estimates, not administrative records of jobs or programmes."
     ],
-    "notes": "Catalogue entries for Q1 2024 and Q2 2024 were seen in search results."
+    "notes": "The catalogue currently surfaces the combined NLFS Q2 2024–Q2 2025 study and Q1 2024 study. No 2026 NLFS release was confirmed in this review. The survey is designed for quarterly national estimates; do not assume state-level precision or derive population totals beyond the published design."
   },
   {
     "id": "nbs-site",
@@ -1128,15 +1128,15 @@
     "dataType": "Monthly CPI and inflation reports with PDF and spreadsheet tables; 2024 base year and 2023 weight reference period",
     "updateFrequency": "Monthly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS Microdata Catalog verified September 2026 CPI report (published 15 October 2026) and 2024 rebasing metadata",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS microdata catalogue metadata and indexed October 2026 release listing reviewed; direct archive retrieval and spreadsheet extraction not completed.",
     "limitations": [
       "Do not compare pre- and post-rebasing rates without a documented bridge and source methodology.",
       "Headline, food, core, urban, rural and other CPI series are different measures; label each.",
       "A national CPI rate is not a household-specific cost-of-living measure or a Kaduna South price.",
       "The latest listed report is not necessarily the latest available by the time a user reads the product; refresh the catalogue before presenting it as current."
     ],
-    "notes": "The NBS catalogue lists the September 2026 report as published 15 October 2026. CPI base year is 2024; weight reference period is 2023; the rebased basket covers 934 product varieties across 13 COICOP divisions."
+    "notes": "NBS catalogue metadata describes 2024 price base, 2023 weight reference, 934 product varieties and 13 COICOP divisions. Search-index metadata surfaced an October 2026 CPI archive dated 16 November 2026, but the directly opened catalogue view exposed older visible materials; verify the archive and workbook directly before extracting or publishing values."
   },
   {
     "id": "nbs-gdp-quarterly",
