@@ -1,10 +1,10 @@
 # National evidence foundation
 
-**Current source-readiness assessment:** [National source readiness and product utility — 4 November 2026](./NATIONAL-SOURCE-READINESS-2026-11.md).
+**Current source-readiness assessment:** [National source readiness review — 10 December 2026](./NATIONAL-SOURCE-READINESS-2026-12-10.md). The [November assessment](./NATIONAL-SOURCE-READINESS-2026-11.md) remains the historical baseline.
 
 ## Positioning
 
-ISEYC Civic Intelligence Observatory is a **national civic intelligence platform**, not only a Civic Mandate submission dashboard. Civic Mandate published records are **one community evidence stream**.
+The **Nigeria Development & Evidence Observatory (NDEO)** is ISEYC's cross-departmental public-interest evidence and development intelligence infrastructure. It serves all ISEYC departments and public audiences. It is not a Civic Department product or only a Civic Mandate submission dashboard. Civic Mandate published records are **one community evidence stream**; the Observatory remains the shared evidence and geographic intelligence layer.
 
 ## Delivered in this branch
 

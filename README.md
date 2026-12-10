@@ -1,6 +1,6 @@
-# ISEYC Observatory
+# Nigeria Development & Evidence Observatory
 
-The Observatory is the public evidence workspace within ISEYC's civic intelligence infrastructure. It connects published community records with public datasets, source provenance, geography and documented institutional accountability.
+The Nigeria Development & Evidence Observatory (NDEO) is ISEYC's public-interest evidence workspace for examining Nigeria's development, public institutions and communities. It connects published community records with public datasets, source provenance, geography and documented institutional accountability.
 
 It is an early-stage national pilot. It is not a national statistics office, a representative survey, a government service-delivery monitor or a fully integrated national evidence system.
 
@@ -9,7 +9,7 @@ It is an early-stage national pilot. It is not a national statistics office, a r
 | Product | Responsibility |
 |---|---|
 | Civic Mandate Nigeria | Community intake, human review, publication and the system of record for CommunityRecords |
-| Civic Intelligence Observatory | Public evidence catalogue, observations, geographic exploration, source provenance and approved briefs |
+| Nigeria Development & Evidence Observatory | Public evidence catalogue, observations, geographic exploration, source provenance and approved briefs |
 | Civic Brain | Evidence-grounded analysis, related-record discovery, gap identification and draft briefs for human review |
 
 The products share versioned contracts but retain clear data ownership. See [the product operating model](docs/PRODUCT-OPERATING-MODEL-v1.md) and [national source-readiness assessment](docs/NATIONAL-SOURCE-READINESS-2026-11.md).
@@ -90,7 +90,15 @@ The source snapshot pack contains dated observations, catalogue-only sources and
 
 ## Current evidence inventory
 
-This feature branch contains 105 registered sources, 104 curated dated observations and 28 catalogue-only or partially integrated sources. The snapshot pack is manually transcribed and source-attributed; it is not a live feed or a complete 36-state dataset. See [state budget source readiness](docs/STATE-BUDGET-SOURCE-READINESS-2026-11.md) for the current state-by-state coverage and limitations.
+The coordinated NDEO evidence bundle contains 107 registered sources, 110 curated dated observations and 29 catalogue-only or partially integrated sources. The bundle was structurally reviewed on 10 December 2026; individual source publication/update dates vary. It is manually curated and source-attributed, not a live feed or a complete 36-state dataset.
+
+The latest additions are:
+- CBN Monetary Policy Communique No.165 (24 November 2026): October headline inflation 14.06%, core inflation 10.78%, food inflation 19.13%, composite PMI 53.2 index points, and gross reserves of US$54.02bn as of 17 November.
+- Federal Ministry of Finance Nigeria Economic Update (7 December 2026): Q3 2026 real GDP growth of 4.99% year-on-year, attributed by the Ministry to NBS.
+
+The NBS October CPI report is listed in its official catalogue, but the original PDF/XLSX tables have not yet been extracted. The inspected NBS GDP catalogue page still lists Q1 2026 as its latest report; the Q3 2026 GDP figure is therefore attributed to the Ministry of Finance update, not represented as a direct NBS table transcription. These are national observations and must not be projected into state or LGA values.
+
+See [state budget source readiness](docs/STATE-BUDGET-SOURCE-READINESS-2026-11.md) for the existing state-by-state coverage and limitations.
 
 
 ## Automated quality gates
