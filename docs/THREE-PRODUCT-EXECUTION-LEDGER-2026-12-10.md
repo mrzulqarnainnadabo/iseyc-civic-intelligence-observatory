@@ -16,11 +16,11 @@
 
 | Product | PR / branch | Current head | State | Verified checks |
 |---|---|---|---|---|
-| Observatory identity | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/50) · `feat/ndeo-product-positioning` | `75d68ad98f00cb08f7017a434fe732828b39cf09` | Draft / open | Registry, typecheck, tests, build and Vercel preview passed |
-| Civic Mandate learning-first | [PR #91](https://github.com/mrzulqarnainnadabo/2027-street-mandate/pull/91) · `feat/civic-literacy-first-experience` | `2d5bc35b0c718f604d7be7a7eb2dfd9dba8f381d` | Draft / open | Test/build, verification and Vercel preview passed |
+| Observatory identity | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/50) · `feat/ndeo-product-positioning` | `98862402d8d221768e71371bbc09d9d43058c37d` | Draft / open | Registry, typecheck, tests, build and Vercel preview passed |
+| Civic Mandate learning-first | [PR #91](https://github.com/mrzulqarnainnadabo/2027-street-mandate/pull/91) · `feat/civic-literacy-first-experience` | `c052055371f456cec21577779562873a402f27a9` | Draft / open | Test/build, verification and Vercel preview passed |
 | Civic Brain identity | [PR #48](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/48) · `feat/brain-ndeo-branding` | `49d46e7b2dd2e60ec03ce7f6653b58680b7a346b` | Draft / open | Verification and Vercel preview passed |
-| Civic Brain Observatory consumer | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/50) · `feat/brain-observatory-source-snapshots` | `345d78b1843f9655614e57544d50ffff4c563bfc` | Draft / open | Security/acceptance tests, build and Vercel preview passed |
-| Observatory source audit + methodology | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `4b5cc18bc2bb3d50fff86f909c7f3501ead1fd5e` (pre-ledger snapshot) | Draft / open | CI running at ledger update; not yet accepted |
+| Civic Brain Observatory consumer | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/50) · `feat/brain-observatory-source-snapshots` | `5b053dea7225aee0d0961b0984819d4530ea54ca` | Draft / open | CI passed; current Vercel preview blocked by account build-rate limit (earlier preview passed) |
+| Observatory source audit + release ledger | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `6bb985a4f01baca9ce224bd115ebe14ff5019fa7` (pre-ledger consolidation) | Draft / open | Source registry, typecheck, tests and build passed at this snapshot; latest ledger consolidation is pending checks |
 
 PR numbers are repository-specific. The Observatory and Brain each have a PR #50.
 
@@ -60,20 +60,20 @@ PR numbers are repository-specific. The Observatory and Brain each have a PR #50
 
 ## Milestone 3 — Civic Mandate learning-first completion
 
-PR #91 retains the human-review and published-only boundaries and adds the learning-first route. The current branch contains nine learning subjects, including rights, responsibilities, government structure, participation, public information, public institutions, community development and responsible institutional engagement. The final three sections were added in commit `2d5bc35b0c718f604d7be7a7eb2dfd9dba8f381d`; CI and Vercel preview passed.
+PR #91 retains the human-review and published-only boundaries and adds the learning-first route. The current branch contains nine learning subjects, including rights, responsibilities, government structure, participation, public information, public institutions, community development and responsible institutional engagement. The final three sections were added in commit `2d5bc35b0c718f604d7be7a7eb2dfd9dba8f381d`; subsequent README methodology-link updates are in `c052055371f456cec21577779562873a402f27a9`. Current CI and Vercel preview passed.
 
 The live production product has not been changed because PR #91 remains draft and unmerged.
 
 ## Milestone 4 — Civic Brain overlap reconciliation
 
 - Original PRs #41 and #44 are closed and unmerged.
-- An initial broad candidate PR #49 was closed as superseded; none of its changes were merged.
-- The retained implementation is the narrower draft PR #50. It imports the read-only source snapshot consumer and the minimum server-side trusted-source, prompt and test changes. It does not carry the overlapping UI/brief-engine redesign proposals wholesale.
-- No new data source or duplicate evidence registry was introduced.
+- PR #49 (`feat/observatory-source-snapshot-consumer-2026-12`) is currently open as a broader alternative. It includes additional structured-brief and interface changes; its body also names CBN and Ministry of Finance observations that are not present in the current Observatory main source-snapshot dataset. Those source claims must be reconciled before any acceptance.
+- PR #50 (`feat/brain-observatory-source-snapshots`) is the narrower alternative. It adds the read-only consumer, source-attribution rules and fail-safe tests without the wider UI/brief-engine changes.
+- Both remain drafts. Select one after code/source review; do not merge both or duplicate the consumer. No duplicate evidence registry was introduced.
 
 ## Milestone 5 — public methodology
 
-PR #52 adds an in-app `/methodology` page and navigation entry. It explains source acquisition, source selection, geographic coverage, indicator interpretation, conflict handling, correction requests, community-record boundaries and product limitations. It also records the December source-readiness audit and updates the NBS source review metadata. This PR remains draft pending CI and review.
+PR #50 in the Observatory repository now carries the in-app `/methodology` page and navigation entry. It explains source assessment, evidence classes, geography, indicator interpretation, public finance, community-record boundaries, corrections and limitations. PR #52 is now limited to the December source-readiness audit, source-registry review metadata and this execution ledger; it does not duplicate the route or page.
 
 ## Blockers / not yet implemented
 
@@ -89,4 +89,4 @@ PR #52 adds an in-app `/methodology` page and navigation entry. It explains sour
 
 ## Release boundary
 
-All product changes remain on draft PRs. CI and preview success mean a change passed its configured checks; they do not establish source freshness, live cross-product runtime correctness or public-launch readiness. No draft PR was merged and no production deployment was initiated.
+All product changes remain on draft PRs. CI success means a change passed its configured checks; preview success is not live cross-product runtime verification. The current Vercel account build-rate limit blocks fresh previews for Brain PR #50 and Observatory PR #52. These checks do not establish source freshness, live runtime correctness or public-launch readiness. No draft PR was merged and no production deployment was initiated.
