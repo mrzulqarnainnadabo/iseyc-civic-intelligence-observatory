@@ -14,14 +14,14 @@
     "dataType": "Household survey: quarterly reports and anonymised microdata",
     "updateFrequency": "Quarterly reports since the revised methodology (Q4 2022 / Q1 2023 onward); release lag varies",
     "licence": "Access conditions are stated on each catalogue entry; check before reuse.",
-    "lastChecked": "2026-10-30",
-    "checkedHow": "Search-result review of NBS microdata catalogue pages",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official NBS Microdata Catalog reviewed 2026-12-10. The latest NLFS study located is Q2 2024–Q2 2025, last modified 2026-03-14. Its description states quarterly labour-force estimates with sufficient precision at national level; microdata access is through the catalogue's study access workflow.",
     "limitations": [
       "The catalogue describes the design as giving quarterly estimates with sufficient precision at national level; do not assume state-level precision.",
       "NBS revised the NLFS methodology in 2023; earlier labour-force figures may not be directly comparable.",
       "Survey estimates, not administrative records of jobs or programmes."
     ],
-    "notes": "Catalogue entries for Q1 2024 and Q2 2024 were seen in search results."
+    "notes": "No newer NLFS round was located in the official catalogue on 10 December 2026. The Q2 2024–Q2 2025 study covers Q3 2024, Q4 2024, Q1 2025 and Q2 2025 datasets. Preserve the 2023 methodology revision, survey weights and uncertainty; do not assume state or LGA precision from national-level design statements. Microdata reuse permissions remain dataset-specific."
   },
   {
     "id": "nbs-site",
@@ -196,8 +196,8 @@
     "id": "open-treasury",
     "publisher": "Office of the Accountant-General of the Federation",
     "name": "Open Treasury Portal",
-    "url": "http://opentreasury.gov.ng",
-    "urlStatus": "documented-not-reconfirmed",
+    "url": "https://opentreasury.gov.ng/",
+    "urlStatus": "confirmed",
     "sectors": [
       "public-finance",
       "governance"
@@ -208,15 +208,15 @@
     "dataType": "Payment and budget-performance reports (daily, monthly, quarterly)",
     "updateFrequency": "Policy launched 9 December 2019 requires daily reports for payments above N10 million (OAGF) and N5 million (MDAs)",
     "licence": "Not confirmed in this research pass. Read the publisher's terms before reuse.",
-    "lastChecked": null,
-    "checkedHow": "Search-result review of news and civil-society reports",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "HTTPS portal and official Open Treasury pages located on 2026-12-10. The 2026 FGN daily-payment report page lists downloadable Excel and PDF reports for January through October 2026; the portal FAQ says Excel is provided for public analysis while PDF is the original copy. Current completeness and direct file retrieval were not independently verified.",
     "limitations": [
       "Repeatedly reported gaps: an allAfrica/UDEME review dated 24 July 2026 says many daily reports are unavailable, for example January 2026.",
       "Earlier reviews (Daily Trust, Dataphyte, BudgIT) found missing or vague payment descriptions.",
       "Federal level only: state and local spending is not covered.",
       "A payment record does not show that a project was delivered."
     ],
-    "notes": "HTTP-only URL; documented-not-reconfirmed until HTTPS confirmation."
+    "notes": "Official portal exposes daily payment reports, daily treasury statements, monthly budget performance, monthly fiscal accounts, quarterly budget performance and quarterly MDA financial statements. Current 2026 indexed page lists January–October daily payment reports. The portal's stated publication thresholds and frequency do not establish that every report is actually available. No numeric observations are integrated; check payment descriptions, completeness and reuse terms before extraction."
   },
   {
     "id": "nocopo",
@@ -1128,15 +1128,15 @@
     "dataType": "Monthly CPI and inflation reports with PDF and spreadsheet tables; 2024 base year and 2023 weight reference period",
     "updateFrequency": "Monthly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS Microdata Catalog verified September 2026 CPI report (published 15 October 2026) and 2024 rebasing metadata",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official NBS CPI catalogue reviewed 2026-12-10. It lists the October 2026 CPI report as published 2026-11-16, available as a 2.46 MB ZIP containing a PDF report and Excel workbook. Report tables were not directly retrieved or transcribed in this review.",
     "limitations": [
       "Do not compare pre- and post-rebasing rates without a documented bridge and source methodology.",
       "Headline, food, core, urban, rural and other CPI series are different measures; label each.",
       "A national CPI rate is not a household-specific cost-of-living measure or a Kaduna South price.",
       "The latest listed report is not necessarily the latest available by the time a user reads the product; refresh the catalogue before presenting it as current."
     ],
-    "notes": "The NBS catalogue lists the September 2026 report as published 15 October 2026. CPI base year is 2024; weight reference period is 2023; the rebased basket covers 934 product varieties across 13 COICOP divisions."
+    "notes": "October 2026 report is the latest CPI release located in the official catalogue. The 2024 price base, 2023 weight reference period, 934 product varieties and 13 COICOP divisions remain the relevant methodology. NBS report tables and report-specific reuse conditions must be checked before any numeric observation is integrated."
   },
   {
     "id": "nbs-gdp-quarterly",
@@ -1581,14 +1581,14 @@
     "dataType": "Health indicator comparison and triangulation platform",
     "updateFrequency": "Underlying source-specific; not independently established",
     "licence": "See Federal Ministry of Health platform terms; reuse conditions not separately reviewed.",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "Federal Ministry of Health MSDAT page reviewed; platform purpose and source categories checked.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Federal Ministry of Health's official MSDAT platform and help pages reviewed 2026-12-10. The platform describes routine, survey and global-estimate source layers, with national, zonal, state and LGA aggregation. The help page says routine data are sourced from NHMIS/DHIS2 and that data are extracted, cleaned and reviewed before platform use. No public API or bulk-download contract was confirmed.",
     "limitations": [
       "The platform compares routine data, surveys and global estimates; these are not interchangeable.",
       "Every displayed indicator requires its own source, reference period, geography and method before reuse.",
       "A dashboard view is not independent verification of facility-level service availability."
     ],
-    "notes": "The Ministry describes MSDAT as a transparent view of key health indicators across routine, survey and global-estimate sources."
+    "notes": "Use MSDAT as a multi-source discovery and triangulation interface, not as a single dataset. Every metric must retain its underlying source class, definition, period, geographic aggregation and uncertainty/confidence range where available. Do not infer facility-level completeness from dashboard geography labels."
   },
   {
     "id": "health-facility-registry",
@@ -2651,5 +2651,66 @@
       "This is distinct from NCC subscription-based broadband penetration and should not be directly compared without explaining the definitions."
     ],
     "notes": "2024 Nigeria value: 41.21% of individuals; underlying series is from the ITU World Telecommunication/ICT Indicators Database."
+  },
+  {
+    "id": "nigeria-idsp",
+    "publisher": "Integrated Data Sharing Portal — participating Nigerian MDAs",
+    "name": "Nigeria Integrated Data Sharing Portal (IDSP)",
+    "url": "https://www.nigeriadata.gov.ng/",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "public-finance",
+      "employment",
+      "governance",
+      "agriculture",
+      "health",
+      "education"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "National portal; geographic scope varies by individual MDA dataset",
+    "geoLevel": "varies",
+    "dataType": "Catalogue and role-controlled sharing of macroeconomic and sector datasets from participating MDAs",
+    "updateFrequency": "Publisher- and dataset-specific; no common refresh cadence confirmed",
+    "licence": "The IDSP Data Management Policy classifies data as unrestricted or restricted and applies role-based access. Confirm the individual dataset's access and reuse conditions before extraction or redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official homepage reviewed 2026-12-10. It states 18 MDAs are onboarded and lists National Accounts, Prices and Demographic Indicators catalogues. The published Data Management Policy describes restricted/unrestricted data classifications and role-based access. Public API, anonymous bulk export and the completeness of the homepage's 5,000-resource claim were not verified.",
+    "limitations": [
+      "A portal catalogue entry does not prove that a dataset is publicly downloadable or licensed for republication.",
+      "Access and reuse depend on dataset classification and participating MDA permissions.",
+      "Publisher, reference period, geography, methodology and update frequency must be verified for each dataset.",
+      "The homepage's 5,000-resource statement is not treated as a verified coverage count."
+    ],
+    "notes": "Catalogue and controlled-access discovery source only. No public API or bulk-download contract was confirmed in this review; no numeric observations are integrated."
+  },
+  {
+    "id": "nbs-sdg-indicators",
+    "publisher": "National Bureau of Statistics (NBS) — Nigeria SDG Indicators",
+    "name": "Nigeria data for the Sustainable Development Goals indicators",
+    "url": "https://sdgs-nigeria.github.io/",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "public-finance",
+      "employment",
+      "governance",
+      "agriculture",
+      "health",
+      "education",
+      "infrastructure"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "National; indicator-specific disaggregation and years vary",
+    "geoLevel": "varies",
+    "dataType": "SDG global-indicator data portal with downloadable ZIP and accompanying reports",
+    "updateFrequency": "Irregular; portal states data last updated 15 December 2025",
+    "licence": "No clear reuse licence confirmed on the portal; verify NBS and underlying publisher terms before redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official NBS-attributed Nigeria SDG portal reviewed 2026-12-10. It identifies NBS as the National Statistical Office, offers a 2.3 MB all-data ZIP, and states the data were last updated 15 December 2025. The NBS Microdata Catalog's 'SDGs in Nigeria' study describes 17 thematic chapters and data gaps across the SDG framework.",
+    "limitations": [
+      "The portal's last stated data update is 15 December 2025; it is not a live 2026 feed.",
+      "Indicator reference years, definitions, data publishers and disaggregation vary by indicator.",
+      "The portal includes global indicator data and should not be treated as a complete local or state-level evidence base.",
+      "Underlying publisher and reuse terms must be checked before reproducing each indicator."
+    ],
+    "notes": "Catalogue/discovery source only in this review. Downloaded data archive and indicator-level metadata have not been extracted or reconciled into Observatory observations; no numeric observations are integrated."
   }
 ]
