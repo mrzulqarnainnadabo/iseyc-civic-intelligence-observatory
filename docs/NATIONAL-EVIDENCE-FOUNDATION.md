@@ -1,6 +1,6 @@
 # National evidence foundation
 
-**Current source-readiness assessment:** [National source readiness and product utility — 4 November 2026](./NATIONAL-SOURCE-READINESS-2026-11.md).
+**Current source-readiness assessment:** [National source readiness review — 10 December 2026](./NATIONAL-SOURCE-READINESS-2026-12-10.md). The [November assessment](./NATIONAL-SOURCE-READINESS-2026-11.md) remains the historical baseline.
 
 ## Positioning
 

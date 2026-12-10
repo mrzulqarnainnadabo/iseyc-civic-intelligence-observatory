@@ -1,0 +1,94 @@
+# Three-product execution ledger — 10 December 2026
+
+**Continuation baseline:** execution ledger dated 10 December 2026.  
+**Scope:** Nigeria Development & Evidence Observatory (NDEO), Civic Mandate Nigeria and Civic Brain.  
+**Protected boundary:** IDCC was not accessed or modified. No production merge, database change or production deployment was made.
+
+## Current repository baselines
+
+| Product | Repository | Main baseline |
+|---|---|---|
+| NDEO / Observatory | `mrzulqarnainnadabo/iseyc-civic-intelligence-observatory` | `e6bde2993ce0c39d1d70b82b78335d5794e153e9` |
+| Civic Mandate | `mrzulqarnainnadabo/2027-street-mandate` | `87f452bb6de036f07a1ae9f8f172695d34275059` |
+| Civic Brain | `mrzulqarnainnadabo/iseyc-civic-brain` | `ae22f27a48ff80bc980897fd72ac5648f1842f8f` |
+
+## Active draft pull requests
+
+| Product | PR / branch | Current head | State | Verified checks |
+|---|---|---|---|---|
+| Observatory identity | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/50) · `feat/ndeo-product-positioning` | `ecc246f374e1205e44164ce92e4a15576c0526f7` | Draft / open | Registry, typecheck, tests and build passed; latest Vercel preview is blocked by account build-rate limit (earlier preview passed) |
+| Civic Mandate learning-first | [PR #91](https://github.com/mrzulqarnainnadabo/2027-street-mandate/pull/91) · `feat/civic-literacy-first-experience` | `c052055371f456cec21577779562873a402f27a9` | Draft / open | Test/build, verification and Vercel preview passed |
+| Civic Brain identity | [PR #48](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/48) · `feat/brain-ndeo-branding` | `49d46e7b2dd2e60ec03ce7f6653b58680b7a346b` | Draft / open | Verification and Vercel preview passed |
+| Civic Brain Observatory consumer | [PR #50](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/50) · `feat/brain-observatory-source-snapshots` | `e61f5368478a9ae9261008bf30c3df275b4f989f` | Draft / open | CI passed at head `e61f5368478a9ae9261008bf30c3df275b4f989f`; latest Vercel preview is rate-limited |
+| Civic Brain broader alternative | [PR #49](https://github.com/mrzulqarnainnadabo/iseyc-civic-brain/pull/49) · `feat/observatory-source-snapshot-consumer-2026-12` | `51e463b10d0c1e033b22fa5609955cfad104f9d7` | Draft / open | CI and Vercel preview passed; broader structured-brief/UI changes and unverified candidate-source claims remain under review |
+| Observatory source audit + release ledger | [PR #52](https://github.com/mrzulqarnainnadabo/iseyc-civic-intelligence-observatory/pull/52) · `docs/national-source-audit-2026-12-10` | `b72b0335b050606781c97963c04802932dcc1d98` (verified code head) | Draft / open | Source registry, typecheck, tests and build passed at verified code head `b72b0335b050606781c97963c04802932dcc1d98`; Vercel preview is rate-limited |
+
+PR numbers are repository-specific. The Observatory and Brain each have a PR #50.
+
+## Milestone 1 — cross-product contracts
+
+**Implemented / statically verified**
+- Observatory source snapshot API uses a versioned `1.0.0` contract, curated source metadata and separate catalogue-only leads.
+- Civic Mandate public CommunityRecord route is GET-only and reads the published pulse; failures return a safe 503 response. Private intake is not part of the public records route.
+- Civic Brain now has a read-only consumer for Observatory `/api/evidence/source-snapshots`, with endpoint host/path checks, source-ID and publisher-host allowlists, contract validation, geographic coverage validation and no substitute values on failure.
+- Brain's trusted brief assembly admits all 104 current Observatory observations: 104/104 passed the consumer source allowlist and 104/104 passed the trusted-brief publisher-host check.
+- Catalogue-only source leads are kept separate from numeric observations. Official reporting is not described as independent corroboration. Missing/unreviewed values remain unknown, not zero.
+- Brain's new focused CI tests passed at commit `345d78b1843f9655614e57544d50ffff4c563bfc`.
+
+**Not yet verified**
+- Live production HTTP calls across all three public services were not completed in this execution environment; public-host DNS/network resolution failed. The contract code and CI mocks are not a substitute for a live success/empty/partial/unavailable smoke test.
+- Cross-product mobile/tablet/desktop user journeys remain to be tested against deployed previews.
+
+## Milestone 2 — evidence inventory and national source audit
+
+**Current Observatory inventory, main**
+- 104 curated observations.
+- 106 registered sources (including the newly catalogued NASCP public aggregate dashboard source).
+- 28 catalogue-only leads.
+- 12 reconciliation notes.
+- Source snapshot review date: 12 November 2026; this is not a current-live-feed claim.
+- Static validation confirmed all 104 observations resolve to registry sources and the Brain consumer/trusted-source allowlists accept all 104.
+- State budget discovery: 15 official state portals located, 3 additional official budget documents located, 18 states not reviewed in that discovery pass; Agora 2025 coverage is 35 states, with Rivers excluded. FCT is separate.
+
+**Source audit added in PR #52**
+- NBS CPI: October 2026 archive metadata surfaced, but direct archive retrieval and workbook extraction remain unverified. The NBS catalogue documents 2024 base year, 2023 weight reference and 934 varieties across 13 COICOP divisions.
+- NBS NLFS: catalogue surfaces Q2 2024–Q2 2025 and Q1 2024 studies; no 2026 release confirmed in this review. Do not infer state-level precision from national estimates.
+- Budget Office Q2 2026 BIR: public PDF listing published 7 November 2026; no extracted observations yet.
+- Open Treasury: report categories are discoverable, but HTTPS, completeness, current coverage and reuse terms remain unresolved.
+- IDSP: multi-MDA catalogue and role-based sharing portal; dataset-level access class, export/API and licence must be checked individually.
+- Nigeria SDG portal: bundle states last updated 15 December 2025; stale for current 2026 claims.
+- No new numeric dataset has been integrated in this milestone. Health-source review also confirmed that the HFR API is read-only but requires an approved API key; MSDAT/NHMIS data exports require dataset-level access review; NASCP public aggregate dashboards must remain separate from restricted internal patient-level systems.
+
+## Milestone 3 — Civic Mandate learning-first completion
+
+PR #91 retains the human-review and published-only boundaries and adds the learning-first route. The current branch contains nine learning subjects, including rights, responsibilities, government structure, participation, public information, public institutions, community development and responsible institutional engagement. The final three sections were added in commit `2d5bc35b0c718f604d7be7a7eb2dfd9dba8f381d`; subsequent README methodology-link updates are in `c052055371f456cec21577779562873a402f27a9`. Current CI and Vercel preview passed.
+
+The live production product has not been changed because PR #91 remains draft and unmerged.
+
+## Milestone 4 — Civic Brain overlap reconciliation
+
+- Original PRs #41 and #44 are closed and unmerged.
+- PR #49 (`feat/observatory-source-snapshot-consumer-2026-12`) is currently open as a broader alternative. It includes additional structured-brief and interface changes; its body also names CBN and Ministry of Finance observations that are not present in the current Observatory main source-snapshot dataset. Those source claims must be reconciled before any acceptance.
+- PR #49 also touches Civic Brain header/footer/pilot-note components, overlapping branding PR #48. Preserve the approved official wordmark, but reconcile the overlapping shell changes before choosing a single merge sequence.
+- PR #50 (`feat/brain-observatory-source-snapshots`) is the narrower alternative. It adds the read-only consumer, source-attribution rules and fail-safe tests without the wider UI/brief-engine changes.
+- Both remain drafts. Select one after code/source review; do not merge both or duplicate the consumer. No duplicate evidence registry was introduced.
+
+## Milestone 5 — public methodology
+
+PR #50 in the Observatory repository now carries the in-app `/methodology` page and navigation entry. It explains source assessment, evidence classes, geography, indicator interpretation, public finance, community-record boundaries, corrections and limitations. PR #52 is now limited to the December source-readiness audit, source-registry review metadata and this execution ledger; it does not duplicate the route or page. After release review, merge PR #52 before PR #50 so the updated source-readiness link in the Observatory foundation document resolves.
+
+## Blockers / not yet implemented
+
+1. Live cross-product production smoke tests and end-to-end journeys across mobile, tablet and desktop.
+2. Direct acquisition and validation of the NBS October 2026 CPI workbook.
+3. Extraction and validation of the Budget Office Q2 2026 BIR PDF.
+4. HFR API key approval or guest-form download, plus written data-use terms; MSDAT/NHMIS export and methodology review; NASCP public aggregate-series vintage and reuse review.
+5. Open Treasury HTTPS, completeness, access and reuse review.
+6. IDSP dataset-specific access and licensing review.
+7. Fresh national SDG source bundle and metadata reconciliation.
+8. Additional verified national dataset integrations; none were added in this execution.
+9. Final public-methodology review and release acceptance.
+
+## Release boundary
+
+All product changes remain on draft PRs. CI success means a change passed its configured checks; preview success is not live cross-product runtime verification. The current Vercel account build-rate limit blocks fresh previews for Brain PR #50 and Observatory PR #52. These checks do not establish source freshness, live runtime correctness or public-launch readiness. No draft PR was merged and no production deployment was initiated.

@@ -14,14 +14,14 @@
     "dataType": "Household survey: quarterly reports and anonymised microdata",
     "updateFrequency": "Quarterly reports since the revised methodology (Q4 2022 / Q1 2023 onward); release lag varies",
     "licence": "Access conditions are stated on each catalogue entry; check before reuse.",
-    "lastChecked": "2026-10-30",
-    "checkedHow": "Search-result review of NBS microdata catalogue pages",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS microdata catalogue featured studies and study metadata reviewed.",
     "limitations": [
       "The catalogue describes the design as giving quarterly estimates with sufficient precision at national level; do not assume state-level precision.",
       "NBS revised the NLFS methodology in 2023; earlier labour-force figures may not be directly comparable.",
       "Survey estimates, not administrative records of jobs or programmes."
     ],
-    "notes": "Catalogue entries for Q1 2024 and Q2 2024 were seen in search results."
+    "notes": "The catalogue currently surfaces the combined NLFS Q2 2024–Q2 2025 study and Q1 2024 study. No 2026 NLFS release was confirmed in this review. The survey is designed for quarterly national estimates; do not assume state-level precision or derive population totals beyond the published design."
   },
   {
     "id": "nbs-site",
@@ -155,17 +155,17 @@
     "geographicCoverage": "National, with state-validated facility records",
     "geoLevel": "facility",
     "dataType": "Facility registry (public web application)",
-    "updateFrequency": "Continuous updating by state registration offices, per the registry's own guidelines",
+    "updateFrequency": "Registry update frequency is publisher-controlled; API exposes read-only current records. Confirm timestamps and change history in an approved API response.",
     "licence": "Not confirmed in this research pass. Read the publisher's terms before reuse.",
-    "lastChecked": "2026-11-04",
-    "checkedHow": "Official Federal Ministry of Health HFR API documentation checked; read-only GET API, API-key authentication and facility endpoint documented.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official Nigeria Health Facility Registry API documentation reviewed.",
     "limitations": [
       "API access requires an approved API key sent in the X-API-Key header; unauthenticated public API ingestion is not available.",
       "The API documentation lists a national facility registry but does not establish that each facility is currently functional, staffed or stocked.",
       "Facility status, ownership, service availability and last-validation fields must be inspected per returned record before use.",
       "Do not equate registered facilities with operational facilities."
     ],
-    "notes": "API base: https://backend.hfr.fmohconnect.gov.ng/api/v1. FHIR R4 base: https://backend.hfr.fmohconnect.gov.ng/api/fhir. Key request is required; no key is stored in this repository."
+    "notes": "The API documentation describes read-only REST v1 and FHIR R4 JSON interfaces covering facilities across all 36 states and the FCT. API key approval is required. Confirm data-use conditions, facility identifiers, record freshness, duplicates and completeness before ingestion. Registration is not proof of functionality or quality. A separate public data-download request page is available at https://hfr.fmohconnect.gov.ng/datadownloads and requires a guest form."
   },
   {
     "id": "budget-office",
@@ -1128,15 +1128,15 @@
     "dataType": "Monthly CPI and inflation reports with PDF and spreadsheet tables; 2024 base year and 2023 weight reference period",
     "updateFrequency": "Monthly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS Microdata Catalog verified September 2026 CPI report (published 15 October 2026) and 2024 rebasing metadata",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS microdata catalogue metadata and indexed October 2026 release listing reviewed; direct archive retrieval and spreadsheet extraction not completed.",
     "limitations": [
       "Do not compare pre- and post-rebasing rates without a documented bridge and source methodology.",
       "Headline, food, core, urban, rural and other CPI series are different measures; label each.",
       "A national CPI rate is not a household-specific cost-of-living measure or a Kaduna South price.",
       "The latest listed report is not necessarily the latest available by the time a user reads the product; refresh the catalogue before presenting it as current."
     ],
-    "notes": "The NBS catalogue lists the September 2026 report as published 15 October 2026. CPI base year is 2024; weight reference period is 2023; the rebased basket covers 934 product varieties across 13 COICOP divisions."
+    "notes": "NBS catalogue metadata describes 2024 price base, 2023 weight reference, 934 product varieties and 13 COICOP divisions. Search-index metadata surfaced an October 2026 CPI archive dated 16 November 2026, but the directly opened catalogue view exposed older visible materials; verify the archive and workbook directly before extracting or publishing values."
   },
   {
     "id": "nbs-gdp-quarterly",
@@ -1581,14 +1581,14 @@
     "dataType": "Health indicator comparison and triangulation platform",
     "updateFrequency": "Underlying source-specific; not independently established",
     "licence": "See Federal Ministry of Health platform terms; reuse conditions not separately reviewed.",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "Federal Ministry of Health MSDAT page reviewed; platform purpose and source categories checked.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Current Federal Ministry of Health MSDAT landing page and legacy platform help material reviewed.",
     "limitations": [
       "The platform compares routine data, surveys and global estimates; these are not interchangeable.",
       "Every displayed indicator requires its own source, reference period, geography and method before reuse.",
       "A dashboard view is not independent verification of facility-level service availability."
     ],
-    "notes": "The Ministry describes MSDAT as a transparent view of key health indicators across routine, survey and global-estimate sources."
+    "notes": "The current FMoH page describes MSDAT as a multi-source health indicator platform drawing from routine, survey and global-estimate sources. Legacy help material describes national, zonal, state, LGA and facility views; current geographic availability, export/API and reuse terms must be revalidated. Keep source family, method and reference period distinct for each metric."
   },
   {
     "id": "health-facility-registry",
@@ -1604,16 +1604,16 @@
     "geographicCoverage": "All 36 states and FCT; facility coverage depends on registry records",
     "geoLevel": "facility",
     "dataType": "National health-facility register and read-only REST/FHIR APIs",
-    "updateFrequency": "Registry updates; cadence not stated",
+    "updateFrequency": "Registry update frequency is publisher-controlled; API exposes read-only current records. Confirm timestamps and change history in an approved API response.",
     "licence": "API key required; obtain written access and reuse conditions before ingestion.",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "Official NHFR public portal and developer documentation reviewed.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official Nigeria Health Facility Registry API documentation reviewed.",
     "limitations": [
       "External API requires an approved API key; no authenticated data has been ingested.",
       "Registered facility does not prove the facility is open, staffed, stocked or providing services.",
       "Facility records must be deduplicated and checked for status, ownership, coordinates and update dates."
     ],
-    "notes": "The public developer page documents read-only REST and FHIR endpoints with API-key authentication. Access request is a dependency for automated facility data."
+    "notes": "The API documentation describes read-only REST v1 and FHIR R4 JSON interfaces covering facilities across all 36 states and the FCT. API key approval is required. Confirm data-use conditions, facility identifiers, record freshness, duplicates and completeness before ingestion. Registration is not proof of functionality or quality. A separate public data-download request page is available at https://hfr.fmohconnect.gov.ng/datadownloads and requires a guest form."
   },
   {
     "id": "federal-ministry-health-reports",
@@ -2394,14 +2394,14 @@
     "dataType": "Federal Q2 2026 budget implementation, revenue and expenditure report",
     "updateFrequency": "Quarterly",
     "licence": "Official federal government report; document-specific reuse conditions not separately confirmed.",
-    "lastChecked": "2026-11-12",
-    "checkedHow": "Official Budget Office page reviewed; page lists the 2.1 MB PDF as published 7 November 2026. Both Download and View actions redirected to a login page during this review.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Budget Office Q2 2026 report detail page and quarterly report index reviewed; published 7 November 2026, PDF listed at approximately 2.1 MB. Direct extraction not completed.",
     "limitations": [
       "The PDF could not be accessed through the public Download or View actions during this review.",
       "No numeric observations have been transcribed from this report.",
       "Do not infer federal sector execution from the appropriation alone."
     ],
-    "notes": "Published 7 November 2026; document access currently redirects to a login page."
+    "notes": "Federal Q2 2026 Budget Implementation Report. Public document candidate only; no numeric observations have been transcribed from this report in this review."
   },
   {
     "id": "state-house-2025-extension-dec2026",
@@ -2651,5 +2651,30 @@
       "This is distinct from NCC subscription-based broadband penetration and should not be directly compared without explaining the definitions."
     ],
     "notes": "2024 Nigeria value: 41.21% of individuals; underlying series is from the ITU World Telecommunication/ICT Indicators Database."
+  },
+  {
+    "id": "nascp-public-dashboards",
+    "publisher": "National AIDS, Viral Hepatitis and STI Control Programme (NASCP), Federal Ministry of Health and Social Welfare",
+    "name": "NASCP public data and dashboards",
+    "url": "https://www.nascp.gov.ng/data-and-dashboards/",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "health"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "National and subnational aggregates where exposed by each public dashboard; verify per series",
+    "geoLevel": "varies",
+    "dataType": "Public aggregated HIV programme indicators and dashboard links; internal NDR/NDARS platforms are separate access-controlled systems",
+    "updateFrequency": "Dashboard-specific; not confirmed",
+    "licence": "Not confirmed. Verify dashboard-specific reuse and attribution conditions before redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official NASCP data and dashboards index reviewed.",
+    "limitations": [
+      "Public dashboard series, definitions, reference periods and geographic coverage must be assessed individually.",
+      "Do not infer patient-level outcomes from aggregated programme indicators.",
+      "Do not access or ingest restricted internal NDR/NDARS or identifiable patient records.",
+      "Dashboard publication does not establish completeness or independent verification."
+    ],
+    "notes": "Candidate source for public aggregate HIV programme indicators only. Keep any internal restricted data outside the Observatory."
   }
 ]
