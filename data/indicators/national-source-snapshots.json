@@ -2552,9 +2552,6 @@
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
-        "education",
-        "health",
-        "software-technology",
         "civic"
       ],
       "sourceUpdateDate": "2026-11-24",
@@ -2579,9 +2576,6 @@
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
-        "education",
-        "health",
-        "software-technology",
         "civic"
       ],
       "sourceUpdateDate": "2026-11-24",
@@ -2606,9 +2600,6 @@
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
-        "education",
-        "health",
-        "software-technology",
         "civic"
       ],
       "sourceUpdateDate": "2026-11-24",
@@ -2633,9 +2624,6 @@
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
-        "education",
-        "health",
-        "software-technology",
         "civic"
       ],
       "sourceUpdateDate": "2026-11-24",
@@ -2660,9 +2648,6 @@
       "geoLevel": "national",
       "geographicCoverage": "Nigeria",
       "departments": [
-        "education",
-        "health",
-        "software-technology",
         "civic"
       ],
       "sourceUpdateDate": "2026-11-24",
@@ -2694,9 +2679,6 @@
       "sourceUrl": "https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf",
       "sourceUpdateDate": "2026-12-07",
       "departments": [
-        "education",
-        "health",
-        "software-technology",
         "civic"
       ],
       "interpretation": "The Ministry of Finance's 7 December 2026 economic update reports Q3 2026 real GDP growth of 4.99% year-on-year, attributing the figure to NBS; it reports 4.43% for Q2 2026.",
@@ -2717,9 +2699,6 @@
       "status": "partial",
       "note": "The official NBS catalogue lists the October 2026 CPI report, published 16 November 2026, as a ZIP containing PDF and XLSX tables. CBN Communique No.165 dated 24 November reproduces October headline inflation 14.06%, core 10.78% and food 19.13%; these are separately attributed to CBN in the Observatory. The original NBS workbook/PDF tables have not yet been extracted and validated as direct NBS observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
       "departments": [
-        "health",
-        "education",
-        "software-technology",
         "civic"
       ]
     },
@@ -3060,9 +3039,6 @@
       "status": "partial",
       "note": "The official NBS catalogue lists the Q3 2026 GDP report, published 30 November 2026. The Federal Ministry of Finance's 7 December 2026 economic update reproduces 4.99% real GDP growth year-on-year and attributes it to NBS; that observation is separately attributed to the Ministry in this Observatory. The original NBS PDF/XLSX tables have not yet been extracted and validated as direct NBS observations.",
       "departments": [
-        "education",
-        "health",
-        "software-technology",
         "civic"
       ]
     }
