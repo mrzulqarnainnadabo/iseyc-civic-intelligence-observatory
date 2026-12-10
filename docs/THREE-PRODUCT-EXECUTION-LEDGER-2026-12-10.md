@@ -56,7 +56,7 @@ PR numbers are repository-specific. The Observatory and Brain each have a PR #50
 - Open Treasury: report categories are discoverable, but HTTPS, completeness, current coverage and reuse terms remain unresolved.
 - IDSP: multi-MDA catalogue and role-based sharing portal; dataset-level access class, export/API and licence must be checked individually.
 - Nigeria SDG portal: bundle states last updated 15 December 2025; stale for current 2026 claims.
-- No new numeric dataset has been integrated in this milestone.
+- No new numeric dataset has been integrated in this milestone. Health-source review also confirmed that the HFR API is read-only but requires an approved API key; MSDAT/NHMIS data exports require dataset-level access review; NASCP public aggregate dashboards must remain separate from restricted internal patient-level systems.
 
 ## Milestone 3 — Civic Mandate learning-first completion
 
@@ -80,11 +80,12 @@ PR #52 adds an in-app `/methodology` page and navigation entry. It explains sour
 1. Live cross-product production smoke tests and end-to-end journeys across mobile, tablet and desktop.
 2. Direct acquisition and validation of the NBS October 2026 CPI workbook.
 3. Extraction and validation of the Budget Office Q2 2026 BIR PDF.
-4. Open Treasury HTTPS, completeness, access and reuse review.
-5. IDSP dataset-specific access and licensing review.
-6. Fresh national SDG source bundle and metadata reconciliation.
-7. Additional verified national dataset integrations; none were added in this execution.
-8. Final public-methodology review and release acceptance.
+4. HFR API key approval and data-use terms; MSDAT/NHMIS export and methodology review; NASCP public aggregate-series vintage and reuse review.
+5. Open Treasury HTTPS, completeness, access and reuse review.
+6. IDSP dataset-specific access and licensing review.
+7. Fresh national SDG source bundle and metadata reconciliation.
+8. Additional verified national dataset integrations; none were added in this execution.
+9. Final public-methodology review and release acceptance.
 
 ## Release boundary
 
