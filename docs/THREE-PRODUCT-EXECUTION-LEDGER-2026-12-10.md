@@ -58,7 +58,7 @@ PR numbers are repository-specific. The Observatory and Brain each have a PR #50
 - Open Treasury: report categories are discoverable, but HTTPS, completeness, current coverage and reuse terms remain unresolved.
 - IDSP: multi-MDA catalogue and role-based sharing portal; dataset-level access class, export/API and licence must be checked individually.
 - Nigeria SDG portal: bundle states last updated 15 December 2025; stale for current 2026 claims.
-- Three national economic observations from the Federal Ministry of Finance's 7 December 2026 update are added in dependent branch `feat/national-economic-update-2026-12` (proposed PR #53): Q3 2026 official national-accounts GDP growth estimate 4.99%, October headline inflation 14.06%, and October food inflation 19.13%. They are explicitly attributed to the Ministry report, which cites NBS; the primary NBS tables were not extracted. In that branch, both Brain candidate consumers accept all 107 observations through their source and trusted-publisher allowlists; their focused CI checks passed after the Ministry host/source was added. Health-source review also confirmed that the HFR API is read-only but requires an approved API key; MSDAT/NHMIS data exports require dataset-level access review; NASCP public aggregate dashboards must remain separate from restricted internal patient-level systems.
+- Three national economic observations from the Federal Ministry of Finance's 7 December 2026 update are added in dependent branch `feat/national-economic-update-2026-12` (PR #59): Q3 2026 official national-accounts GDP growth estimate 4.99%, October headline inflation 14.06%, and October food inflation 19.13%. They are explicitly attributed to the Ministry report, which cites NBS; the primary NBS tables were not extracted. In that branch, both Brain candidate consumers accept all 107 observations through their source and trusted-publisher allowlists; their focused CI checks passed after the Ministry host/source was added. Health-source review also confirmed that the HFR API is read-only but requires an approved API key; MSDAT/NHMIS data exports require dataset-level access review; NASCP public aggregate dashboards must remain separate from restricted internal patient-level systems.
 
 ## Milestone 3 — Civic Mandate learning-first completion
 
@@ -69,10 +69,10 @@ The live production product has not been changed because PR #91 remains draft an
 ## Milestone 4 — Civic Brain overlap reconciliation
 
 - Original PRs #41 and #44 are closed and unmerged.
-- PR #49 (`feat/observatory-source-snapshot-consumer-2026-12`) is currently open as a broader alternative. It includes additional structured-brief and interface changes; its body also names CBN and Ministry of Finance observations that are not present in the current Observatory main source-snapshot dataset. Those source claims must be reconciled before any acceptance.
-- PR #49 also touches Civic Brain header/footer/pilot-note components, overlapping branding PR #48. Preserve the approved official wordmark, but reconcile the overlapping shell changes before choosing a single merge sequence.
-- PR #50 (`feat/brain-observatory-source-snapshots`) is the narrower alternative. It adds the read-only consumer, source-attribution rules and fail-safe tests without the wider UI/brief-engine changes.
-- Both remain drafts. Select one after code/source review; do not merge both or duplicate the consumer. No duplicate evidence registry was introduced.
+- PR #49 (`feat/observatory-source-snapshot-consumer-2026-12`) is the preferred integrated draft. It adds the read-only consumer, structured Civic Brief, evidence overview, source/verification labels and fail-safe tests. Its CI passed at head `211f0752af19549ce38afd62af8beddde0d26000`.
+- The CBN source remains a catalogue lead only. The Ministry's three observations are proposed in dependent Observatory PR #59 and are not in current `main`; do not treat them as live until PR #59 is accepted and deployed.
+- PR #49 also touches Civic Brain header/footer/pilot-note components, overlapping branding PR #48. Preserve the approved official wordmark and reconcile the shell changes before merging PR #49.
+- The narrower Brain PR #50 was closed as superseded after its source consumer and fail-safe test coverage were incorporated into PR #49. No code was merged from the narrower PR. The original PRs #41 and #44 are also closed and unmerged. No duplicate evidence registry was introduced.
 
 ## Milestone 5 — public methodology
 
@@ -80,15 +80,14 @@ PR #50 in the Observatory repository now carries the in-app `/methodology` page 
 
 ## Blockers / not yet implemented
 
-1. Live cross-product production smoke tests and end-to-end journeys across mobile, tablet and desktop.
-2. Direct acquisition and validation of the NBS October 2026 CPI workbook.
+1. Live cross-product production smoke tests and end-to-end journeys across mobile, tablet and desktop; the current network environment cannot resolve the production API hosts.
+2. Direct acquisition and validation of the NBS October 2026 CPI workbook. Search-index metadata surfaces an October ZIP, but the opened catalogue page still shows older material through June 2026 and the direct archive URL could not be retrieved.
 3. Extraction and validation of the Budget Office Q2 2026 BIR PDF.
 4. HFR API key approval or guest-form download, plus written data-use terms; MSDAT/NHMIS export and methodology review; NASCP public aggregate-series vintage and reuse review.
 5. Open Treasury HTTPS, completeness, access and reuse review.
 6. IDSP dataset-specific access and licensing review.
 7. Fresh national SDG source bundle and metadata reconciliation.
-8. Primary NBS CPI workbook and Budget Office Q2 2026 BIR extraction; the Ministry's secondary official report is the only new numeric integration in this branch.
-9. Final public-methodology review and release acceptance.
+8. Final public-methodology review and release acceptance. Updated Vercel previews are also rate-limited, preventing current-head visual review for several draft PRs.
 
 ## Dependency-aware release order (not an approval to merge)
 
