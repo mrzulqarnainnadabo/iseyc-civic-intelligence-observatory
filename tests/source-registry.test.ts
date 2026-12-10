@@ -19,7 +19,7 @@ describe("national source registry", () => {
       "who-gho-nigeria", "nphcda-phc-progress-2025", "nphcda-phc-functionality-dashboard",
       "federal-ministry-health-msdat", "health-facility-registry", "federal-state-health-report-2024",
       "nitda-dl4all-dashboard", "naseni-innovation-hub", "isn-hub-assessment-2026", "ondi-innovation",
-      "nbs-cpi-monthly", "nbs-gdp-quarterly", "cbn-statistics", "imf-article-iv-2026", "imf-weo-oct-2026",
+      "nbs-cpi-monthly", "nbs-gdp-quarterly", "cbn-statistics", "imf-article-iv-2026", "imf-weo-oct-2026", "fmf-economic-update-2026-12-07",
       "budget-office-federal", "inec-voter-register-pvc", "nimc-enrolment-oct-2025",
     ]) expect(ids.has(id), id).toBe(true);
   });
