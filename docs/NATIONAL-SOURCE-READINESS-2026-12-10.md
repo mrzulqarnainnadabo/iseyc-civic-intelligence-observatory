@@ -4,7 +4,7 @@
 
 ## Executive decision
 
-The Observatory source registry now contains 106 source entries and remains a discovery and assessment catalogue—not proof of ingestion. The national source-snapshot API currently exposes 104 curated observations, 28 catalogue-only leads and 12 reconciliation notes, last checked 12 November 2026. These are dated transcriptions, not live publisher feeds. Refreshing the source inventory does not make those observations current.
+The Observatory source registry contains 107 source entries in this branch and remains a discovery and assessment catalogue—not proof of ingestion. The source-snapshot branch now contains 107 curated observations (104 baseline observations plus three Ministry-attributed economic observations), 28 catalogue-only leads and 12 reconciliation notes. The original 104 observations retain their 12 November 2026 review baseline; each new observation carries its own 7 December 2026 source date. These are dated transcriptions, not live publisher feeds. Refreshing the source inventory does not make those observations current.
 
 This branch adds three dated observations from the Federal Ministry of Finance's 7 December 2026 economic update: Q3 2026 real GDP growth (4.99%), October 2026 headline inflation (14.06%) and October 2026 food inflation (19.13%). They are attributed to the Ministry report, which cites NBS; they are not direct NBS data extracts. No new primary NBS, Budget Office, Open Treasury, IDSP, labour-force or SDG dataset was ingested. NBS CPI and the Budget Office Q2 2026 federal Budget Implementation Report remain candidates requiring direct extraction, methodology review and row-level validation.
 
