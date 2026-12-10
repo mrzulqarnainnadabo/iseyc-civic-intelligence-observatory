@@ -23,6 +23,9 @@ assert.ok(data.observations.some((item) => item.id === 'ncc-broadband-penetratio
 assert.ok(data.observations.some((item) => item.id === 'ncc-broadband-subscriptions-sep-2026' && item.value === 128020463));
 assert.ok(data.observations.some((item) => item.id === 'world-bank-nigeria-internet-use-2024' && item.value === 41.21));
 assert.ok(data.observations.some((item) => item.id === 'fmf-q3-2026-real-gdp-growth' && item.value === 4.99 && item.referencePeriod === 'Q3 2026'));
+const fmfGdpObservation = data.observations.find((item) => item.id === 'fmf-q3-2026-real-gdp-growth');
+assert.match(fmfGdpObservation.measurementType, /official national-accounts estimate/i);
+assert.ok(fmfGdpObservation.limitations.some((item) => /may be revised/i.test(item)));
 assert.ok(data.observations.some((item) => item.id === 'fmf-oct-2026-headline-inflation' && item.value === 14.06 && item.referencePeriod === 'October 2026'));
 assert.ok(data.observations.some((item) => item.id === 'fmf-oct-2026-food-inflation' && item.value === 19.13 && item.referencePeriod === 'October 2026'));
 const fmfSource = sourceById.get('fmf-economic-update-2026-12-07');
