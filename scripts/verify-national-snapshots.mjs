@@ -15,6 +15,8 @@ assert.equal(data.schemaVersion, '1.0.0');
 assert.equal(data.checkedAt, '2026-11-12');
 assert.ok(data.observations.length >= 104, 'source snapshots must cover national, state and sector domains');
 assert.ok(data.catalogOnlySources.length >= 28, 'catalogue must include all current source gaps and partial integrations');
+assert.ok(data.catalogOnlySources.some((item) => item.id === 'nbs-gdp-quarterly' && item.status === 'partial'));
+assert.ok(!data.observations.some((item) => item.sourceId === 'nbs-gdp-quarterly'), 'NBS Q3 2026 GDP remains catalogue-only until the official workbook is extracted and validated');
 assert.ok(registry.length >= 105, 'registry must retain current source coverage');
 assert.deepEqual(registryCopy, registry, 'source registry copies must remain identical');
 const sourceById = new Map(registry.map((item) => [item.id, item]));
