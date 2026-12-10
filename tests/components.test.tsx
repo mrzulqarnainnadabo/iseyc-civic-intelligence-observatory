@@ -15,6 +15,7 @@ import Evidence from '../src/pages/Evidence';
 import Accountability from '../src/pages/Accountability';
 import Briefs from '../src/pages/Briefs';
 import Issues from '../src/pages/Issues';
+import Methodology from '../src/pages/Methodology';
 
 let bundle: Bundle;
 beforeAll(async () => { bundle = await loadBundle(); });
@@ -97,5 +98,15 @@ describe('pages', () => {
     fireEvent.change(screen.getByLabelText('State'), { target: { value: 'kaduna' } });
     expect(screen.getByRole('heading', { name: /Civic Intelligence Brief: All sectors, Kaduna/ })).toBeInTheDocument();
     expect(screen.getByText(/Community submissions are not a representative survey/)).toBeInTheDocument();
+  });
+});
+
+describe('NDEO public methodology', () => {
+  it('explains evidence provenance, geography, public finance and correction limits', () => {
+    render(wrap(<Methodology />));
+    expect(screen.getByRole('heading', { name: 'Methodology' })).toBeInTheDocument();
+    expect(screen.getByText(/A national figure is not copied into a state or LGA field/)).toBeInTheDocument();
+    expect(screen.getByText(/Budget appropriation, release, cash disbursement/)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /request an evidence correction from ISEYC/i })).toHaveAttribute('href', expect.stringContaining('mailto:'));
   });
 });
