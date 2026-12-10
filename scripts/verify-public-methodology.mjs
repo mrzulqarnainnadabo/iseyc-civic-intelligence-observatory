@@ -13,4 +13,7 @@ for (const section of ['How evidence enters the Observatory', 'Source selection 
 assert.match(page, /unknown—not zero/);
 assert.match(page, /iseycglobal@gmail\.com/);
 assert.match(page, /2027-street-mandate\.vercel\.app\/methodology/);
+assert.match(page, /hfr\.fmohconnect\.gov\.ng\/developers/);
+assert.match(page, /fmohconnect\.gov\.ng\/msdat/);
+assert.match(page, /fmohconnect\.gov\.ng\/nhmis-annual-reports/);
 console.log('Public methodology route, content and correction path checks passed.');
