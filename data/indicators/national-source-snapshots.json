@@ -2888,6 +2888,17 @@
         "health",
         "education"
       ]
+    },
+    {
+      "id": "nbs-gdp-quarterly",
+      "title": "NBS Q3 2026 GDP report and quarterly national accounts tables",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
+      "status": "partial",
+      "note": "Official NBS catalogue lists the Q3 2026 GDP report as published 30 November 2026, available as a 1.48 MB ZIP containing a PDF report and Excel workbook. The file has not yet been extracted and validated into an Observatory numeric observation; series definitions and report-specific reuse conditions remain to be checked.",
+      "departments": [
+        "civic"
+      ]
     }
   ],
   "reconciliationNotes": [
