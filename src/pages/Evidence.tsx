@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useBundle } from '../lib/data';
 import { useAdapter } from '../lib/hooks';
 import { Section, Card } from '../design/layout';
@@ -130,6 +131,7 @@ export default function Evidence() {
 
   return <>
     <header className="page-heading"><h1>Evidence</h1><span className="page-heading__meta">Public sources and observations</span></header>
+    <p className="muted"><Link to="/methodology">How evidence is selected, interpreted and corrected →</Link></p>
     <ElectoralParticipation />
     <StateElectionSnapshots />
     <Section title="National indicators" id="indicators">
