@@ -854,7 +854,8 @@
     "sectors": [
       "public-finance",
       "employment",
-      "governance"
+      "governance",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "Primarily national macroeconomic and financial series; geographic granularity varies by series",
@@ -984,7 +985,8 @@
     "sectors": [
       "public-finance",
       "employment",
-      "governance"
+      "governance",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "National macroeconomic indicators and international aggregates",
@@ -1120,7 +1122,8 @@
     "sectors": [
       "public-finance",
       "governance",
-      "employment"
+      "employment",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "National, urban/rural and state profiles where provided in each release",
@@ -1149,7 +1152,8 @@
       "employment",
       "governance",
       "agriculture",
-      "infrastructure"
+      "infrastructure",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "National quarterly national accounts; sectoral and industry breakdowns",
@@ -1448,7 +1452,8 @@
     "sectors": [
       "public-finance",
       "employment",
-      "governance"
+      "governance",
+      "economy"
     ],
     "kind": "official-data",
     "geographicCoverage": "Nigeria (national macroeconomic aggregates)",
@@ -2676,5 +2681,31 @@
       "Dashboard publication does not establish completeness or independent verification."
     ],
     "notes": "Candidate source for public aggregate HIV programme indicators only. Keep any internal restricted data outside the Observatory."
+  },
+  {
+    "id": "fmf-economic-update-2026-12-07",
+    "publisher": "Federal Ministry of Finance, Nigeria",
+    "name": "Nigeria Economic Update — 7 December 2026",
+    "url": "https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "economy"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "Nigeria",
+    "geoLevel": "national",
+    "dataType": "Official Ministry economic update summarising the national-accounts GDP estimate and CPI indicators attributed to NBS; report also includes CBN and other publisher data.",
+    "updateFrequency": "Ad hoc Ministry update; underlying GDP series quarterly and CPI series monthly.",
+    "licence": "Official government publication. Confirm document-specific reuse terms before redistribution.",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Official Ministry of Finance PDF dated 7 December 2026 reviewed; pages 8 and 27 inspected; GDP value cross-checked against the Ministry's 30 November 2026 release.",
+    "limitations": [
+      "The immediate publisher is the Federal Ministry of Finance; the report attributes GDP and CPI figures to NBS. These are not direct NBS dataset extracts.",
+      "GDP is quarterly year-on-year real growth; CPI figures are monthly year-on-year inflation rates. They are different measures and periods.",
+      "National aggregates do not establish state, LGA or household-specific conditions.",
+      "The Ministry update is an official summary; primary NBS tables and methodology files were not extracted in this review.",
+      "GDP growth is an official national-accounts estimate, not a directly observed count or household welfare measure."
+    ],
+    "notes": "Three national observations are transcribed from the Ministry's 7 December 2026 update: Q3 2026 official national-accounts real GDP growth estimate 4.99% y/y; October 2026 headline inflation 14.06% y/y; October 2026 food inflation 19.13% y/y. Attribute to the Ministry report, which cites NBS."
   }
 ]

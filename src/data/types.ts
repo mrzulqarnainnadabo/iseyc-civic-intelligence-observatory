@@ -2,7 +2,7 @@
 
 export type Sector =
   | 'education' | 'health' | 'security' | 'infrastructure'
-  | 'water-sanitation' | 'employment' | 'public-finance' | 'governance'
+  | 'water-sanitation' | 'employment' | 'economy' | 'public-finance' | 'governance'
   | 'agriculture' | 'environment' | 'digital-inclusion' | 'telecommunications';
 
 /** The five evidence classes the product must keep distinct. */
@@ -190,14 +190,14 @@ export interface ObservatoryAdapter {
 
 export const SECTOR_LABEL: Record<Sector, string> = {
   education: 'Education', health: 'Healthcare', security: 'Security', infrastructure: 'Infrastructure',
-  'water-sanitation': 'Water and sanitation', employment: 'Employment and livelihoods',
+  'water-sanitation': 'Water and sanitation', employment: 'Employment and livelihoods', economy: 'Economy and macroeconomic indicators',
   'public-finance': 'Public finance and budgets', governance: 'Governance and service delivery',
   agriculture: 'Agriculture', environment: 'Environment',
   'digital-inclusion': 'Digital inclusion', telecommunications: 'Telecommunications',
 };
 export const SECTORS: Sector[] = [
   'education', 'health', 'security', 'infrastructure', 'water-sanitation',
-  'employment', 'public-finance', 'governance', 'agriculture', 'environment', 'digital-inclusion', 'telecommunications',
+  'employment', 'economy', 'public-finance', 'governance', 'agriculture', 'environment', 'digital-inclusion', 'telecommunications',
 ];
 
 export const KIND_LABEL: Record<EvidenceKind, string> = {
