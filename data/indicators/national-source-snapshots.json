@@ -2888,6 +2888,28 @@
         "health",
         "education"
       ]
+    },
+    {
+      "id": "nbs-cpi-monthly",
+      "title": "NBS October 2026 CPI report and monthly price-index tables",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
+      "status": "partial",
+      "note": "Official NBS catalogue lists the October 2026 CPI report as published 16 November 2026, available as a ZIP containing PDF and Excel tables. The report tables have not been extracted and validated into Observatory numeric observations; preserve the 2024 price base and 2023 weight reference.",
+      "departments": [
+        "civic"
+      ]
+    },
+    {
+      "id": "nbs-nlfs",
+      "title": "Nigeria Labour Force Survey (Q2 2024–Q2 2025) study and microdata",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/152",
+      "status": "partial",
+      "note": "Latest NLFS study located in the official catalogue covers Q2 2024–Q2 2025 and was last modified 14 March 2026. The study describes quarterly national estimates; microdata access and reuse conditions are study-specific. No numeric observation is integrated pending extraction, weights/uncertainty review and precision assessment.",
+      "departments": [
+        "civic"
+      ]
     }
   ],
   "reconciliationNotes": [
