@@ -1128,15 +1128,16 @@
     "dataType": "Monthly CPI and inflation reports with PDF and spreadsheet tables; 2024 base year and 2023 weight reference period",
     "updateFrequency": "Monthly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS Microdata Catalog verified September 2026 CPI report (published 15 October 2026) and 2024 rebasing metadata",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS Microdata Catalog checked 10 December 2026: October 2026 CPI report listed as published 16 November 2026 with PDF and XLSX in a ZIP. CBN Monetary Policy Communique No.165 dated 24 November 2026 corroborates October headline, core and food rates; original NBS tables were not extracted in this review.",
     "limitations": [
       "Do not compare pre- and post-rebasing rates without a documented bridge and source methodology.",
       "Headline, food, core, urban, rural and other CPI series are different measures; label each.",
       "A national CPI rate is not a household-specific cost-of-living measure or a Kaduna South price.",
-      "The latest listed report is not necessarily the latest available by the time a user reads the product; refresh the catalogue before presenting it as current."
+      "The CBN communiqué is a secondary official reproduction of NBS CPI rates; retain CBN as the immediate source unless the original NBS table is extracted and validated.",
+      "The October 2026 NBS report is located but its PDF/XLSX tables have not yet been transcribed into this Observatory dataset."
     ],
-    "notes": "The NBS catalogue lists the September 2026 report as published 15 October 2026. CPI base year is 2024; weight reference period is 2023; the rebased basket covers 934 product varieties across 13 COICOP divisions."
+    "notes": "The official NBS catalogue lists the October 2026 CPI report (published 16 November 2026; ZIP contains CPI_OCTOBER_2026.pdf and cpi_1New_October2026.xlsx). CBN Communique No.165 reproduces headline 14.06%, core 10.78% and food 19.13% for October. These are separately attributed to CBN; do not represent them as direct NBS table transcriptions until the original workbook/PDF is extracted and checked."
   },
   {
     "id": "nbs-gdp-quarterly",
@@ -1157,15 +1158,16 @@
     "dataType": "Quarterly GDP reports and downloadable PDF/Excel tables; rebased national accounts",
     "updateFrequency": "Quarterly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS GDP catalog reviewed; Q2 2026 report listed as published 31 August 2026 and Q1 2026 report as published 25 May 2026",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "NBS Microdata Catalog checked 10 December 2026: Q3 2026 GDP report listed as published 30 November 2026. Federal Ministry of Finance Nigeria Economic Update dated 7 December 2026 reproduces 4.99% real GDP growth for Q3 2026 and attributes it to NBS; original NBS tables were not extracted in this review.",
     "limitations": [
       "GDP is a national accounts estimate; it does not measure household welfare or local public-service quality.",
       "Retain the GDP base year, current/constant price basis, sector, quarter and year-on-year/quarter-on-quarter definition.",
       "Do not compare series across the 2025 rebasing without checking NBS methodological notes.",
-      "A report listing is not proof that every table has been ingested or validated."
+      "A report listing is not proof that every table has been ingested or validated.",
+      "The Q3 2026 report is located in the NBS catalogue but its original PDF/XLSX tables have not yet been extracted and validated in this review."
     ],
-    "notes": "NBS Q1 2026 release reported real GDP growth of 3.89% year-on-year. Q2 2026 report is listed in the catalogue; no Q2 rate is transcribed here until its table is extracted and checked."
+    "notes": "NBS Q3 2026 GDP report is listed in the official catalogue as published 30 November 2026. The 4.99% Q3 2026 real GDP growth observation in the current snapshot is attributed to the Federal Ministry of Finance's 7 December 2026 economic update, which attributes the figure to NBS; no direct NBS table transcription is claimed."
   },
   {
     "id": "nbs-food-price-watch",
@@ -2651,5 +2653,60 @@
       "This is distinct from NCC subscription-based broadband penetration and should not be directly compared without explaining the definitions."
     ],
     "notes": "2024 Nigeria value: 41.21% of individuals; underlying series is from the ITU World Telecommunication/ICT Indicators Database."
+  },
+  {
+    "id": "cbn-mpc-communique-165-nov-2026",
+    "publisher": "Central Bank of Nigeria (CBN) · Monetary Policy Committee",
+    "name": "Monetary Policy Communique No.165 — November 2026",
+    "url": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "public-finance",
+      "employment",
+      "governance"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "Nigeria national aggregates; reference periods are specified in the communiqué",
+    "geoLevel": "national",
+    "dataType": "Official monetary policy communiqué reporting October 2026 inflation, composite PMI and gross external reserves",
+    "updateFrequency": "MPC communiqué, periodic",
+    "licence": "Public CBN publication; cite and attribute; verify document-specific reuse terms before redistribution",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "CBN Monetary Policy Communique No.165 dated 24 November 2026 reviewed; page 3 reports October 2026 headline, core and food inflation, October PMI, and gross external reserves as at 17 November 2026.",
+    "limitations": [
+      "CBN reproduces NBS CPI rates; NBS remains the primary statistical publisher for CPI.",
+      "National aggregates do not establish state, LGA, household or local price conditions.",
+      "Inflation rates are year-on-year and refer to October 2026; preserve the 2024 CPI base year and 2023 weight reference period where relevant.",
+      "Gross external reserves are a dated stock measure; they do not measure household access to foreign exchange."
+    ],
+    "notes": "CBN reports October 2026 headline inflation 14.06%, core inflation 10.78%, food inflation 19.13%, and composite PMI 53.2 index points. Gross external reserves were US$54.02 billion as of 17 November 2026. Communiqué dated 24 November 2026."
+  },
+  {
+    "id": "fmf-economic-update-2026-12-07",
+    "publisher": "Federal Ministry of Finance, Nigeria",
+    "name": "Nigeria Economic Update — 7 December 2026",
+    "url": "https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf",
+    "urlStatus": "confirmed",
+    "sectors": [
+      "public-finance",
+      "employment",
+      "agriculture",
+      "infrastructure"
+    ],
+    "kind": "official-data",
+    "geographicCoverage": "Nigeria national aggregates and sectoral national accounts",
+    "geoLevel": "national",
+    "dataType": "Official government economic update reproducing NBS national accounts and macroeconomic indicators",
+    "updateFrequency": "Periodic official economic update",
+    "licence": "Public ministry publication; cite and attribute; verify document-specific reuse terms before redistribution",
+    "lastChecked": "2026-12-10",
+    "checkedHow": "Federal Ministry of Finance Nigeria Economic Update dated 7 December 2026 reviewed; page 8 reports NBS real GDP growth of 4.99% year-on-year for Q3 2026.",
+    "limitations": [
+      "This is a Ministry of Finance publication reproducing NBS national accounts; cite the Ministry as the immediate source and identify NBS as the underlying statistical publisher.",
+      "National aggregate only; it does not establish state or LGA growth.",
+      "4.99% is real GDP growth year-on-year for Q3 2026, not quarter-on-quarter growth or a forecast.",
+      "GDP growth alone does not establish household welfare, job creation or public-service outcomes."
+    ],
+    "notes": "The 7 December 2026 update reports real GDP growth of 4.99% in Q3 2026, up from 4.43% in Q2 2026, and attributes the figures to NBS. The original NBS Q3 report is listed in the NBS Microdata Catalog as published 30 November 2026."
   }
 ]
