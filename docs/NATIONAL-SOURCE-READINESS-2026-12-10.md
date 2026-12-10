@@ -4,7 +4,7 @@
 
 ## Executive decision
 
-The existing Observatory source registry remains a discovery and assessment catalogue. The national source-snapshot API currently exposes 104 curated observations, 28 catalogue-only leads and 12 reconciliation notes, last checked 12 November 2026. These are dated transcriptions, not live publisher feeds. Refreshing the source inventory does not make those observations current.
+The Observatory source registry now contains 106 source entries and remains a discovery and assessment catalogue—not proof of ingestion. The national source-snapshot API currently exposes 104 curated observations, 28 catalogue-only leads and 12 reconciliation notes, last checked 12 November 2026. These are dated transcriptions, not live publisher feeds. Refreshing the source inventory does not make those observations current.
 
 No new NBS, Budget Office, Open Treasury, IDSP, labour-force or SDG numeric series was ingested in this review. The most useful near-term candidates are NBS CPI and the Budget Office Q2 2026 federal Budget Implementation Report, but both require extraction, methodology review and row-level validation before they become observations.
 
