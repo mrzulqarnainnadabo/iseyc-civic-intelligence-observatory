@@ -2619,12 +2619,13 @@
     {
       "id": "federal-ministry-health-msdat",
       "publisher": "Federal Ministry of Health and Social Welfare, Nigeria",
-      "title": "MultiSource Data Analytics & Triangulation Platform (MSDAT)",
+      "title": "Federal Ministry of Health MSDAT multi-source health indicators",
       "url": "https://fmohconnect.gov.ng/msdat/",
-      "status": "catalogue",
-      "note": "The Ministry describes MSDAT as a transparent view across routine data, surveys and global estimates. Indicator-level extraction, source provenance and method reconciliation are pending.",
+      "status": "under_review",
+      "note": "Official MSDAT platform combines routine NHMIS/DHIS2, survey and global-estimate sources, with national, zonal, state and LGA views. Metric-level source definitions and uncertainty must be retained. No public API or bulk-download contract was confirmed.",
       "departments": [
-        "health"
+        "health",
+        "civic"
       ]
     },
     {
@@ -2897,18 +2898,6 @@
       "status": "partial",
       "note": "NBS-attributed portal offers a 2.3 MB all-data ZIP and states data last updated 15 December 2025. Indicator-level reference years, definitions, underlying publishers and reuse conditions have not been reconciled; no numeric observation is integrated.",
       "departments": [
-        "civic"
-      ]
-    },
-    {
-      "id": "federal-ministry-health-msdat",
-      "title": "Federal Ministry of Health MSDAT multi-source health indicators",
-      "publisher": "Federal Ministry of Health and Social Welfare, Nigeria",
-      "url": "https://fmohconnect.gov.ng/msdat/",
-      "status": "under_review",
-      "note": "Official MSDAT platform combines routine NHMIS/DHIS2, survey and global-estimate sources, with national, zonal, state and LGA views. Metric-level source definitions and uncertainty must be retained. No public API or bulk-download contract was confirmed.",
-      "departments": [
-        "health",
         "civic"
       ]
     }
