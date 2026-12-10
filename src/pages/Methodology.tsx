@@ -28,6 +28,7 @@ export default function Methodology() {
         <li><a href="https://budgetoffice.gov.ng/index.php/resources/internal-resources/reports/quarterly-budget-implementation/2026-budget-implementation-reports" target="_blank" rel="noopener noreferrer">Budget Office — Quarterly Budget Implementation Reports</a></li>
         <li><a href="https://www.nigeriadata.gov.ng/" target="_blank" rel="noopener noreferrer">Integrated Data Sharing Portal</a></li>
         <li><a href="https://hfr.fmohconnect.gov.ng/developers" target="_blank" rel="noopener noreferrer">Nigeria Health Facility Registry — API documentation (approval required)</a></li>
+        <li><a href="https://hfr.fmohconnect.gov.ng/datadownloads" target="_blank" rel="noopener noreferrer">Nigeria Health Facility Registry — data download request (guest form required)</a></li>
         <li><a href="https://fmohconnect.gov.ng/msdat/" target="_blank" rel="noopener noreferrer">Federal Ministry of Health — MSDAT</a></li>
         <li><a href="https://fmohconnect.gov.ng/nhmis-annual-reports/" target="_blank" rel="noopener noreferrer">Federal Ministry of Health — NHMIS annual reports</a></li>
         <li><a href="https://www.nascp.gov.ng/data-and-dashboards/" target="_blank" rel="noopener noreferrer">NASCP — public data and dashboards</a></li>
