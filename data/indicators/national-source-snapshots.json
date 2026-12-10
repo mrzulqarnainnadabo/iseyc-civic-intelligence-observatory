@@ -2549,14 +2549,11 @@
     {
       "id": "nbs-cpi-monthly",
       "publisher": "National Bureau of Statistics (NBS)",
-      "title": "Consumer Price Index and inflation reports catalogue",
+      "title": "NBS October 2026 CPI report and monthly price-index tables",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
-      "status": "catalogue",
-      "note": "The official catalogue lists the September 2026 CPI report, published 15 October 2026, as a downloadable ZIP with PDF and XLSX tables. The report tables have not yet been extracted and validated into observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
+      "status": "partial",
+      "note": "Official NBS catalogue lists the October 2026 CPI report as published 16 November 2026, available as a ZIP containing PDF and Excel tables. The report tables have not been extracted and validated into Observatory numeric observations; preserve the 2024 price base and 2023 weight reference.",
       "departments": [
-        "health",
-        "education",
-        "software-technology",
         "civic"
       ]
     },
@@ -2619,12 +2616,13 @@
     {
       "id": "federal-ministry-health-msdat",
       "publisher": "Federal Ministry of Health and Social Welfare, Nigeria",
-      "title": "MultiSource Data Analytics & Triangulation Platform (MSDAT)",
+      "title": "Federal Ministry of Health MSDAT multi-source health indicators",
       "url": "https://fmohconnect.gov.ng/msdat/",
-      "status": "catalogue",
-      "note": "The Ministry describes MSDAT as a transparent view across routine data, surveys and global estimates. Indicator-level extraction, source provenance and method reconciliation are pending.",
+      "status": "under_review",
+      "note": "Official MSDAT platform combines routine NHMIS/DHIS2, survey and global-estimate sources, with national, zonal, state and LGA views. Metric-level source definitions and uncertainty must be retained. No public API or bulk-download contract was confirmed.",
       "departments": [
-        "health"
+        "health",
+        "civic"
       ]
     },
     {
@@ -2896,6 +2894,50 @@
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
       "status": "partial",
       "note": "Official NBS catalogue lists the Q3 2026 GDP report as published 30 November 2026, available as a 1.48 MB ZIP containing a PDF report and Excel workbook. The file has not yet been extracted and validated into an Observatory numeric observation; series definitions and report-specific reuse conditions remain to be checked.",
+      "departments": [
+        "civic"
+      ]
+    },
+    {
+      "id": "open-treasury",
+      "title": "FGN Open Treasury daily payments and budget performance reports",
+      "publisher": "Office of the Accountant-General of the Federation",
+      "url": "https://opentreasury.gov.ng/",
+      "status": "partial",
+      "note": "Official portal lists daily payment reports and monthly/quarterly budget publications, with Excel and PDF formats. The indexed 2026 FGN daily-payment page lists January–October reports; current completeness, direct file retrieval and reuse terms still require validation.",
+      "departments": [
+        "civic"
+      ]
+    },
+    {
+      "id": "nigeria-idsp",
+      "title": "Nigeria Integrated Data Sharing Portal (IDSP)",
+      "publisher": "Integrated Data Sharing Portal — participating Nigerian MDAs",
+      "url": "https://www.nigeriadata.gov.ng/",
+      "status": "under_review",
+      "note": "Official portal states 18 MDAs are onboarded and lists macroeconomic and sector catalogues. Its Data Management Policy applies restricted/unrestricted classifications and role-based access. No public API or anonymous bulk-download contract was confirmed; assess each dataset and reuse permission individually.",
+      "departments": [
+        "civic"
+      ]
+    },
+    {
+      "id": "nbs-nlfs",
+      "title": "Nigeria Labour Force Survey (Q2 2024–Q2 2025) study and microdata",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/152",
+      "status": "partial",
+      "note": "Latest NLFS study located in the official catalogue covers Q2 2024–Q2 2025 and was last modified 14 March 2026. The study describes quarterly national estimates; microdata access and reuse conditions are study-specific. No numeric observation is integrated pending extraction, weights/uncertainty review and precision assessment.",
+      "departments": [
+        "civic"
+      ]
+    },
+    {
+      "id": "nbs-sdg-indicators",
+      "title": "NBS Nigeria SDG global-indicator data portal",
+      "publisher": "National Bureau of Statistics (NBS) — Nigeria SDG Indicators",
+      "url": "https://sdgs-nigeria.github.io/",
+      "status": "partial",
+      "note": "NBS-attributed portal offers a 2.3 MB all-data ZIP and states data last updated 15 December 2025. Indicator-level reference years, definitions, underlying publishers and reuse conditions have not been reconciled; no numeric observation is integrated.",
       "departments": [
         "civic"
       ]
