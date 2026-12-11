@@ -2734,7 +2734,7 @@
       "title": "Selected Food Price Watch — monthly commodity prices by state",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/related-materials",
       "status": "partial",
-      "note": "The May 2026 NBS Selected Food Price Watch report and XLSX were retrieved from the official catalogue and independently hashed and extracted. The Observatory now publishes 41 national item-price records and their six geopolitical-zone averages, including month-on-month/year-on-year changes and the report's highest/lowest state summaries. Item labels are preserved because units and package sizes are not uniform. The workbook does not provide a complete public state-by-item or LGA-by-item matrix. This source remains partial because only the May 2026 release is integrated.",
+      "note": "The May 2026 NBS Selected Food Price Watch report and XLSX were retrieved from the official catalogue and independently hashed and extracted. The Observatory now publishes 42 national item-price records and their six geopolitical-zone averages, including month-on-month/year-on-year changes and the report's highest/lowest state summaries. Item labels are preserved because units and package sizes are not uniform. The workbook does not provide a complete public state-by-item or LGA-by-item matrix. This source remains partial because only the May 2026 release is integrated.",
       "departments": [
         "health",
         "civic"
