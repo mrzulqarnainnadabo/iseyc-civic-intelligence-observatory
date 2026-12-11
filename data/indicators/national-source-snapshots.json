@@ -2722,7 +2722,7 @@
       "title": "Cost of a Healthy Diet (CoHD) — monthly reports and tables",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/146/related-materials",
       "status": "partial",
-      "note": "The official NBS catalogue lists the April 2026 CoHD report, published 29 June 2026, with PDF and XLSX previews inside a downloadable ZIP. CoHD is the least expensive combination of locally available foods meeting globally consistent food-based dietary guidelines: a lower-bound cost per adult per day excluding transport and meal preparation. NBS describes monthly retail-price collection from 10,534 informants across urban and rural outlets in each State and the FCT. This is not the same measure as food CPI. The archive is listed but could not be retrieved in this review; table extraction and release-specific geographic granularity remain pending, so no numeric CoHD observation is published.",
+      "note": "The April 2026 NBS CoHD report and XLSX were retrieved from the official catalogue and independently hashed and extracted. The Observatory now publishes the national average, all 36 states and FCT, six zonal averages, and state urban/rural values. CoHD is a modeled lower-bound cost per adult per day, excluding transport and meal preparation. The workbook does not provide LGA-level estimates. This source remains partial because only the April 2026 release is integrated; it is not a live or current-month price.",
       "departments": [
         "health",
         "civic"
@@ -2734,7 +2734,7 @@
       "title": "Selected Food Price Watch — monthly commodity prices by state",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/related-materials",
       "status": "partial",
-      "note": "The official NBS catalogue lists the May 2026 Selected Food Price Watch report, published 25 June 2026, with a PDF report and Excel table in a downloadable ZIP. NBS says fieldwork is carried out by over 700 staff and prices are collected across all 774 LGAs in all states and the FCT from more than 10,000 respondents and locations. Collection across LGAs does not prove that the public workbook publishes LGA-level estimates; verify actual table geography. Commodity prices must retain exact unit, quality/grade, location and reference month. The archive is listed but could not be retrieved in this review, so no numeric commodity or state prices have been added.",
+      "note": "The May 2026 NBS Selected Food Price Watch report and XLSX were retrieved from the official catalogue and independently hashed and extracted. The Observatory now publishes 41 national item-price records and their six geopolitical-zone averages, including month-on-month/year-on-year changes and the report's highest/lowest state summaries. Item labels are preserved because units and package sizes are not uniform. The workbook does not provide a complete public state-by-item or LGA-by-item matrix. This source remains partial because only the May 2026 release is integrated.",
       "departments": [
         "health",
         "civic"
