@@ -19,8 +19,8 @@ function validDataset() {
     cohd?.urbanRural?.length === 37 &&
     cohd?.zonalAverages?.length === 6 &&
     Number.isFinite(cohd?.nationalAverageNairaPerAdultDay) &&
-    food?.items?.length === 41 &&
-    food?.zonalPrices?.length === 41 &&
+    food?.items?.length === 42 &&
+    food?.zonalPrices?.length === 42 &&
     food.items.every((item) => Number.isFinite(item.may2026Naira) && Number.isFinite(item.monthOnMonthPct) && Number.isFinite(item.yearOnYearPct));
 }
 
