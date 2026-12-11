@@ -2722,7 +2722,7 @@
       "title": "Cost of a Healthy Diet (CoHD) — monthly reports and tables",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/146/related-materials",
       "status": "partial",
-      "note": "The April 2026 NBS CoHD report and XLSX were retrieved from the official catalogue and independently hashed and extracted. The Observatory now publishes the national average, all 36 states and FCT, six zonal averages, and state urban/rural values. CoHD is a modeled lower-bound cost per adult per day, excluding transport and meal preparation. The workbook does not provide LGA-level estimates. This source remains partial because only the April 2026 release is integrated; it is not a live or current-month price.",
+      "note": "The April 2026 NBS CoHD report (published 29 June 2026) and XLSX were retrieved from the official catalogue and independently hashed and extracted. The Observatory now publishes the national average, all 36 states and FCT, six zonal averages, and state urban/rural values. CoHD is a modeled lower-bound cost per adult per day, excluding transport and meal preparation. The workbook does not provide LGA-level estimates. This source remains partial because only the April 2026 release is integrated; it is not a live or current-month price.",
       "departments": [
         "health",
         "civic"
