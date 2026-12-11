@@ -2572,7 +2572,9 @@
       "publicationDate": "2026-11-30",
       "retrievedAt": "2026-12-11",
       "sourceFileHash": "3366f5a10a988ff6fc5cd3ae7ab258f32185c79bc2a83221f976057984ca1e05",
-      "extractionNote": "Q3_2026_GDP.xlsx · sheet 'real gdp growth rate %' · row 63 · Q2 2026 · raw 4.433717867728126 rounded to 4.43"
+      "extractionNote": "Q3_2026_GDP.xlsx · sheet 'real gdp growth rate %' · row 63 · Q2 2026 · raw 4.433717867728126 rounded to 4.43",
+      "provenanceStatus": "handoff_recorded_not_independently_recomputed",
+      "provenanceNote": "The workbook filename, SHA-256 and worksheet extraction reference are recorded in the ingestion handoff. The original workbook binary was not independently retrieved and re-hashed during this review; treat the recorded hash and extracted value as handoff provenance, not independently reproduced verification."
     },
     {
       "id": "nbs-real-gdp-growth-q3-2026",
@@ -2602,7 +2604,9 @@
       "publicationDate": "2026-11-30",
       "retrievedAt": "2026-12-11",
       "sourceFileHash": "3366f5a10a988ff6fc5cd3ae7ab258f32185c79bc2a83221f976057984ca1e05",
-      "extractionNote": "Q3_2026_GDP.xlsx · sheet 'real gdp growth rate %' · row 63 · Q3 2026 · raw 4.991267794729093 rounded to 4.99"
+      "extractionNote": "Q3_2026_GDP.xlsx · sheet 'real gdp growth rate %' · row 63 · Q3 2026 · raw 4.991267794729093 rounded to 4.99",
+      "provenanceStatus": "handoff_recorded_not_independently_recomputed",
+      "provenanceNote": "The workbook filename, SHA-256 and worksheet extraction reference are recorded in the ingestion handoff. The original workbook binary was not independently retrieved and re-hashed during this review; treat the recorded hash and extracted value as handoff provenance, not independently reproduced verification."
     },
     {
       "id": "nbs-cpi-all-items-yoy-2026-10",
@@ -2632,7 +2636,9 @@
       "publicationDate": "2026-11-16",
       "retrievedAt": "2026-12-11",
       "sourceFileHash": "01cddfbc75ea943da26a391380f789dc050790cbed8058c2f335bfacc2165e7a",
-      "extractionNote": "cpi_1New_October2026.xlsx · Table1 · October 2026 YoY all-items · raw 14.062537822949821 rounded to 14.06"
+      "extractionNote": "cpi_1New_October2026.xlsx · Table1 · October 2026 YoY all-items · raw 14.062537822949821 rounded to 14.06",
+      "provenanceStatus": "handoff_recorded_not_independently_recomputed",
+      "provenanceNote": "The workbook filename, SHA-256 and worksheet extraction reference are recorded in the ingestion handoff. The original workbook binary was not independently retrieved and re-hashed during this review; treat the recorded hash and extracted value as handoff provenance, not independently reproduced verification."
     }
   ],
   "catalogOnlySources": [
