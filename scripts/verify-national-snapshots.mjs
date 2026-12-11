@@ -13,9 +13,9 @@ const component = fs.readFileSync('src/components/NationalSnapshots.tsx', 'utf8'
 
 assert.equal(data.schemaVersion, '1.0.0');
 assert.equal(data.checkedAt, '2026-11-12');
-assert.ok(data.observations.length >= 104, 'source snapshots must cover national, state and sector domains');
-assert.ok(data.catalogOnlySources.length >= 28, 'catalogue must include all current source gaps and partial integrations');
-assert.ok(registry.length >= 105, 'registry must retain current source coverage');
+assert.equal(data.observations.length, 109, 'curated observation inventory must match the reviewed release checkpoint');
+assert.equal(data.catalogOnlySources.length, 30, 'catalogue-only/partial inventory must match the reviewed release checkpoint');
+assert.equal(registry.length, 106, 'registered source inventory must match the reviewed release checkpoint');
 assert.deepEqual(registryCopy, registry, 'source registry copies must remain identical');
 const sourceById = new Map(registry.map((item) => [item.id, item]));
 assert.ok(data.observations.some((item) => item.id === 'nitda-dl4all-target-progress-2026' && item.value === 5.57));
