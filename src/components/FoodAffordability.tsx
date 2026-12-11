@@ -42,7 +42,7 @@ export default function FoodAffordability() {
       .then(async (response) => {
         const payload = await response.json() as ApiResponse;
         if (!response.ok || payload?.contractVersion !== '1.0.0' || payload?.status !== 'curated' ||
-            payload.data?.cohd?.stateAverages?.length !== 37 || payload.data?.foodPriceWatch?.items?.length !== 41) {
+            payload.data?.cohd?.stateAverages?.length !== 37 || payload.data?.foodPriceWatch?.items?.length !== 42) {
           throw new Error('Food affordability source unavailable');
         }
         if (alive) {
