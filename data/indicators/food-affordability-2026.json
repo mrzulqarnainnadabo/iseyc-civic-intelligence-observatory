@@ -404,6 +404,16 @@
   "foodPriceWatch": {
     "items": [
       {
+        "item": "Agric hen eggs,",
+        "may2025Naira": 265.72525010413347,
+        "april2026Naira": 259.21819457952904,
+        "may2026Naira": 261.14176246330453,
+        "monthOnMonthPct": 0.7420651497460118,
+        "yearOnYearPct": -1.7248972911052824,
+        "highestState": "Abia (285.69)",
+        "lowestState": "Plateau (245.56)"
+      },
+      {
         "item": "Agric hen eggs, (a Crate of 30 pieces)",
         "may2025Naira": 6263.915591640825,
         "april2026Naira": 6143.1126621405165,
@@ -816,6 +826,15 @@
     ],
     "zonalPrices": [
       {
+        "item": "Agric hen eggs,",
+        "North Central": 258.26239902259675,
+        "North East": 271.84278524353317,
+        "North West": 256.7818736850174,
+        "South East": 264.04281113281036,
+        "South South": 260.9360405690635,
+        "South West": 256.6747152748895
+      },
+      {
         "item": "Agric hen eggs, (a Crate of 30 pieces)",
         "North Central": 5989.72748185273,
         "North East": 6388.2409041986975,
@@ -1191,7 +1210,7 @@
       "The workbook provides six-zone averages and highest/lowest state summaries, not a complete public state-by-item or LGA-by-item matrix.",
       "Reported prices are period averages, not live shop prices or a household-specific food bill."
     ],
-    "itemCount": 41,
+    "itemCount": 42,
     "zoneCount": 6
   }
 }
