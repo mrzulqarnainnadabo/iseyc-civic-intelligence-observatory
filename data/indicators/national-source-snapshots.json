@@ -2543,6 +2543,90 @@
         "National average hides state, rural/urban, gender, age and income gaps."
       ],
       "sourceType": "official_source"
+    },
+    {
+      "id": "nbs-real-gdp-growth-q2-2026",
+      "title": "Real GDP growth, Q2 2026",
+      "value": 4.43,
+      "unit": "% year-on-year",
+      "referencePeriod": "2026-Q2",
+      "measurementType": "NBS production approach, 2019 constant basic prices",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "nbs-gdp-quarterly",
+      "sourcePublisher": "National Bureau of Statistics, Nigeria",
+      "sourceUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/download/1442",
+      "departments": [
+        "civic"
+      ],
+      "interpretation": "National real GDP year-on-year growth rate at 2019 constant basic prices. Not a measure of household welfare or sub-national performance.",
+      "limitations": [
+        "National aggregate only; no state or LGA breakdown in this observation.",
+        "Production approach estimate; not a direct count of physical output.",
+        "Base year is 2019 constant prices.",
+        "Value extracted from workbook sheet 'real gdp growth rate %', row 63 (label 'GDP at 2019 constant price'), Q2 2026 column."
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-30",
+      "retrievedAt": "2026-12-11",
+      "sourceFileHash": "3366f5a10a988ff6fc5cd3ae7ab258f32185c79bc2a83221f976057984ca1e05",
+      "extractionNote": "Q3_2026_GDP.xlsx · sheet 'real gdp growth rate %' · row 63 · Q2 2026 · raw 4.433717867728126 rounded to 4.43"
+    },
+    {
+      "id": "nbs-real-gdp-growth-q3-2026",
+      "title": "Real GDP growth, Q3 2026",
+      "value": 4.99,
+      "unit": "% year-on-year",
+      "referencePeriod": "2026-Q3",
+      "measurementType": "NBS production approach, 2019 constant basic prices",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "nbs-gdp-quarterly",
+      "sourcePublisher": "National Bureau of Statistics, Nigeria",
+      "sourceUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/download/1442",
+      "departments": [
+        "civic"
+      ],
+      "interpretation": "National real GDP year-on-year growth rate at 2019 constant basic prices. Not a measure of household welfare or sub-national performance.",
+      "limitations": [
+        "National aggregate only; no state or LGA breakdown in this observation.",
+        "Production approach estimate; not a direct count of physical output.",
+        "Base year is 2019 constant prices.",
+        "Value extracted from workbook sheet 'real gdp growth rate %', row 63 (label 'GDP at 2019 constant price'), Q3 2026 column."
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-30",
+      "retrievedAt": "2026-12-11",
+      "sourceFileHash": "3366f5a10a988ff6fc5cd3ae7ab258f32185c79bc2a83221f976057984ca1e05",
+      "extractionNote": "Q3_2026_GDP.xlsx · sheet 'real gdp growth rate %' · row 63 · Q3 2026 · raw 4.991267794729093 rounded to 4.99"
+    },
+    {
+      "id": "nbs-cpi-all-items-yoy-2026-10",
+      "title": "Headline CPI, all items, year-on-year",
+      "value": 14.06,
+      "unit": "% year-on-year",
+      "referencePeriod": "2026-10",
+      "measurementType": "NBS Consumer Price Index, base year 2024=100, weight reference 2023",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "nbs-cpi-monthly",
+      "sourcePublisher": "National Bureau of Statistics, Nigeria",
+      "sourceUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/download/1441",
+      "departments": [
+        "civic"
+      ],
+      "interpretation": "National all-items Consumer Price Index year-on-year change for October 2026. Reflects the 2024 rebasing and 2023 weight reference period.",
+      "limitations": [
+        "National headline index; urban/rural and state series exist in the same workbook but are not included in this observation.",
+        "Base year 2024 = 100; weight reference 2023; 934 product varieties under COICOP 2018.",
+        "Not a household-specific inflation rate.",
+        "Value extracted from cpi_1New_October2026.xlsx sheet 'Table1', October 2026 row, Year-on change (%) column for All Items."
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-16",
+      "retrievedAt": "2026-12-11",
+      "sourceFileHash": "01cddfbc75ea943da26a391380f789dc050790cbed8058c2f335bfacc2165e7a",
+      "extractionNote": "cpi_1New_October2026.xlsx · Table1 · October 2026 YoY all-items · raw 14.062537822949821 rounded to 14.06"
     }
   ],
   "catalogOnlySources": [
@@ -2974,6 +3058,13 @@
       "title": "Digital access indicators use different denominators and must not be conflated",
       "detail": "NCC's 59.05% broadband penetration is subscription-based and can include multiple subscriptions per person; the World Bank/ITU 41.21% indicator measures individuals who used the internet in the previous three months (2024); NITDA DL4ALL's 5.57% is progress against a 50 million programme target, not national digital literacy prevalence.",
       "action": "Present each measure with its exact definition, denominator and period. Obtain state-level NCC access/quality data and DL4ALL LGA-level verified training records before making state or community comparisons."
+    },
+    {
+      "id": "nbs-gdp-cpi-2026-q3-oct-extraction",
+      "severity": "medium",
+      "title": "Direct NBS workbook extraction for Q2/Q3 2026 GDP and October 2026 CPI",
+      "detail": "Three observations were extracted from original NBS workbooks and retain workbook SHA-256 hashes and worksheet/row references. The Federal Ministry of Finance economic update reports overlapping GDP and headline CPI values; those records must remain separately attributed to the Ministry because their immediate publisher is the Ministry. The full snapshot checkedAt date remains 2026-11-12; these new records were retrieved on 2026-12-11.",
+      "action": "Keep the direct NBS records and Ministry-reported records separately source-attributed. Do not merge them into one observation or imply the full snapshot was revalidated. Re-run the source-snapshot API contract and national snapshot verifier before review."
     }
   ],
   "limitations": [
