@@ -2659,6 +2659,18 @@
       ]
     },
     {
+      "id": "nbs-cost-healthy-diet",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "title": "Cost of a Healthy Diet (CoHD) — monthly reports and tables",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/146",
+      "status": "partial",
+      "note": "The official NBS catalogue identifies this as a monthly series and currently lists downloadable releases through April 2026. CoHD is the least expensive combination of locally available foods meeting globally consistent food-based dietary guidelines: a lower-bound cost per adult per day that excludes transport and meal preparation. The catalogue describes monthly retail-price collection from 10,534 informants across urban and rural outlets in each State and the FCT. This is not the same measure as food CPI. No numeric observation has been published from this source in this review: the April 2026 ZIP could not be retrieved, and table extraction plus release-specific geographic granularity remain pending.",
+      "departments": [
+        "health",
+        "civic"
+      ]
+    },
+    {
       "id": "ondi-innovation",
       "publisher": "Office for Nigerian Digital Innovation (ONDI) — NITDA",
       "title": "Office for Nigerian Digital Innovation",
