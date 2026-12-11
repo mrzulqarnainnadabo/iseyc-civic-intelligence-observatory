@@ -2635,8 +2635,8 @@
       "publisher": "National Bureau of Statistics (NBS)",
       "title": "Consumer Price Index and inflation reports catalogue",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
-      "status": "catalogue",
-      "note": "The official catalogue lists the September 2026 CPI report, published 15 October 2026, as a downloadable ZIP with PDF and XLSX tables. The report tables have not yet been extracted and validated into observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
+      "status": "partial",
+      "note": "The official catalogue lists the October 2026 CPI report, published 16 November 2026, as a downloadable ZIP with PDF and XLSX tables. The national all-items year-on-year headline rate (14.06%) is integrated as a source-attributed observation from the October workbook. Urban/rural, state-profile and COICOP detail tables have not been extracted into separate observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
       "departments": [
         "health",
         "education",
