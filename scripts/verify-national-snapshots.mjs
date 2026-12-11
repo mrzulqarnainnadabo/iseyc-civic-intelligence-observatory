@@ -28,6 +28,11 @@ assert.ok(cohdCatalogue && cohdCatalogue.status === 'partial', 'NBS CoHD must re
 assert.match(cohdCatalogue.note, /April 2026/);
 assert.match(cohdCatalogue.note, /excludes transport and meal preparation/);
 assert.ok(!data.observations.some((item) => item.sourceId === 'nbs-cost-healthy-diet'), 'do not publish CoHD values before source extraction');
+assert.ok(data.observations.some((item) => item.id === 'cbn-oct-2026-food-inflation-yoy' && item.value === 19.13 && item.sourceId === 'cbn-statistics'), 'food inflation must remain attributed to CBN');
+assert.ok(data.observations.some((item) => item.id === 'cbn-oct-2026-core-inflation-yoy' && item.value === 10.78 && item.sourceId === 'cbn-statistics'), 'core inflation must remain attributed to CBN');
+assert.match(component, /octoberFoodInflation/);
+assert.match(component, /octoberCoreInflation/);
+assert.match(component, /Food prices were still higher than a year earlier/);
 const softwareEvidence = data.observations.filter((item) => item.departments.includes('software-technology'));
 const nonTechnologyRows = softwareEvidence.filter((item) => !/digital|technology|software|internet|broadband|telecom|ict|innovation|connectivity|literacy|fibre|fiber/i.test(item.title + ' ' + item.measurementType + ' ' + item.sourcePublisher));
 assert.equal(nonTechnologyRows.length, 0, 'general fiscal indicators must not be labelled Software & Technology evidence');
