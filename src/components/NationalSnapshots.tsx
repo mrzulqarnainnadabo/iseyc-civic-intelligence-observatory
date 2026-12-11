@@ -68,6 +68,8 @@ export default function NationalSnapshots({ departmentId, compact = false }: { d
   const octoberFoodInflation = economyObservations.find((item) => item.id === 'cbn-oct-2026-food-inflation-yoy');
   const octoberCoreInflation = economyObservations.find((item) => item.id === 'cbn-oct-2026-core-inflation-yoy');
   const visibleCatalogue = showAllCatalogue ? catalogOnly : catalogOnly.slice(0, 3);
+  const cohdCatalogueSource = catalogOnly.find((item) => item.id === 'nbs-cost-healthy-diet');
+  const foodPriceCatalogueSource = catalogOnly.find((item) => item.id === 'nbs-food-price-watch');
   const reconciliationNotes = bundle?.reconciliationNotes ?? [];
   const selectedAgoraMetric = AGORA_METRICS.find((item) => item.key === agoraMetric) || AGORA_METRICS[0];
   const showStateBudgetCoverage = !compact || departmentId === 'civic';
@@ -105,6 +107,15 @@ export default function NationalSnapshots({ departmentId, compact = false }: { d
                {q2Gdp && q3Gdp && <article><span>GDP growth-rate comparison · Q2 to Q3</span><strong>{(q3Gdp.value - q2Gdp.value).toFixed(2)} percentage points</strong><p>Calculated from the two rounded NBS year-on-year rates. This compares annual growth rates in two different quarters; it is not quarter-on-quarter GDP growth.</p></article>}
              </div>
              <p className="national-economy-explainer__caveat">National averages can conceal differences by state, occupation, income and household spending pattern. Use these figures as economic context, not as a personal cost-of-living estimate or proof that public services improved.</p>
+           </section>}
+           {!compact && (cohdCatalogueSource || foodPriceCatalogueSource || octoberFoodInflation) && <section className="national-food-affordability" aria-labelledby="national-food-affordability-title">
+             <div className="national-food-affordability__head"><span>Food affordability · how to read the evidence</span><h3 id="national-food-affordability-title">Three measures answer three different questions</h3><p>Food inflation, market prices and the cost of a healthy diet are related, but they are not interchangeable.</p></div>
+             <div className="national-food-affordability__grid">
+               {octoberFoodInflation && <article><span>Food CPI / inflation</span><strong>How quickly food prices are changing</strong><p>A weighted index shows the rate of price change over time. It does not tell you the naira price of a particular item or a household's actual food bill.</p><a href={octoberFoodInflation.sourceUrl} target="_blank" rel="noopener noreferrer">CBN October 2026 communiqué ↗</a></article>}
+               {foodPriceCatalogueSource && <article><span>Selected Food Price Watch</span><strong>What specified food items cost</strong><p>Commodity prices must be read with their unit, quality or grade, location and month. Prices collected across LGAs do not automatically mean public LGA-level estimates are available.</p><a href={foodPriceCatalogueSource.url} target="_blank" rel="noopener noreferrer">NBS food-price reports ↗</a></article>}
+               {cohdCatalogueSource && <article><span>Cost of a Healthy Diet</span><strong>The minimum cost of a healthy food basket</strong><p>This is a lower-bound cost per adult per day. It excludes transport and meal preparation; it is not the amount every household spends or a full monthly family budget.</p><a href={cohdCatalogueSource.url} target="_blank" rel="noopener noreferrer">NBS healthy-diet reports ↗</a></article>}
+             </div>
+             <p className="national-food-affordability__caveat">Before comparing figures, match the reference month, geography, item or basket definition and unit. National and state averages are not the price at every market or shop.</p>
            </section>}
            {observations.length > 6 && <button type="button" className="national-snapshots__toggle" onClick={() => setShowAll((value) => !value)}>{showAll ? 'Show fewer snapshots' : 'Show all ' + observations.length + ' snapshots'}</button>}
          </>
