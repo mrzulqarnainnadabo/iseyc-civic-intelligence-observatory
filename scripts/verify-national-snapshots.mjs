@@ -22,6 +22,12 @@ assert.ok(data.observations.some((item) => item.id === 'nitda-dl4all-target-prog
 assert.ok(data.observations.some((item) => item.id === 'ncc-broadband-penetration-sep-2026' && item.value === 59.05));
 assert.ok(data.observations.some((item) => item.id === 'ncc-broadband-subscriptions-sep-2026' && item.value === 128020463));
 assert.ok(data.observations.some((item) => item.id === 'world-bank-nigeria-internet-use-2024' && item.value === 41.21));
+assert.ok(sourceById.has('nbs-cost-healthy-diet'), 'NBS Cost of a Healthy Diet source must be registered');
+const cohdCatalogue = data.catalogOnlySources.find((item) => item.id === 'nbs-cost-healthy-diet');
+assert.ok(cohdCatalogue && cohdCatalogue.status === 'partial', 'NBS CoHD must remain catalogue-only until source tables are extracted');
+assert.match(cohdCatalogue.note, /April 2026/);
+assert.match(cohdCatalogue.note, /excludes transport and meal preparation/);
+assert.ok(!data.observations.some((item) => item.sourceId === 'nbs-cost-healthy-diet'), 'do not publish CoHD values before source extraction');
 const softwareEvidence = data.observations.filter((item) => item.departments.includes('software-technology'));
 const nonTechnologyRows = softwareEvidence.filter((item) => !/digital|technology|software|internet|broadband|telecom|ict|innovation|connectivity|literacy|fibre|fiber/i.test(item.title + ' ' + item.measurementType + ' ' + item.sourcePublisher));
 assert.equal(nonTechnologyRows.length, 0, 'general fiscal indicators must not be labelled Software & Technology evidence');
