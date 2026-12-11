@@ -2642,6 +2642,64 @@
       "provenanceStatus": "handoff_recorded_not_independently_recomputed",
       "provenanceNote": "The ingestion handoff records the ZIP/workbook hashes and worksheet extraction reference. The original binaries were not independently retrieved or re-hashed during this review; these values remain handoff provenance.",
       "sourceArchiveHash": "7f0386edaf151d17785895f0f582e1b2fd8992fb03f8b7d2383afa587f375ec7"
+    },
+    {
+      "id": "cbn-oct-2026-food-inflation-yoy",
+      "title": "Food inflation, year-on-year",
+      "value": 19.13,
+      "measurementType": "CBN Monetary Policy Communique No.165 · food inflation",
+      "referencePeriod": "2026-10",
+      "unit": "% year-on-year",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "cbn-statistics",
+      "sourcePublisher": "Central Bank of Nigeria (CBN), Monetary Policy Communique No.165",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "departments": [
+        "education",
+        "health",
+        "civic"
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-24",
+      "retrievedAt": "2026-12-11",
+      "sourceUpdateDate": "2026-11-24",
+      "interpretation": "The CBN's 24 November 2026 communiqué reports October 2026 food inflation at 19.13%, down from 19.59% in September. Food prices were still higher than a year earlier; the annual rate of increase eased.",
+      "limitations": [
+        "National year-on-year rate; it is not a naira food-basket price or a household-specific inflation rate.",
+        "A lower positive annual rate does not mean food prices have fallen back to earlier levels.",
+        "The communiqué is CBN's official reporting of national inflation developments; retain CBN attribution and do not relabel this as a direct NBS workbook extraction.",
+        "This observation does not establish state, LGA, market or household-level food-price conditions."
+      ]
+    },
+    {
+      "id": "cbn-oct-2026-core-inflation-yoy",
+      "title": "Core inflation, year-on-year",
+      "value": 10.78,
+      "measurementType": "CBN Monetary Policy Communique No.165 · core inflation",
+      "referencePeriod": "2026-10",
+      "unit": "% year-on-year",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "cbn-statistics",
+      "sourcePublisher": "Central Bank of Nigeria (CBN), Monetary Policy Communique No.165",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "departments": [
+        "education",
+        "health",
+        "civic"
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-24",
+      "retrievedAt": "2026-12-11",
+      "sourceUpdateDate": "2026-11-24",
+      "interpretation": "The CBN's 24 November 2026 communiqué reports October 2026 core inflation at 10.78%, down from 12.95% in September. This is a separate national price-change measure, not a household-specific cost-of-living rate.",
+      "limitations": [
+        "National year-on-year rate; it is not a household-specific inflation rate or a price level.",
+        "Do not substitute core inflation for headline inflation or interpret it as the exact price experience of any household.",
+        "The communiqué is CBN's official reporting of national inflation developments; retain CBN attribution and do not relabel this as a direct NBS workbook extraction.",
+        "This observation does not establish state, LGA or market-level price conditions."
+      ]
     }
   ],
   "catalogOnlySources": [
