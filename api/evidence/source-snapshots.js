@@ -5,6 +5,16 @@ import stateBudgetCoverage from '../../data/indicators/state-budget-source-cover
 const sourceById = new Map(sourceRegistry.map((source) => [source.id, source]));
 const allowedDepartments = new Set(['education', 'health', 'software-technology', 'civic']);
 const allowedCatalogueStatuses = new Set(['catalogue', 'partial', 'under_review']);
+const allowedProvenanceStatuses = new Set(['handoff_recorded_not_independently_recomputed', 'publisher_file_independently_retrieved']);
+
+function validProvenance(item) {
+  const requiresProvenance = item.id === 'nbs-real-gdp-growth-q2-2026' ||
+    item.id === 'nbs-real-gdp-growth-q3-2026' ||
+    item.id === 'nbs-cpi-all-items-yoy-2026-10';
+  if (item.provenanceStatus === undefined && item.provenanceNote === undefined) return !requiresProvenance;
+  return allowedProvenanceStatuses.has(item.provenanceStatus) &&
+    typeof item.provenanceNote === 'string' && item.provenanceNote.trim();
+}
 
 function sameHost(url, registeredUrl) {
   try {
@@ -46,6 +56,7 @@ function validObservation(item) {
     item.departments.every((department) => allowedDepartments.has(department)) &&
     Array.isArray(item.limitations) && item.limitations.length > 0 &&
     item.limitations.every((limitation) => typeof limitation === 'string' && limitation.trim()) &&
+    validProvenance(item) &&
     (item.sourceUpdateDate === undefined || validIsoDate(item.sourceUpdateDate))
   );
 }
