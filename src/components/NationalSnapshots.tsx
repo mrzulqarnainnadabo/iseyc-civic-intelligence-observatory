@@ -6,7 +6,7 @@ type Snapshot = {
   id: string; title: string; value: number; unit: string; valueQualifier?: string; referencePeriod: string;
   measurementType: string; geoLevel: string; geographicCoverage: string; sourceId: string; sourceUpdateDate?: string;
   sourcePublisher: string; sourceUrl: string; publicationDate?: string; retrievedAt?: string; departments: string[]; interpretation: string;
-  limitations: string[];
+  limitations: string[]; provenanceStatus?: string; provenanceNote?: string;
 };
 type CatalogueSource = { id: string; publisher: string; title: string; url: string; status: string; note: string; departments: string[] };
 type ReconciliationNote = { id: string; severity: 'high' | 'medium' | 'low'; title: string; detail: string; action: string };
@@ -61,6 +61,10 @@ export default function NationalSnapshots({ departmentId, compact = false }: { d
   const observations = useMemo(() => (bundle?.observations || []).filter((item) => !departmentId || item.departments.includes(departmentId)), [bundle, departmentId]);
   const catalogOnly = useMemo(() => (bundle?.catalogOnlySources || []).filter((item) => !departmentId || item.departments.includes(departmentId)), [bundle, departmentId]);
   const visibleObservations = showAll ? observations : observations.slice(0, 6);
+  const economyObservations = observations.filter((item) => ['nbs-real-gdp-growth-q2-2026', 'nbs-real-gdp-growth-q3-2026', 'nbs-cpi-all-items-yoy-2026-10'].includes(item.id));
+  const q2Gdp = economyObservations.find((item) => item.id === 'nbs-real-gdp-growth-q2-2026');
+  const q3Gdp = economyObservations.find((item) => item.id === 'nbs-real-gdp-growth-q3-2026');
+  const octoberCpi = economyObservations.find((item) => item.id === 'nbs-cpi-all-items-yoy-2026-10');
   const visibleCatalogue = showAllCatalogue ? catalogOnly : catalogOnly.slice(0, 3);
   const reconciliationNotes = bundle?.reconciliationNotes ?? [];
   const selectedAgoraMetric = AGORA_METRICS.find((item) => item.key === agoraMetric) || AGORA_METRICS[0];
@@ -84,10 +88,20 @@ export default function NationalSnapshots({ departmentId, compact = false }: { d
                <p className="national-snapshot__period">Reference period · {item.referencePeriod}{item.publicationDate ? ' · Published ' + item.publicationDate : ''}{item.retrievedAt ? ' · Retrieved ' + item.retrievedAt : item.sourceUpdateDate ? ' · Source updated ' + item.sourceUpdateDate : ''}</p>
                <p className="national-snapshot__publisher">{item.sourcePublisher}</p>
                <p className="national-snapshot__interpretation">{item.interpretation}</p>
+               {item.provenanceNote && <p className="national-snapshot__provenance"><strong>Provenance status:</strong> {item.provenanceStatus === 'handoff_recorded_not_independently_recomputed' ? 'Workbook hash and extraction details recorded in handoff; not independently recomputed in this review.' : 'Publisher file independently retrieved.'} {item.provenanceNote}</p>}
                <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">Original source ↗</a>
                <details><summary>Limitations</summary><ul>{item.limitations.map((limit) => <li key={limit}>{limit}</li>)}</ul></details>
              </article>
            ))}</div>
+           {economyObservations.length > 0 && <section className="national-economy-explainer" aria-labelledby="national-economy-explainer-title">
+             <div className="national-economy-explainer__head"><span>Understand the numbers</span><h3 id="national-economy-explainer-title">What the latest national economic figures do — and do not — tell us</h3><p>These measures describe different parts of the economy. None is a direct measure of an individual household's income or living standard.</p></div>
+             <div className="national-economy-explainer__grid">
+               {q3Gdp && <article><span>Economic output · Q3 2026</span><strong>{valueLabel(q3Gdp.value, q3Gdp.unit)}</strong><p>Real GDP growth compares the value of goods and services produced with the same quarter a year earlier, after adjusting for prices. It does not mean every Nigerian's income rose by this amount.</p></article>}
+               {octoberCpi && <article><span>Price change · October 2026</span><strong>{valueLabel(octoberCpi.value, octoberCpi.unit)}</strong><p>Headline inflation measures how the overall consumer price index changed from a year earlier. A positive rate means the general price level was still higher; a slower rate would not mean prices had returned to old levels.</p></article>}
+               {q2Gdp && q3Gdp && <article><span>GDP growth-rate comparison · Q2 to Q3</span><strong>{(q3Gdp.value - q2Gdp.value).toFixed(2)} percentage points</strong><p>Calculated from the two rounded NBS year-on-year rates. This compares annual growth rates in two different quarters; it is not quarter-on-quarter GDP growth.</p></article>}
+             </div>
+             <p className="national-economy-explainer__caveat">National averages can conceal differences by state, occupation, income and household spending pattern. Use these figures as economic context, not as a personal cost-of-living estimate or proof that public services improved.</p>
+           </section>}
            {observations.length > 6 && <button type="button" className="national-snapshots__toggle" onClick={() => setShowAll((value) => !value)}>{showAll ? 'Show fewer snapshots' : 'Show all ' + observations.length + ' snapshots'}</button>}
          </>
        ) : <p className="national-snapshots__empty">No curated snapshot is currently assigned to {departmentId ? DEPARTMENT_LABEL[departmentId] || 'this department' : 'this view'}.</p>}
