@@ -108,3 +108,5 @@
 .national-economy-explainer__grid article>p { margin:0; color:#647168; font-size:10px; line-height:1.6; }
 .national-economy-explainer__caveat { margin:12px 0 0; padding-top:10px; border-top:1px solid #e0e7e0; color:#6b756d; font-size:10px; line-height:1.55; }
 @media(max-width:700px) { .national-economy-explainer__grid { grid-template-columns:1fr; } .national-economy-explainer { padding:14px; } }
+
+.national-economy-explainer__grid article>a { display:inline-block; margin-top:9px; color:#194b3b; font-size:10px; font-weight:800; text-decoration:underline; text-underline-offset:3px; }
