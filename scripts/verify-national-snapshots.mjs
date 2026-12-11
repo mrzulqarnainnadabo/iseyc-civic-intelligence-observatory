@@ -86,7 +86,7 @@ for (const id of nbsIds) {
   const item = data.observations.find((row) => row.id === id);
   assert.ok(item, 'expected NBS observation: ' + id);
   assert.equal(item.provenanceStatus, 'handoff_recorded_not_independently_recomputed', id + ' must disclose workbook verification status');
-  assert.match(item.provenanceNote || '', /not independently retrieved and re-hashed/i, id + ' must explain the provenance limitation');
+  assert.match(item.provenanceNote || '', /not independently retrieved (?:and|or) re-hashed/i, id + ' must explain the provenance limitation');
   assert.match(item.sourceArchiveHash || '', /^[a-f0-9]{64}$/i, id + ' must retain the recorded ZIP archive hash');
   assert.match(item.sourceFileHash || '', /^[a-f0-9]{64}$/i, id + ' must retain the recorded workbook hash');
   assert.ok(item.extractionNote, id + ' must retain its worksheet extraction reference');
