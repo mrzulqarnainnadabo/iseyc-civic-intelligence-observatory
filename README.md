@@ -50,6 +50,7 @@ Examples for review only: `/#/?demo=1`, `/#/?demo=empty`, `/#/?demo=error`. Remo
 - Published does not mean independently verified.
 - Community reports do not establish prevalence or public opinion.
 - National observations are not state or LGA observations.
+- A recorded source-file hash is not the same as an independently recomputed hash; provenance status must remain visible when source binaries could not be retrieved.
 - A budget allocation is not expenditure; expenditure is not verified delivery.
 - A named office in a submission is not a verified legal responsibility.
 - Empty, unavailable, stale, partial and failed retrieval are different states.
@@ -90,7 +91,7 @@ The source snapshot pack contains dated observations, catalogue-only sources and
 
 ## Current evidence inventory
 
-This feature branch contains 105 registered sources, 104 curated dated observations and 28 catalogue-only or partially integrated sources. The snapshot pack is manually transcribed and source-attributed; it is not a live feed or a complete 36-state dataset. See [state budget source readiness](docs/STATE-BUDGET-SOURCE-READINESS-2026-11.md) for the current state-by-state coverage and limitations.
+This feature branch contains 105 registered sources, 107 curated dated observations and 28 catalogue-only or partially integrated sources. The bundle baseline remains 2026-11-12; later observations retain their own publication and retrieval dates. The three December 2026 NBS additions carry workbook hashes and extraction references recorded in the ingestion handoff, but those original workbook binaries were not independently retrieved and re-hashed in this review. The snapshot pack is manually transcribed and source-attributed; it is not a live feed or a complete 36-state dataset. See [state budget source readiness](docs/STATE-BUDGET-SOURCE-READINESS-2026-11.md) for the current state-by-state coverage and limitations.
 
 
 ## Automated quality gates
