@@ -1219,7 +1219,7 @@
       "A state, zone or national average does not represent every household, market or neighbourhood.",
       "The extracted release is May 2026, published 25 June 2026; it is not a live December 2026 price feed."
     ],
-    "notes": "NBS reference NGA-NBS-FOODPW. The May 2026 ZIP and XLSX were retrieved from the official NBS catalogue on 11 December 2026. The workbook was independently hashed and extracted into 41 national item-price records and 41 six-zone comparison rows. The report's highest/lowest state summaries are retained as publisher-supplied labels; no full state-by-item or LGA-by-item matrix is claimed. Archive and workbook SHA-256 values and extraction method are recorded in data/indicators/food-affordability-2026.json."
+    "notes": "NBS reference NGA-NBS-FOODPW. The May 2026 ZIP and XLSX were retrieved from the official NBS catalogue on 11 December 2026. The workbook was independently hashed and extracted into 42 national item-price records and 41 six-zone comparison rows. The report's highest/lowest state summaries are retained as publisher-supplied labels; no full state-by-item or LGA-by-item matrix is claimed. Archive and workbook SHA-256 values and extraction method are recorded in data/indicators/food-affordability-2026.json."
   },
   {
     "id": "isn-hubs-directory-2026",
