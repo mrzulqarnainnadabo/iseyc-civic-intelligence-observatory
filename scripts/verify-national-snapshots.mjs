@@ -36,7 +36,7 @@ const foodPriceCatalogue = data.catalogOnlySources.find((item) => item.id === 'n
 assert.ok(foodPriceCatalogue && foodPriceCatalogue.status === 'partial', 'NBS food-price series remains partial because only the May 2026 release is integrated');
 assert.match(foodPriceCatalogue.note, /May 2026/);
 assert.match(foodPriceCatalogue.note, /LGA-by-item matrix/);
-assert.match(foodPriceCatalogue.note, /41 national item-price records/);
+assert.match(foodPriceCatalogue.note, /42 national item-price records/);
 assert.match(cohdCatalogue.note, /29 June 2026/);
 assert.equal(foodAffordability.schemaVersion, '1.0.0');
 assert.equal(foodAffordability.sources.cohd.referencePeriod, '2026-04');
@@ -50,8 +50,8 @@ assert.equal(foodAffordability.cohd.urbanRural.length, 37, 'CoHD urban/rural bre
 assert.ok(foodAffordability.cohd.stateAverages.some((item) => item.state === 'Federal Capital Territory'));
 assert.ok(Math.abs(foodAffordability.cohd.nationalAverageNairaPerAdultDay - 1589.4645300175655) < 0.000001);
 assert.equal(foodAffordability.cohd.zonalAverages.length, 6);
-assert.equal(foodAffordability.foodPriceWatch.items.length, 41);
-assert.equal(foodAffordability.foodPriceWatch.zonalPrices.length, 41);
+assert.equal(foodAffordability.foodPriceWatch.items.length, 42);
+assert.equal(foodAffordability.foodPriceWatch.zonalPrices.length, 42);
 const tomatoes = foodAffordability.foodPriceWatch.items.find((item) => item.item === 'Tomatoes, fresh');
 assert.ok(tomatoes && Math.abs(tomatoes.may2026Naira - 1560.5582277761139) < 0.000001);
 assert.ok(Math.abs(tomatoes.monthOnMonthPct - 32.48408567802964) < 0.000001);
