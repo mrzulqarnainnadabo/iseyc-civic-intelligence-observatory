@@ -70,7 +70,7 @@ assert.match(component, /octoberCoreInflation/);
 assert.match(component, /Food prices were still higher than a year earlier/);
 assert.match(component, /national-food-affordability/);
 assert.match(component, /Three measures answer three different questions/);
-assert.match(component, /unit, quality or grade, location and month/);
+assert.match(component, /published item label, unit, location and month/);
 const softwareEvidence = data.observations.filter((item) => item.departments.includes('software-technology'));
 const nonTechnologyRows = softwareEvidence.filter((item) => !/digital|technology|software|internet|broadband|telecom|ict|innovation|connectivity|literacy|fibre|fiber/i.test(item.title + ' ' + item.measurementType + ' ' + item.sourcePublisher));
 assert.equal(nonTechnologyRows.length, 0, 'general fiscal indicators must not be labelled Software & Technology evidence');
