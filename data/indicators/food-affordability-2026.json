@@ -1,3 +1,1197 @@
-{"schemaVersion":"1.0.0","retrievedAt":"2026-12-11","methodology":"Values transcribed directly from the NBS-published XLSX tables using OOXML cell values; source ZIP and workbook SHA-256 hashes recomputed after retrieval. Corresponding NBS PDF reports were checked for publication month, definitions and headline consistency. Monetary values retain the workbook precision; display should round to two decimal places.","sources":{"cohd":{"publisher":"National Bureau of Statistics (NBS)","title":"Cost of Healthy Diet Report April 2026","referencePeriod":"2026-04","publicationDate":"2026-06-29","catalogueUrl":"https://microdata.nigerianstat.gov.ng/index.php/catalog/146/related-materials","archiveUrl":"https://microdata.nigerianstat.gov.ng/index.php/catalog/146/download/1428","workbookName":"COHD_April_2026_Table.xlsx","archiveSha256":"f0db22b5253f2be14e75a4f0da68beb7e8e512bb9191994a612fe301114ac590","workbookSha256":"472baed704c7fccb357630e60436f838e536d159fd1b8a180dee58766876116b","definition":"Least expensive combination of locally available foods meeting the Healthy Diet Basket; lower-bound cost per adult per day, excluding transport and meal preparation."},"foodPriceWatch":{"publisher":"National Bureau of Statistics (NBS)","title":"Selected Food Price Watch May 2026","referencePeriod":"2026-05","publicationDate":"2026-06-25","catalogueUrl":"https://microdata.nigerianstat.gov.ng/index.php/catalog/162/related-materials","archiveUrl":"https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1427","workbookName":"selected food table May 26.xlsx","archiveSha256":"2d46ff90f87c7bfe75cc3df30ae35cc10a9641971543243e9d885aa7a97ca466","workbookSha256":"d72407cea0ae2456d6309dcec1cb9a19918b2f0f0652dc3e610ee5a9a08e7318","definition":"NBS published average prices for selected food items, with month-on-month and year-on-year changes; regional table provides six geopolitical-zone averages."}},"cohd":{"nationalAverageNairaPerAdultDay":1589.4645300175657,"stateAverages":[{"sta
-…[1 chars truncated — re-run with head/grep/tail for full output]…
-ken Wings","may2025Naira":4831.508880989896,"april2026Naira":5026.334754054623,"may2026Naira":5037.891951232595,"monthOnMonthPct":0.22993289829430713,"yearOnYearPct":4.271606972611298,"highestState":"Ondo (6445.92)","lowestState":"Adamawa (3454)"},{"item":"Cray fish small white","may2025Naira":8046.835984100141,"april2026Naira":8857.89749745431,"may2026Naira":8971.55902850211,"monthOnMonthPct":1.2831660230936806,"yearOnYearPct":11.491759571453205,"highestState":"Abuja (10050.71)","lowestState":"Bayelsa (6608.57)"},{"item":"Dried fish, Bonga","may2025Naira":6703.079156122976,"april2026Naira":7314.418602716091,"may2026Naira":7369.159617272357,"monthOnMonthPct":0.748398711224131,"yearOnYearPct":9.936932648944543,"highestState":"Enugu (10281.96)","lowestState":"Ogun (5312)"},{"item":"Garri white","may2025Naira":1341.7898618019171,"april2026Naira":808.9592319960332,"may2026Naira":813.2421892588295,"monthOnMonthPct":0.5294404332624448,"yearOnYearPct":-39.39124058019712,"highestState":"Abia (1075.71)","lowestState":"Plateau (521.1)"},{"item":"Garri Yellow","may2025Naira":1438.2574315410434,"april2026Naira":861.91861075139,"may2026Naira":865.4077121759906,"monthOnMonthPct":0.40480636815103554,"yearOnYearPct":-39.829428779746614,"highestState":"Abia (1142.94)","lowestState":"Taraba (525)"},{"item":"Ginger, fresh","may2025Naira":5505.774794777313,"april2026Naira":5581.824918493482,"may2026Naira":5906.817221065205,"monthOnMonthPct":5.822330641274163,"yearOnYearPct":7.284032515610948,"highestState":"Bayelsa (8000.48)","lowestState":"Borno (3450.92)"},{"item":"Goat Meat Bone in","may2025Naira":6710.944109953071,"april2026Naira":6874.6153470694,"may2026Naira":6923.966956216868,"monthOnMonthPct":0.7178817527369983,"yearOnYearPct":3.174260473244898,"highestState":"Imo (8802.1)","lowestState":"Kogi (4036.66)"},{"item":"Groundnut oil, 75cl","may2025Naira":3215.2685759093283,"april2026Naira":3104.3038375905567,"may2026Naira":3113.0475343559915,"monthOnMonthPct":0.2816636908912035,"yearOnYearPct":-3.179238036885522,"highestState":"Delta (4250.6)","lowestState":"Adamawa (2200)"},{"item":"Groundnuts, roasted,75cl bottle","may2025Naira":2605.8510434332757,"april2026Naira":2597.138010190979,"may2026Naira":2600.2186511810123,"monthOnMonthPct":0.11861676114034399,"yearOnYearPct":-0.2161440603620429,"highestState":"Taraba (3300)","lowestState":"Bauchi (2200)"},{"item":"Irish Potatoe","may2025Naira":2081.093364678997,"april2026Naira":2065.2388312014073,"may2026Naira":2104.0401382477553,"monthOnMonthPct":1.8787806262472908,"yearOnYearPct":1.102630663199369,"highestState":"Bayelsa (2996.55)","lowestState":"Kano (1289.7)"},{"item":"Local Rice (Broken)","may2025Naira":2576.5995316525646,"april2026Naira":2195.7801307373784,"may2026Naira":2208.078527792335,"monthOnMonthPct":0.5600923736761702,"yearOnYearPct":-14.302610837776161,"highestState":"Delta (3250.81)","lowestState":"Adamawa (1350.42)"},{"item":"Mackerel, Frozen","may2025Naira":5466.1949008716365,"april2026Naira":5817.1579525233565,"may2026Naira":5834.952448992669,"monthOnMonthPct":0.30589673882920043,"yearOnYearPct":6.746147087844061,"highestState":"Plateau (9108.94)","lowestState":"Zamfara (3830)"},{"item":"Maize (Corn) Grains (White) sold loose","may2025Naira":1216.5508678938475,"april2026Naira":811.3322285245588,"may2026Naira":815.8250150106671,"monthOnMonthPct":0.5537542239975678,"yearOnYearPct":-32.93950655568859,"highestState":"Bayelsa (1223.42)","lowestState":"Adamawa (400)"},{"item":"Onions, fresh","may2025Naira":1607.3794757928383,"april2026Naira":1164.387848108438,"may2026Naira":1180.0105691410638,"monthOnMonthPct":1.3417111023620782,"yearOnYearPct":-26.587928556259264,"highestState":"Abia (2199.07)","lowestState":"Nasarawa (850)"},{"item":"Palm oil, 75cl","may2025Naira":2475.08091840505,"april2026Naira":2396.322748551216,"may2026Naira":2396.6156775260065,"monthOnMonthPct":0.012224103575674754,"yearOnYearPct":-3.1702091150056906,"highestState":"Ekiti (2812.07)","lowestState":"Abia (2025.75)"},{"item":"Plantain (ripe)","may2025Naira":2079.840307325534,"april2026Naira":2159.9638268981807,"may2026Naira":2210.2414542014667,"monthOnMonthPct":2.327706912364695,"yearOnYearPct":6.2697672709120384,"highestState":"Plateau (2819.61)","lowestState":"Adamawa (1680)"},{"item":"Plantain (unripe)","may2025Naira":2307.6407699461543,"april2026Naira":2202.153513700148,"may2026Naira":2256.90977911934,"monthOnMonthPct":2.4864872080234,"yearOnYearPct":-2.1983920325691817,"highestState":"Plateau (2980.45)","lowestState":"Gombe (1660.56)"},{"item":"Rice Local, short-Grained","may2025Naira":2095.289293980627,"april2026Naira":1893.4376473349278,"may2026Naira":1905.4312487370357,"monthOnMonthPct":0.6334299636953631,"yearOnYearPct":-9.061185287827215,"highestState":"Ekiti (2189.56)","lowestState":"Bauchi (1570.72)"},{"item":"Rice Long-Grained (Imported)","may2025Naira":2604.687331911487,"april2026Naira":2233.7115588101046,"may2026Naira":2245.6969804606533,"monthOnMonthPct":0.5365698003073104,"yearOnYearPct":-13.782473890537315,"highestState":"Abuja (2720.72)","lowestState":"Yobe (1830.6)"},{"item":"Semovita, Prepacked (1kg)","may2025Naira":2293.907862535843,"april2026Naira":2161.167302188671,"may2026Naira":2166.706589331522,"monthOnMonthPct":0.2563099643993978,"yearOnYearPct":-5.545177959488915,"highestState":"Adamawa (2860)","lowestState":"Lagos (1777.15)"},{"item":"Smoked fish (Mackerel)","may2025Naira":6064.739673619357,"april2026Naira":6304.708322849441,"may2026Naira":6321.173482278503,"monthOnMonthPct":0.2611565608735443,"yearOnYearPct":4.228273964908864,"highestState":"Taraba (8750)","lowestState":"Kebbi (3775.02)"},{"item":"Sweet potatoes","may2025Naira":1045.0330238530312,"april2026Naira":844.2952064822684,"may2026Naira":862.2530706661815,"monthOnMonthPct":2.1269650764374255,"yearOnYearPct":-17.4903518850477,"highestState":"Delta (1470.8)","lowestState":"Plateau (480.38)"},{"item":"Tilapia fresh fish (Epiya)","may2025Naira":5557.975986147316,"april2026Naira":5885.781865113797,"may2026Naira":5894.839996791182,"monthOnMonthPct":0.15389852843637336,"yearOnYearPct":6.060911588741388,"highestState":"Benue (8377.68)","lowestState":"Sokoto (3812.22)"},{"item":"Tin Milk-Evaporated, Peak Milk, 150g","may2025Naira":1011.7469640669237,"april2026Naira":1055.154362656538,"may2026Naira":1057.9688272021003,"monthOnMonthPct":0.2667348631792931,"yearOnYearPct":4.568520072388294,"highestState":"Gombe (1430)","lowestState":"Taraba (870)"},{"item":"Tin Milk-Evaporated, Three Crown Milk, 160g","may2025Naira":906.0829505159229,"april2026Naira":936.7018974208937,"may2026Naira":938.0713965665612,"monthOnMonthPct":0.14620437403172756,"yearOnYearPct":3.530410326386138,"highestState":"Gombe (1290.57)","lowestState":"Ekiti (807.41)"},{"item":"Titus, frozen","may2025Naira":6076.519664913661,"april2026Naira":6416.582932406275,"may2026Naira":7739.31131255172,"monthOnMonthPct":20.61421778662199,"yearOnYearPct":27.364210754375723,"highestState":"Kwara (9000.06)","lowestState":"Adamawa (7000)"},{"item":"Tomatoes, fresh","may2025Naira":1392.7107193307363,"april2026Naira":1177.9212724226147,"may2026Naira":1560.5582277761139,"monthOnMonthPct":32.48408567802964,"yearOnYearPct":12.051857296397941,"highestState":"Lagos (1974.81)","lowestState":"Ekiti (1017)"},{"item":"Vegetable Oil, 75cl","may2025Naira":3347.4881740083824,"april2026Naira":3253.3521792691417,"may2026Naira":3263.496155366526,"monthOnMonthPct":0.31180073777512957,"yearOnYearPct":-2.509105761568134,"highestState":"Abia (4150.61)","lowestState":"Zamfara (2572.55)"},{"item":"Watermelon whole, medium size fresh","may2025Naira":2078.4978315296826,"april2026Naira":2079.2379619594726,"may2026Naira":2085.60512980831,"monthOnMonthPct":0.30622602921489483,"yearOnYearPct":0.3419439833332221,"highestState":"Enugu (2696.11)","lowestState":"Borno (1400.85)"},{"item":"Wheat Flour, Prepacked (2kg)","may2025Naira":4185.545277589043,"april2026Naira":3666.5125632119384,"may2026Naira":3672.9364600018134,"monthOnMonthPct":0.17520454871283883,"yearOnYearPct":-12.247121547864417,"highestState":"Kwara (4663.25)","lowestState":"Yobe (3090.1)"},{"item":"Yam Tuber","may2025Naira":2375.3986192037783,"april2026Naira":2218.4593732075145,"may2026Naira":2347.086737657898,"monthOnMonthPct":5.798049132827267,"yearOnYearPct":-1.1918791783827074,"highestState":"Delta (2750.21)","lowestState":"Jigawa (1988.77)"}],"zonalPrices":[{"item":"Agric hen eggs, (a Crate of 30 pieces)","North Central":5989.72748185273,"North East":6388.2409041986975,"North West":5932.187312049814,"South East":6549.860205671071,"South South":6123.500714806043,"South West":6041.071917412003},{"item":"Beans Brown","North Central":1248.5213698789933,"North East":876.4590932873983,"North West":897.2000090094372,"South East":1625.4965451735738,"South South":1768.6565691445248,"South West":1790.7090197057985},{"item":"Beans white","North Central":1226.4591948542836,"North East":835.9808279313334,"North West":876.6610294353385,"South East":1616.2176040735362,"South South":1741.4180419757033,"South West":1621.37247929109},{"item":"Beef Boneless","North Central":6999.348934808072,"North East":7554.49183875756,"North West":6186.271985763471,"South East":8420.680340888814,"South South":7718.12535475315,"South West":6550.608214185883},{"item":"Bread (sliced), 450g","North Central":1726.8283232116992,"North East":1485.698706405775,"North West":1773.5387050000015,"South East":1659.34719068886,"South South":1706.8333333333333,"South West":1745.2116666666668},{"item":"Bread (unsliced), 450g","North Central":1632.2658734153738,"North East":1497.151904790915,"North West":1771.8132343138873,"South East":1644.265091512982,"South South":1674.9848995019036,"South West":1410.205496393445},{"item":"Carrots, fresh","North Central":1751.2264712081835,"North East":1601.5425668556734,"North West":1820.1981236015315,"South East":2487.048364946644,"South South":2612.099996426175,"South West":2376.8148407611384},{"item":"Cat fresh fish","North Central":6769.618752535594,"North East":6541.556324909885,"North West":4941.614157044599,"South East":6969.247388489054,"South South":5942.289901751644,"South West":5778.135754688564},{"item":"Chicken feet","North Central":4402.866046308812,"North East":3723.8007896504982,"North West":2804.886529886912,"South East":3965.7116991053917,"South South":4320.05521757147,"South West":4946.410490254032},{"item":"Chicken meat (Frozen)","North Central":6309.032499958419,"North East":5021.632166666666,"North West":5332.590000000001,"South East":8237.575243593918,"South South":5813.203544775663,"South West":5796.343333333333},{"item":"Chicken Wings","North Central":5270.379439715894,"North East":4133.398400544093,"North West":4353.020438556823,"South East":5597.1065742960645,"South South":5461.826063496405,"South West":5580.220565328949},{"item":"Cray fish small white","North Central":9030.437064187401,"North East":9011.92332907696,"North West":9246.847768429228,"South East":9306.149042713625,"South South":7446.835144434016,"South West":9787.232361937933},{"item":"Dried fish, Bonga","North Central":7816.026295671835,"North East":7751.17275272718,"North West":6001.130115967343,"South East":9549.635554128501,"South South":6712.370368751944,"South West":6901.562409680951},{"item":"Garri white","North Central":676.2131672596742,"North East":738.8304280379034,"North West":797.6036891537257,"South East":947.0781213152475,"South South":944.0146673554118,"South West":823.4636381244617},{"item":"Garri Yellow","North Central":812.9593556614408,"North East":748.7257744027984,"North West":808.1551512690686,"South East":998.6891890553961,"South South":904.139360350225,"South West":960.2745080338283},{"item":"Ginger, fresh","North Central":5684.737145331681,"North East":4495.286835653918,"North West":5540.0135675071,"South East":6566.1323269923305,"South South":6392.909120480948,"South West":6969.8574696283795},{"item":"Goat Meat Bone in","North Central":5722.0236984071025,"North East":6866.871251218516,"North West":6378.759892484885,"South East":8599.133183786276,"South South":7318.801624701802,"South West":7228.598178221149},{"item":"Groundnut oil, 75cl","North Central":3018.15453314125,"North East":2904.896853735658,"North West":3204.2527118725097,"South East":2568.5274257312317,"South South":3691.290878505213,"South West":3201.024088995668},{"item":"Groundnuts, roasted,75cl bottle","North Central":2388.9052007273067,"North East":2705.4872640501535,"North West":2706.5271554929172,"South East":2499.097700701638,"South South":2594.5308111915115,"South West":2707.4111075329533},{"item":"Irish Potatoe","North Central":1761.865397583562,"North East":1806.9150966997668,"North West":1441.0626642045156,"South East":2547.8724205908798,"South South":2754.763352300826,"South West":2553.2593142820733},{"item":"Local Rice (Broken)","North Central":2289.2318058552814,"North East":1670.03145951791,"North West":1799.35700104932,"South East":1988.088290961734,"South South":2918.5525566903816,"South West":2601.1397213209652},{"item":"Mackerel, Frozen","North Central":7642.099863675382,"North East":5812.412615727743,"North West":4565.3544891598785,"South East":6198.692486854767,"South South":5480.3682574124505,"South West":5281.818744961153},{"item":"Maize (Corn) Grains (White) sold loose","North Central":703.5859479604203,"North East":507.46674300261367,"North West":896.0093197756129,"South East":942.6505424909285,"South South":1066.8868248253282,"South West":804.83076030336},{"item":"Onions, fresh","North Central":931.1530406345533,"North East":1125.35090280204,"North West":1014.8254615367857,"South East":1755.962758862412,"South South":1274.1284671518767,"South West":1143.6419214974048},{"item":"Palm oil, 75cl","North Central":2457.2981926979387,"North East":2288.325375982072,"North West":2416.1007056978756,"South East":2241.391074681178,"South South":2365.4986485544728,"South West":2571.8480431777302},{"item":"Plantain (ripe)","North Central":2384.980259747797,"North East":2016.1789291114583,"North West":1974.4200267445972,"South East":2284.169576325838,"South South":2310.2919714742147,"South West":2313.9097524773833},{"item":"Plantain (unripe)","North Central":2561.642611560256,"North East":2014.4633573839399,"North West":1978.6049626801173,"South East":2308.618249625618,"South South":2354.7806350710202,"South West":2327.5622674791853},{"item":"Rice Local, short-Grained","North Central":2031.239633837479,"North East":1657.0156218892187,"North West":1895.40220645897,"South East":2032.127605049574,"South South":1835.5246488876348,"South West":1983.0972785476981},{"item":"Rice Long-Grained (Imported)","North Central":2519.9277114334805,"North East":2035.3526006115799,"North West":2142.200624251916,"South East":2262.2650454296718,"South South":2263.933681718095,"South West":2224.8078343533284},{"item":"Semovita, Prepacked (1kg)","North Central":2139.702759016878,"North East":2355.0,"North West":1969.1722044363557,"South East":2214.43945635178,"South South":2506.1311111111117,"South West":1861.1725187780214},{"item":"Smoked fish","North Central":6334.402010315447,"North East":6694.5385486225705,"North West":4825.068519262585,"South East":7415.549870892462,"South South":6767.805291338842,"South West":6319.2187905046},{"item":"Sweet potatoes","North Central":694.6626951196457,"North East":828.7601066502897,"North West":734.296397883127,"South East":936.6494667034736,"South South":1302.19441890121,"South West":738.6125794671583},{"item":"Tilapia fresh fish (Epiya)","North Central":6642.9480790076395,"North East":5938.833144441895,"North West":4706.681412297343,"South East":6318.904492481052,"South South":5832.093518065377,"South West":6073.598500781659},{"item":"Tin Milk-Evaporated, Peak Milk, 150g","North Central":1055.2932817549008,"North East":1126.9571775840666,"North West":933.52590022265,"South East":1049.8808934769881,"South South":1135.44804563492,"South West":1066.5460876559998},{"item":"Tin Milk-Evaporated, Three Crown Milk, 160g","North Central":870.9074154253822,"North East":1042.7771342431934,"North West":907.6213679483028,"South East":910.0577706899294,"South South":994.2405003592468,"South West":914.42425471378},{"item":"Titus, frozen","North Central":8111.5776125393695,"North East":7408.5338015592715,"North West":7991.981662383847,"South East":7749.964408530652,"South South":7655.160466786471,"South West":7416.269331203904},{"item":"Tomatoes, fresh","North Central":1451.2524832720458,"North East":1450.2027180502935,"North West":1182.392933339163,"South East":1838.404550236592,"South South":1821.6008085210333,"South West":1747.0487668044734},{"item":"Vegetable Oil, 75cl","North Central":3151.150438558338,"North East":3211.450007039863,"North West":2768.4620893137203,"South East":3924.666036900106,"South South":3706.176856150794,"South West":3030.4964483021017},{"item":"Watermelon whole, medium size fresh","North Central":1919.6005553499083,"North East":1734.8901860057167,"North West":1611.3025694825315,"South East":2514.847096593106,"South South":2462.525627273215,"South West":2448.722927740208},{"item":"Wheat Flour, Prepacked (2kg)","North Central":3988.6597985141966,"North East":3462.5560421134064,"North West":3591.878627765407,"South East":3578.300389487156,"South South":3747.157772672222,"South West":3614.18253332672},{"item":"Yam Tuber","North Central":2119.7269509309103,"North East":2172.7063552842815,"North West":2234.3192354118796,"South East":2540.669839429408,"South South":2632.07546046005,"South West":2471.974316221613}],"limitations":["The NBS item labels are retained as published; package sizes and units are not uniform across all items.","Do not compare different item rows as if they share a common kilogram or litre unit.","The workbook provides six-zone averages and highest/lowest state summaries, not a complete public state-by-item or LGA-by-item matrix.","Reported prices are period averages, not live shop prices or a household-specific food bill."],"itemCount":41,"zoneCount":6}}
+{
+  "schemaVersion": "1.0.0",
+  "retrievedAt": "2026-12-11",
+  "methodology": "Values transcribed directly from the NBS-published XLSX tables using OOXML cell values; source ZIP and workbook SHA-256 hashes recomputed after retrieval. Corresponding NBS PDF reports were checked for publication month, definitions and headline consistency. Monetary values retain the workbook precision; display should round to two decimal places.",
+  "sources": {
+    "cohd": {
+      "publisher": "National Bureau of Statistics (NBS)",
+      "title": "Cost of Healthy Diet Report April 2026",
+      "referencePeriod": "2026-04",
+      "publicationDate": "2026-06-29",
+      "catalogueUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/146/related-materials",
+      "archiveUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/146/download/1428",
+      "workbookName": "COHD_April_2026_Table.xlsx",
+      "archiveSha256": "f0db22b5253f2be14e75a4f0da68beb7e8e512bb9191994a612fe301114ac590",
+      "workbookSha256": "472baed704c7fccb357630e60436f838e536d159fd1b8a180dee58766876116b",
+      "definition": "Least expensive combination of locally available foods meeting the Healthy Diet Basket; lower-bound cost per adult per day, excluding transport and meal preparation."
+    },
+    "foodPriceWatch": {
+      "publisher": "National Bureau of Statistics (NBS)",
+      "title": "Selected Food Price Watch May 2026",
+      "referencePeriod": "2026-05",
+      "publicationDate": "2026-06-25",
+      "catalogueUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/related-materials",
+      "archiveUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/download/1427",
+      "workbookName": "selected food table May 26.xlsx",
+      "archiveSha256": "2d46ff90f87c7bfe75cc3df30ae35cc10a9641971543243e9d885aa7a97ca466",
+      "workbookSha256": "d72407cea0ae2456d6309dcec1cb9a19918b2f0f0652dc3e610ee5a9a08e7318",
+      "definition": "NBS published average prices for selected food items, with month-on-month and year-on-year changes; regional table provides six geopolitical-zone averages."
+    }
+  },
+  "cohd": {
+    "nationalAverageNairaPerAdultDay": 1589.4645300175657,
+    "stateAverages": [
+      {
+        "state": "Ekiti",
+        "averageNairaPerAdultDay": 2035.5510369170183
+      },
+      {
+        "state": "Lagos",
+        "averageNairaPerAdultDay": 1862.5773991227309
+      },
+      {
+        "state": "Osun",
+        "averageNairaPerAdultDay": 1761.5811292679764
+      },
+      {
+        "state": "Abia",
+        "averageNairaPerAdultDay": 1894.6741429817394
+      },
+      {
+        "state": "Imo",
+        "averageNairaPerAdultDay": 2017.7684764933688
+      },
+      {
+        "state": "Ondo",
+        "averageNairaPerAdultDay": 1703.3816593470053
+      },
+      {
+        "state": "Ogun",
+        "averageNairaPerAdultDay": 1656.018683898283
+      },
+      {
+        "state": "Oyo",
+        "averageNairaPerAdultDay": 1500.8113707279701
+      },
+      {
+        "state": "Ebonyi",
+        "averageNairaPerAdultDay": 1784.4316530502092
+      },
+      {
+        "state": "Federal Capital Territory",
+        "averageNairaPerAdultDay": 1277.7086588054262
+      },
+      {
+        "state": "Enugu",
+        "averageNairaPerAdultDay": 1754.8698459610232
+      },
+      {
+        "state": "Rivers",
+        "averageNairaPerAdultDay": 1625.5966322861518
+      },
+      {
+        "state": "Gombe",
+        "averageNairaPerAdultDay": 1437.8812724750705
+      },
+      {
+        "state": "Anambra",
+        "averageNairaPerAdultDay": 1698.0520561252554
+      },
+      {
+        "state": "Yobe",
+        "averageNairaPerAdultDay": 1558.7901765616834
+      },
+      {
+        "state": "Adamawa",
+        "averageNairaPerAdultDay": 1142.6706879112598
+      },
+      {
+        "state": "Bauchi",
+        "averageNairaPerAdultDay": 1548.0660069981027
+      },
+      {
+        "state": "Akwa Ibom",
+        "averageNairaPerAdultDay": 1313.9567144039484
+      },
+      {
+        "state": "Edo",
+        "averageNairaPerAdultDay": 1613.8057449975652
+      },
+      {
+        "state": "Delta",
+        "averageNairaPerAdultDay": 1671.6841081473237
+      },
+      {
+        "state": "Taraba",
+        "averageNairaPerAdultDay": 1420.1941447931022
+      },
+      {
+        "state": "Borno",
+        "averageNairaPerAdultDay": 1383.0287812832203
+      },
+      {
+        "state": "Bayelsa",
+        "averageNairaPerAdultDay": 1909.3455874995411
+      },
+      {
+        "state": "Cross River",
+        "averageNairaPerAdultDay": 1665.445422758982
+      },
+      {
+        "state": "Kogi",
+        "averageNairaPerAdultDay": 1524.644345694745
+      },
+      {
+        "state": "Kwara",
+        "averageNairaPerAdultDay": 1692.6978406970497
+      },
+      {
+        "state": "Benue",
+        "averageNairaPerAdultDay": 1610.3644231593498
+      },
+      {
+        "state": "Plateau",
+        "averageNairaPerAdultDay": 1470.9190067523518
+      },
+      {
+        "state": "Nassarawa",
+        "averageNairaPerAdultDay": 1370.7809169353247
+      },
+      {
+        "state": "Kano",
+        "averageNairaPerAdultDay": 1501.4420134572276
+      },
+      {
+        "state": "Niger",
+        "averageNairaPerAdultDay": 1433.5081123300224
+      },
+      {
+        "state": "Kebbi",
+        "averageNairaPerAdultDay": 1507.066792722776
+      },
+      {
+        "state": "Jigawa",
+        "averageNairaPerAdultDay": 1411.7778138355789
+      },
+      {
+        "state": "Kaduna",
+        "averageNairaPerAdultDay": 1538.6093050080885
+      },
+      {
+        "state": "Zamfara",
+        "averageNairaPerAdultDay": 1498.0186787555538
+      },
+      {
+        "state": "Sokoto",
+        "averageNairaPerAdultDay": 1594.5643108581748
+      },
+      {
+        "state": "Katsina",
+        "averageNairaPerAdultDay": 1417.9026576297301
+      }
+    ],
+    "urbanRural": [
+      {
+        "state": "Abia",
+        "urbanNairaPerAdultDay": 1867.8964438007451,
+        "ruralNairaPerAdultDay": 1921.4518421627338
+      },
+      {
+        "state": "Adamawa",
+        "urbanNairaPerAdultDay": 1038.7959629355378,
+        "ruralNairaPerAdultDay": 1246.5454128869821
+      },
+      {
+        "state": "Akwa Ibom",
+        "urbanNairaPerAdultDay": 1340.2975054580486,
+        "ruralNairaPerAdultDay": 1287.615923349848
+      },
+      {
+        "state": "Anambra",
+        "urbanNairaPerAdultDay": 1779.7130669151595,
+        "ruralNairaPerAdultDay": 1616.3910453353512
+      },
+      {
+        "state": "Bauchi",
+        "urbanNairaPerAdultDay": 1515.6094262736285,
+        "ruralNairaPerAdultDay": 1580.522587722577
+      },
+      {
+        "state": "Bayelsa",
+        "urbanNairaPerAdultDay": 1905.6430454534466,
+        "ruralNairaPerAdultDay": 1913.0481295456357
+      },
+      {
+        "state": "Benue",
+        "urbanNairaPerAdultDay": 1542.5852197648012,
+        "ruralNairaPerAdultDay": 1678.1436265538985
+      },
+      {
+        "state": "Borno",
+        "urbanNairaPerAdultDay": 1471.8568056445183,
+        "ruralNairaPerAdultDay": 1294.200756921922
+      },
+      {
+        "state": "Cross River",
+        "urbanNairaPerAdultDay": 1676.07594846954,
+        "ruralNairaPerAdultDay": 1654.814897048424
+      },
+      {
+        "state": "Delta",
+        "urbanNairaPerAdultDay": 1719.1049417057588,
+        "ruralNairaPerAdultDay": 1624.2632745888886
+      },
+      {
+        "state": "Ebonyi",
+        "urbanNairaPerAdultDay": 1726.5161344794842,
+        "ruralNairaPerAdultDay": 1842.3471716209342
+      },
+      {
+        "state": "Edo",
+        "urbanNairaPerAdultDay": 1647.005458432048,
+        "ruralNairaPerAdultDay": 1580.6060315630825
+      },
+      {
+        "state": "Ekiti",
+        "urbanNairaPerAdultDay": 2218.499121235333,
+        "ruralNairaPerAdultDay": 1852.6029525987035
+      },
+      {
+        "state": "Enugu",
+        "urbanNairaPerAdultDay": 1767.419166087551,
+        "ruralNairaPerAdultDay": 1742.3205258344951
+      },
+      {
+        "state": "Federal Capital Territory",
+        "urbanNairaPerAdultDay": 1237.5837623657408,
+        "ruralNairaPerAdultDay": 1317.8335552451115
+      },
+      {
+        "state": "Gombe",
+        "urbanNairaPerAdultDay": 1406.9389157765404,
+        "ruralNairaPerAdultDay": 1468.823629173601
+      },
+      {
+        "state": "Imo",
+        "urbanNairaPerAdultDay": 2023.4515155508475,
+        "ruralNairaPerAdultDay": 2012.0854374358903
+      },
+      {
+        "state": "Jigawa",
+        "urbanNairaPerAdultDay": 1336.6979102229907,
+        "ruralNairaPerAdultDay": 1486.8577174481673
+      },
+      {
+        "state": "Kaduna",
+        "urbanNairaPerAdultDay": 1596.2824001322847,
+        "ruralNairaPerAdultDay": 1480.9362098838922
+      },
+      {
+        "state": "Kano",
+        "urbanNairaPerAdultDay": 1549.4322450232612,
+        "ruralNairaPerAdultDay": 1453.451781891194
+      },
+      {
+        "state": "Katsina",
+        "urbanNairaPerAdultDay": 1406.2410790990357,
+        "ruralNairaPerAdultDay": 1429.5642361604246
+      },
+      {
+        "state": "Kebbi",
+        "urbanNairaPerAdultDay": 1485.265918955773,
+        "ruralNairaPerAdultDay": 1528.8676664897791
+      },
+      {
+        "state": "Kogi",
+        "urbanNairaPerAdultDay": 1559.9068385993298,
+        "ruralNairaPerAdultDay": 1489.38185279016
+      },
+      {
+        "state": "Kwara",
+        "urbanNairaPerAdultDay": 1718.3993134893774,
+        "ruralNairaPerAdultDay": 1666.996367904722
+      },
+      {
+        "state": "Lagos",
+        "urbanNairaPerAdultDay": 1938.085163038052,
+        "ruralNairaPerAdultDay": 1787.0696352074096
+      },
+      {
+        "state": "Nassarawa",
+        "urbanNairaPerAdultDay": 1369.9801518445188,
+        "ruralNairaPerAdultDay": 1371.5816820261307
+      },
+      {
+        "state": "Niger",
+        "urbanNairaPerAdultDay": 1379.8127186017446,
+        "ruralNairaPerAdultDay": 1487.2035060583005
+      },
+      {
+        "state": "Ogun",
+        "urbanNairaPerAdultDay": 1779.695635785514,
+        "ruralNairaPerAdultDay": 1532.3417320110518
+      },
+      {
+        "state": "Ondo",
+        "urbanNairaPerAdultDay": 1797.5547097247593,
+        "ruralNairaPerAdultDay": 1609.2086089692514
+      },
+      {
+        "state": "Osun",
+        "urbanNairaPerAdultDay": 1880.2829773820179,
+        "ruralNairaPerAdultDay": 1642.8792811539347
+      },
+      {
+        "state": "Oyo",
+        "urbanNairaPerAdultDay": 1569.0550758499562,
+        "ruralNairaPerAdultDay": 1432.567665605984
+      },
+      {
+        "state": "Plateau",
+        "urbanNairaPerAdultDay": 1459.767478046345,
+        "ruralNairaPerAdultDay": 1482.0705354583583
+      },
+      {
+        "state": "Rivers",
+        "urbanNairaPerAdultDay": 1674.725147285019,
+        "ruralNairaPerAdultDay": 1576.4681172872845
+      },
+      {
+        "state": "Sokoto",
+        "urbanNairaPerAdultDay": 1706.006519389251,
+        "ruralNairaPerAdultDay": 1483.1221023270984
+      },
+      {
+        "state": "Taraba",
+        "urbanNairaPerAdultDay": 1501.0394986440458,
+        "ruralNairaPerAdultDay": 1339.3487909421588
+      },
+      {
+        "state": "Yobe",
+        "urbanNairaPerAdultDay": 1495.9113385891812,
+        "ruralNairaPerAdultDay": 1621.6690145341859
+      },
+      {
+        "state": "Zamfara",
+        "urbanNairaPerAdultDay": 1443.6126233174546,
+        "ruralNairaPerAdultDay": 1552.424734193653
+      }
+    ],
+    "zonalAverages": [
+      {
+        "zone": "North Central",
+        "averageNairaPerAdultDay": 1482.9461863391812
+      },
+      {
+        "zone": "North East",
+        "averageNairaPerAdultDay": 1415.1051783370733
+      },
+      {
+        "zone": "North West",
+        "averageNairaPerAdultDay": 1495.6259388953042
+      },
+      {
+        "zone": "South West",
+        "averageNairaPerAdultDay": 1753.3202132134975
+      },
+      {
+        "zone": "South East",
+        "averageNairaPerAdultDay": 1829.9592349223192
+      },
+      {
+        "zone": "South South",
+        "averageNairaPerAdultDay": 1633.305701682252
+      }
+    ],
+    "limitations": [
+      "The CoHD is a lower-bound healthy-diet basket cost, not observed household expenditure or a full family food budget.",
+      "It excludes transport and meal preparation.",
+      "State and FCT averages conceal within-state market and household variation.",
+      "The source does not provide public LGA-level CoHD estimates in this workbook."
+    ],
+    "stateCountIncludingFCT": 37
+  },
+  "foodPriceWatch": {
+    "items": [
+      {
+        "item": "Agric hen eggs, (a Crate of 30 pieces)",
+        "may2025Naira": 6263.915591640825,
+        "april2026Naira": 6143.1126621405165,
+        "may2026Naira": 6149.177994707396,
+        "monthOnMonthPct": 0.09873386506907499,
+        "yearOnYearPct": -1.8317232289424008,
+        "highestState": "Taraba (7020)",
+        "lowestState": "Niger (5637.94)"
+      },
+      {
+        "item": "Beans Brown",
+        "may2025Naira": 2385.151862935156,
+        "april2026Naira": 1338.9328294458949,
+        "may2026Naira": 1344.9319046192759,
+        "monthOnMonthPct": 0.44804900152188204,
+        "yearOnYearPct": -43.61231561313629,
+        "highestState": "Oyo (1941.78)",
+        "lowestState": "Taraba (760)"
+      },
+      {
+        "item": "Beans white",
+        "may2025Naira": 2040.508123180201,
+        "april2026Naira": 1291.3314506590189,
+        "may2026Naira": 1297.177234745508,
+        "monthOnMonthPct": 0.45269431666872467,
+        "yearOnYearPct": -36.428714984784605,
+        "highestState": "Bayelsa (1805.36)",
+        "lowestState": "Taraba (760)"
+      },
+      {
+        "item": "Beef Boneless",
+        "may2025Naira": 6662.924661994583,
+        "april2026Naira": 6919.937600371186,
+        "may2026Naira": 7171.408124179038,
+        "monthOnMonthPct": 3.6339998758711833,
+        "yearOnYearPct": 7.631535519001913,
+        "highestState": "Anambra (8856.65)",
+        "lowestState": "Sokoto (5833.67)"
+      },
+      {
+        "item": "Bread (sliced), 450g",
+        "may2025Naira": 1657.5872954082151,
+        "april2026Naira": 1682.596329234819,
+        "may2026Naira": 1687.182902415158,
+        "monthOnMonthPct": 0.27258903996449185,
+        "yearOnYearPct": 1.7854629490059102,
+        "highestState": "Adamawa (1970)",
+        "lowestState": "Yobe (1026.7)"
+      },
+      {
+        "item": "Bread (unsliced), 450g",
+        "may2025Naira": 1556.0566784842156,
+        "april2026Naira": 1605.5612230811857,
+        "may2026Naira": 1609.2954869131709,
+        "monthOnMonthPct": 0.23258308548451367,
+        "yearOnYearPct": 3.4213926243879635,
+        "highestState": "Ebonyi (1969.83)",
+        "lowestState": "Ekiti (1065.23)"
+      },
+      {
+        "item": "Carrots, fresh",
+        "may2025Naira": 1911.6871622141748,
+        "april2026Naira": 2025.1234982988303,
+        "may2026Naira": 2080.4853625043015,
+        "monthOnMonthPct": 2.7337524971675538,
+        "yearOnYearPct": 8.829802471164761,
+        "highestState": "Delta (2780.02)",
+        "lowestState": "Borno (1100.58)"
+      },
+      {
+        "item": "Cat fresh fish",
+        "may2025Naira": 5613.435478702279,
+        "april2026Naira": 6094.103148587778,
+        "may2026Naira": 6118.83132966506,
+        "monthOnMonthPct": 0.4057722764835773,
+        "yearOnYearPct": 9.003325198628968,
+        "highestState": "Plateau (8324)",
+        "lowestState": "Zamfara (3870.34)"
+      },
+      {
+        "item": "Chicken feet",
+        "may2025Naira": 3506.125073141734,
+        "april2026Naira": 3992.01235394647,
+        "may2026Naira": 4006.0655544257575,
+        "monthOnMonthPct": 0.3520329907144388,
+        "yearOnYearPct": 14.259060097820234,
+        "highestState": "Osun (5508.21)",
+        "lowestState": "Jigawa (2523.12)"
+      },
+      {
+        "item": "Chicken meat (Frozen)",
+        "may2025Naira": 5808.5200285604715,
+        "april2026Naira": 5943.0026735870315,
+        "may2026Naira": 6012.602918549528,
+        "monthOnMonthPct": 1.1711292891020666,
+        "yearOnYearPct": 3.513509275780781,
+        "highestState": "Enugu (9126.91)",
+        "lowestState": "Taraba (4510)"
+      },
+      {
+        "item": "Chicken Wings",
+        "may2025Naira": 4831.508880989896,
+        "april2026Naira": 5026.334754054623,
+        "may2026Naira": 5037.891951232595,
+        "monthOnMonthPct": 0.22993289829430713,
+        "yearOnYearPct": 4.271606972611298,
+        "highestState": "Ondo (6445.92)",
+        "lowestState": "Adamawa (3454)"
+      },
+      {
+        "item": "Cray fish small white",
+        "may2025Naira": 8046.835984100141,
+        "april2026Naira": 8857.89749745431,
+        "may2026Naira": 8971.55902850211,
+        "monthOnMonthPct": 1.2831660230936806,
+        "yearOnYearPct": 11.491759571453205,
+        "highestState": "Abuja (10050.71)",
+        "lowestState": "Bayelsa (6608.57)"
+      },
+      {
+        "item": "Dried fish, Bonga",
+        "may2025Naira": 6703.079156122976,
+        "april2026Naira": 7314.418602716091,
+        "may2026Naira": 7369.159617272357,
+        "monthOnMonthPct": 0.748398711224131,
+        "yearOnYearPct": 9.936932648944543,
+        "highestState": "Enugu (10281.96)",
+        "lowestState": "Ogun (5312)"
+      },
+      {
+        "item": "Garri white",
+        "may2025Naira": 1341.7898618019171,
+        "april2026Naira": 808.9592319960332,
+        "may2026Naira": 813.2421892588295,
+        "monthOnMonthPct": 0.5294404332624448,
+        "yearOnYearPct": -39.39124058019712,
+        "highestState": "Abia (1075.71)",
+        "lowestState": "Plateau (521.1)"
+      },
+      {
+        "item": "Garri Yellow",
+        "may2025Naira": 1438.2574315410434,
+        "april2026Naira": 861.91861075139,
+        "may2026Naira": 865.4077121759906,
+        "monthOnMonthPct": 0.40480636815103554,
+        "yearOnYearPct": -39.829428779746614,
+        "highestState": "Abia (1142.94)",
+        "lowestState": "Taraba (525)"
+      },
+      {
+        "item": "Ginger, fresh",
+        "may2025Naira": 5505.774794777313,
+        "april2026Naira": 5581.824918493482,
+        "may2026Naira": 5906.817221065205,
+        "monthOnMonthPct": 5.822330641274163,
+        "yearOnYearPct": 7.284032515610948,
+        "highestState": "Bayelsa (8000.48)",
+        "lowestState": "Borno (3450.92)"
+      },
+      {
+        "item": "Goat Meat Bone in",
+        "may2025Naira": 6710.944109953071,
+        "april2026Naira": 6874.6153470694,
+        "may2026Naira": 6923.966956216868,
+        "monthOnMonthPct": 0.7178817527369983,
+        "yearOnYearPct": 3.174260473244898,
+        "highestState": "Imo (8802.1)",
+        "lowestState": "Kogi (4036.66)"
+      },
+      {
+        "item": "Groundnut oil, 75cl",
+        "may2025Naira": 3215.2685759093283,
+        "april2026Naira": 3104.3038375905567,
+        "may2026Naira": 3113.0475343559915,
+        "monthOnMonthPct": 0.2816636908912035,
+        "yearOnYearPct": -3.179238036885522,
+        "highestState": "Delta (4250.6)",
+        "lowestState": "Adamawa (2200)"
+      },
+      {
+        "item": "Groundnuts, roasted,75cl bottle",
+        "may2025Naira": 2605.8510434332757,
+        "april2026Naira": 2597.138010190979,
+        "may2026Naira": 2600.2186511810123,
+        "monthOnMonthPct": 0.11861676114034399,
+        "yearOnYearPct": -0.2161440603620429,
+        "highestState": "Taraba (3300)",
+        "lowestState": "Bauchi (2200)"
+      },
+      {
+        "item": "Irish Potatoe",
+        "may2025Naira": 2081.093364678997,
+        "april2026Naira": 2065.2388312014073,
+        "may2026Naira": 2104.0401382477553,
+        "monthOnMonthPct": 1.8787806262472908,
+        "yearOnYearPct": 1.102630663199369,
+        "highestState": "Bayelsa (2996.55)",
+        "lowestState": "Kano (1289.7)"
+      },
+      {
+        "item": "Local Rice (Broken)",
+        "may2025Naira": 2576.5995316525646,
+        "april2026Naira": 2195.7801307373784,
+        "may2026Naira": 2208.078527792335,
+        "monthOnMonthPct": 0.5600923736761702,
+        "yearOnYearPct": -14.302610837776161,
+        "highestState": "Delta (3250.81)",
+        "lowestState": "Adamawa (1350.42)"
+      },
+      {
+        "item": "Mackerel, Frozen",
+        "may2025Naira": 5466.1949008716365,
+        "april2026Naira": 5817.1579525233565,
+        "may2026Naira": 5834.952448992669,
+        "monthOnMonthPct": 0.30589673882920043,
+        "yearOnYearPct": 6.746147087844061,
+        "highestState": "Plateau (9108.94)",
+        "lowestState": "Zamfara (3830)"
+      },
+      {
+        "item": "Maize (Corn) Grains (White) sold loose",
+        "may2025Naira": 1216.5508678938475,
+        "april2026Naira": 811.3322285245588,
+        "may2026Naira": 815.8250150106671,
+        "monthOnMonthPct": 0.5537542239975678,
+        "yearOnYearPct": -32.93950655568859,
+        "highestState": "Bayelsa (1223.42)",
+        "lowestState": "Adamawa (400)"
+      },
+      {
+        "item": "Onions, fresh",
+        "may2025Naira": 1607.3794757928383,
+        "april2026Naira": 1164.387848108438,
+        "may2026Naira": 1180.0105691410638,
+        "monthOnMonthPct": 1.3417111023620782,
+        "yearOnYearPct": -26.587928556259264,
+        "highestState": "Abia (2199.07)",
+        "lowestState": "Nasarawa (850)"
+      },
+      {
+        "item": "Palm oil, 75cl",
+        "may2025Naira": 2475.08091840505,
+        "april2026Naira": 2396.322748551216,
+        "may2026Naira": 2396.6156775260065,
+        "monthOnMonthPct": 0.012224103575674754,
+        "yearOnYearPct": -3.1702091150056906,
+        "highestState": "Ekiti (2812.07)",
+        "lowestState": "Abia (2025.75)"
+      },
+      {
+        "item": "Plantain (ripe)",
+        "may2025Naira": 2079.840307325534,
+        "april2026Naira": 2159.9638268981807,
+        "may2026Naira": 2210.2414542014667,
+        "monthOnMonthPct": 2.327706912364695,
+        "yearOnYearPct": 6.2697672709120384,
+        "highestState": "Plateau (2819.61)",
+        "lowestState": "Adamawa (1680)"
+      },
+      {
+        "item": "Plantain (unripe)",
+        "may2025Naira": 2307.6407699461543,
+        "april2026Naira": 2202.153513700148,
+        "may2026Naira": 2256.90977911934,
+        "monthOnMonthPct": 2.4864872080234,
+        "yearOnYearPct": -2.1983920325691817,
+        "highestState": "Plateau (2980.45)",
+        "lowestState": "Gombe (1660.56)"
+      },
+      {
+        "item": "Rice Local, short-Grained",
+        "may2025Naira": 2095.289293980627,
+        "april2026Naira": 1893.4376473349278,
+        "may2026Naira": 1905.4312487370357,
+        "monthOnMonthPct": 0.6334299636953631,
+        "yearOnYearPct": -9.061185287827215,
+        "highestState": "Ekiti (2189.56)",
+        "lowestState": "Bauchi (1570.72)"
+      },
+      {
+        "item": "Rice Long-Grained (Imported)",
+        "may2025Naira": 2604.687331911487,
+        "april2026Naira": 2233.7115588101046,
+        "may2026Naira": 2245.6969804606533,
+        "monthOnMonthPct": 0.5365698003073104,
+        "yearOnYearPct": -13.782473890537315,
+        "highestState": "Abuja (2720.72)",
+        "lowestState": "Yobe (1830.6)"
+      },
+      {
+        "item": "Semovita, Prepacked (1kg)",
+        "may2025Naira": 2293.907862535843,
+        "april2026Naira": 2161.167302188671,
+        "may2026Naira": 2166.706589331522,
+        "monthOnMonthPct": 0.2563099643993978,
+        "yearOnYearPct": -5.545177959488915,
+        "highestState": "Adamawa (2860)",
+        "lowestState": "Lagos (1777.15)"
+      },
+      {
+        "item": "Smoked fish (Mackerel)",
+        "may2025Naira": 6064.739673619357,
+        "april2026Naira": 6304.708322849441,
+        "may2026Naira": 6321.173482278503,
+        "monthOnMonthPct": 0.2611565608735443,
+        "yearOnYearPct": 4.228273964908864,
+        "highestState": "Taraba (8750)",
+        "lowestState": "Kebbi (3775.02)"
+      },
+      {
+        "item": "Sweet potatoes",
+        "may2025Naira": 1045.0330238530312,
+        "april2026Naira": 844.2952064822684,
+        "may2026Naira": 862.2530706661815,
+        "monthOnMonthPct": 2.1269650764374255,
+        "yearOnYearPct": -17.4903518850477,
+        "highestState": "Delta (1470.8)",
+        "lowestState": "Plateau (480.38)"
+      },
+      {
+        "item": "Tilapia fresh fish (Epiya)",
+        "may2025Naira": 5557.975986147316,
+        "april2026Naira": 5885.781865113797,
+        "may2026Naira": 5894.839996791182,
+        "monthOnMonthPct": 0.15389852843637336,
+        "yearOnYearPct": 6.060911588741388,
+        "highestState": "Benue (8377.68)",
+        "lowestState": "Sokoto (3812.22)"
+      },
+      {
+        "item": "Tin Milk-Evaporated, Peak Milk, 150g",
+        "may2025Naira": 1011.7469640669237,
+        "april2026Naira": 1055.154362656538,
+        "may2026Naira": 1057.9688272021003,
+        "monthOnMonthPct": 0.2667348631792931,
+        "yearOnYearPct": 4.568520072388294,
+        "highestState": "Gombe (1430)",
+        "lowestState": "Taraba (870)"
+      },
+      {
+        "item": "Tin Milk-Evaporated, Three Crown Milk, 160g",
+        "may2025Naira": 906.0829505159229,
+        "april2026Naira": 936.7018974208937,
+        "may2026Naira": 938.0713965665612,
+        "monthOnMonthPct": 0.14620437403172756,
+        "yearOnYearPct": 3.530410326386138,
+        "highestState": "Gombe (1290.57)",
+        "lowestState": "Ekiti (807.41)"
+      },
+      {
+        "item": "Titus, frozen",
+        "may2025Naira": 6076.519664913661,
+        "april2026Naira": 6416.582932406275,
+        "may2026Naira": 7739.31131255172,
+        "monthOnMonthPct": 20.61421778662199,
+        "yearOnYearPct": 27.364210754375723,
+        "highestState": "Kwara (9000.06)",
+        "lowestState": "Adamawa (7000)"
+      },
+      {
+        "item": "Tomatoes, fresh",
+        "may2025Naira": 1392.7107193307363,
+        "april2026Naira": 1177.9212724226147,
+        "may2026Naira": 1560.5582277761139,
+        "monthOnMonthPct": 32.48408567802964,
+        "yearOnYearPct": 12.051857296397941,
+        "highestState": "Lagos (1974.81)",
+        "lowestState": "Ekiti (1017)"
+      },
+      {
+        "item": "Vegetable Oil, 75cl",
+        "may2025Naira": 3347.4881740083824,
+        "april2026Naira": 3253.3521792691417,
+        "may2026Naira": 3263.496155366526,
+        "monthOnMonthPct": 0.31180073777512957,
+        "yearOnYearPct": -2.509105761568134,
+        "highestState": "Abia (4150.61)",
+        "lowestState": "Zamfara (2572.55)"
+      },
+      {
+        "item": "Watermelon whole, medium size fresh",
+        "may2025Naira": 2078.4978315296826,
+        "april2026Naira": 2079.2379619594726,
+        "may2026Naira": 2085.60512980831,
+        "monthOnMonthPct": 0.30622602921489483,
+        "yearOnYearPct": 0.3419439833332221,
+        "highestState": "Enugu (2696.11)",
+        "lowestState": "Borno (1400.85)"
+      },
+      {
+        "item": "Wheat Flour, Prepacked (2kg)",
+        "may2025Naira": 4185.545277589043,
+        "april2026Naira": 3666.5125632119384,
+        "may2026Naira": 3672.9364600018134,
+        "monthOnMonthPct": 0.17520454871283883,
+        "yearOnYearPct": -12.247121547864417,
+        "highestState": "Kwara (4663.25)",
+        "lowestState": "Yobe (3090.1)"
+      },
+      {
+        "item": "Yam Tuber",
+        "may2025Naira": 2375.3986192037783,
+        "april2026Naira": 2218.4593732075145,
+        "may2026Naira": 2347.086737657898,
+        "monthOnMonthPct": 5.798049132827267,
+        "yearOnYearPct": -1.1918791783827074,
+        "highestState": "Delta (2750.21)",
+        "lowestState": "Jigawa (1988.77)"
+      }
+    ],
+    "zonalPrices": [
+      {
+        "item": "Agric hen eggs, (a Crate of 30 pieces)",
+        "North Central": 5989.72748185273,
+        "North East": 6388.2409041986975,
+        "North West": 5932.187312049814,
+        "South East": 6549.860205671071,
+        "South South": 6123.500714806043,
+        "South West": 6041.071917412003
+      },
+      {
+        "item": "Beans Brown",
+        "North Central": 1248.5213698789933,
+        "North East": 876.4590932873983,
+        "North West": 897.2000090094372,
+        "South East": 1625.4965451735738,
+        "South South": 1768.6565691445248,
+        "South West": 1790.7090197057985
+      },
+      {
+        "item": "Beans white",
+        "North Central": 1226.4591948542836,
+        "North East": 835.9808279313334,
+        "North West": 876.6610294353385,
+        "South East": 1616.2176040735362,
+        "South South": 1741.4180419757033,
+        "South West": 1621.37247929109
+      },
+      {
+        "item": "Beef Boneless",
+        "North Central": 6999.348934808072,
+        "North East": 7554.49183875756,
+        "North West": 6186.271985763471,
+        "South East": 8420.680340888814,
+        "South South": 7718.12535475315,
+        "South West": 6550.608214185883
+      },
+      {
+        "item": "Bread (sliced), 450g",
+        "North Central": 1726.8283232116992,
+        "North East": 1485.698706405775,
+        "North West": 1773.5387050000015,
+        "South East": 1659.34719068886,
+        "South South": 1706.8333333333333,
+        "South West": 1745.2116666666668
+      },
+      {
+        "item": "Bread (unsliced), 450g",
+        "North Central": 1632.2658734153738,
+        "North East": 1497.151904790915,
+        "North West": 1771.8132343138873,
+        "South East": 1644.265091512982,
+        "South South": 1674.9848995019036,
+        "South West": 1410.205496393445
+      },
+      {
+        "item": "Carrots, fresh",
+        "North Central": 1751.2264712081835,
+        "North East": 1601.5425668556734,
+        "North West": 1820.1981236015315,
+        "South East": 2487.048364946644,
+        "South South": 2612.099996426175,
+        "South West": 2376.8148407611384
+      },
+      {
+        "item": "Cat fresh fish",
+        "North Central": 6769.618752535594,
+        "North East": 6541.556324909885,
+        "North West": 4941.614157044599,
+        "South East": 6969.247388489054,
+        "South South": 5942.289901751644,
+        "South West": 5778.135754688564
+      },
+      {
+        "item": "Chicken feet",
+        "North Central": 4402.866046308812,
+        "North East": 3723.8007896504982,
+        "North West": 2804.886529886912,
+        "South East": 3965.7116991053917,
+        "South South": 4320.05521757147,
+        "South West": 4946.410490254032
+      },
+      {
+        "item": "Chicken meat (Frozen)",
+        "North Central": 6309.032499958419,
+        "North East": 5021.632166666666,
+        "North West": 5332.590000000001,
+        "South East": 8237.575243593918,
+        "South South": 5813.203544775663,
+        "South West": 5796.343333333333
+      },
+      {
+        "item": "Chicken Wings",
+        "North Central": 5270.379439715894,
+        "North East": 4133.398400544093,
+        "North West": 4353.020438556823,
+        "South East": 5597.1065742960645,
+        "South South": 5461.826063496405,
+        "South West": 5580.220565328949
+      },
+      {
+        "item": "Cray fish small white",
+        "North Central": 9030.437064187401,
+        "North East": 9011.92332907696,
+        "North West": 9246.847768429228,
+        "South East": 9306.149042713625,
+        "South South": 7446.835144434016,
+        "South West": 9787.232361937933
+      },
+      {
+        "item": "Dried fish, Bonga",
+        "North Central": 7816.026295671835,
+        "North East": 7751.17275272718,
+        "North West": 6001.130115967343,
+        "South East": 9549.635554128501,
+        "South South": 6712.370368751944,
+        "South West": 6901.562409680951
+      },
+      {
+        "item": "Garri white",
+        "North Central": 676.2131672596742,
+        "North East": 738.8304280379034,
+        "North West": 797.6036891537257,
+        "South East": 947.0781213152475,
+        "South South": 944.0146673554118,
+        "South West": 823.4636381244617
+      },
+      {
+        "item": "Garri Yellow",
+        "North Central": 812.9593556614408,
+        "North East": 748.7257744027984,
+        "North West": 808.1551512690686,
+        "South East": 998.6891890553961,
+        "South South": 904.139360350225,
+        "South West": 960.2745080338283
+      },
+      {
+        "item": "Ginger, fresh",
+        "North Central": 5684.737145331681,
+        "North East": 4495.286835653918,
+        "North West": 5540.0135675071,
+        "South East": 6566.1323269923305,
+        "South South": 6392.909120480948,
+        "South West": 6969.8574696283795
+      },
+      {
+        "item": "Goat Meat Bone in",
+        "North Central": 5722.0236984071025,
+        "North East": 6866.871251218516,
+        "North West": 6378.759892484885,
+        "South East": 8599.133183786276,
+        "South South": 7318.801624701802,
+        "South West": 7228.598178221149
+      },
+      {
+        "item": "Groundnut oil, 75cl",
+        "North Central": 3018.15453314125,
+        "North East": 2904.896853735658,
+        "North West": 3204.2527118725097,
+        "South East": 2568.5274257312317,
+        "South South": 3691.290878505213,
+        "South West": 3201.024088995668
+      },
+      {
+        "item": "Groundnuts, roasted,75cl bottle",
+        "North Central": 2388.9052007273067,
+        "North East": 2705.4872640501535,
+        "North West": 2706.5271554929172,
+        "South East": 2499.097700701638,
+        "South South": 2594.5308111915115,
+        "South West": 2707.4111075329533
+      },
+      {
+        "item": "Irish Potatoe",
+        "North Central": 1761.865397583562,
+        "North East": 1806.9150966997668,
+        "North West": 1441.0626642045156,
+        "South East": 2547.8724205908798,
+        "South South": 2754.763352300826,
+        "South West": 2553.2593142820733
+      },
+      {
+        "item": "Local Rice (Broken)",
+        "North Central": 2289.2318058552814,
+        "North East": 1670.03145951791,
+        "North West": 1799.35700104932,
+        "South East": 1988.088290961734,
+        "South South": 2918.5525566903816,
+        "South West": 2601.1397213209652
+      },
+      {
+        "item": "Mackerel, Frozen",
+        "North Central": 7642.099863675382,
+        "North East": 5812.412615727743,
+        "North West": 4565.3544891598785,
+        "South East": 6198.692486854767,
+        "South South": 5480.3682574124505,
+        "South West": 5281.818744961153
+      },
+      {
+        "item": "Maize (Corn) Grains (White) sold loose",
+        "North Central": 703.5859479604203,
+        "North East": 507.46674300261367,
+        "North West": 896.0093197756129,
+        "South East": 942.6505424909285,
+        "South South": 1066.8868248253282,
+        "South West": 804.83076030336
+      },
+      {
+        "item": "Onions, fresh",
+        "North Central": 931.1530406345533,
+        "North East": 1125.35090280204,
+        "North West": 1014.8254615367857,
+        "South East": 1755.962758862412,
+        "South South": 1274.1284671518767,
+        "South West": 1143.6419214974048
+      },
+      {
+        "item": "Palm oil, 75cl",
+        "North Central": 2457.2981926979387,
+        "North East": 2288.325375982072,
+        "North West": 2416.1007056978756,
+        "South East": 2241.391074681178,
+        "South South": 2365.4986485544728,
+        "South West": 2571.8480431777302
+      },
+      {
+        "item": "Plantain (ripe)",
+        "North Central": 2384.980259747797,
+        "North East": 2016.1789291114583,
+        "North West": 1974.4200267445972,
+        "South East": 2284.169576325838,
+        "South South": 2310.2919714742147,
+        "South West": 2313.9097524773833
+      },
+      {
+        "item": "Plantain (unripe)",
+        "North Central": 2561.642611560256,
+        "North East": 2014.4633573839399,
+        "North West": 1978.6049626801173,
+        "South East": 2308.618249625618,
+        "South South": 2354.7806350710202,
+        "South West": 2327.5622674791853
+      },
+      {
+        "item": "Rice Local, short-Grained",
+        "North Central": 2031.239633837479,
+        "North East": 1657.0156218892187,
+        "North West": 1895.40220645897,
+        "South East": 2032.127605049574,
+        "South South": 1835.5246488876348,
+        "South West": 1983.0972785476981
+      },
+      {
+        "item": "Rice Long-Grained (Imported)",
+        "North Central": 2519.9277114334805,
+        "North East": 2035.3526006115799,
+        "North West": 2142.200624251916,
+        "South East": 2262.2650454296718,
+        "South South": 2263.933681718095,
+        "South West": 2224.8078343533284
+      },
+      {
+        "item": "Semovita, Prepacked (1kg)",
+        "North Central": 2139.702759016878,
+        "North East": 2355,
+        "North West": 1969.1722044363557,
+        "South East": 2214.43945635178,
+        "South South": 2506.1311111111117,
+        "South West": 1861.1725187780214
+      },
+      {
+        "item": "Smoked fish",
+        "North Central": 6334.402010315447,
+        "North East": 6694.5385486225705,
+        "North West": 4825.068519262585,
+        "South East": 7415.549870892462,
+        "South South": 6767.805291338842,
+        "South West": 6319.2187905046
+      },
+      {
+        "item": "Sweet potatoes",
+        "North Central": 694.6626951196457,
+        "North East": 828.7601066502897,
+        "North West": 734.296397883127,
+        "South East": 936.6494667034736,
+        "South South": 1302.19441890121,
+        "South West": 738.6125794671583
+      },
+      {
+        "item": "Tilapia fresh fish (Epiya)",
+        "North Central": 6642.9480790076395,
+        "North East": 5938.833144441895,
+        "North West": 4706.681412297343,
+        "South East": 6318.904492481052,
+        "South South": 5832.093518065377,
+        "South West": 6073.598500781659
+      },
+      {
+        "item": "Tin Milk-Evaporated, Peak Milk, 150g",
+        "North Central": 1055.2932817549008,
+        "North East": 1126.9571775840666,
+        "North West": 933.52590022265,
+        "South East": 1049.8808934769881,
+        "South South": 1135.44804563492,
+        "South West": 1066.5460876559998
+      },
+      {
+        "item": "Tin Milk-Evaporated, Three Crown Milk, 160g",
+        "North Central": 870.9074154253822,
+        "North East": 1042.7771342431934,
+        "North West": 907.6213679483028,
+        "South East": 910.0577706899294,
+        "South South": 994.2405003592468,
+        "South West": 914.42425471378
+      },
+      {
+        "item": "Titus, frozen",
+        "North Central": 8111.5776125393695,
+        "North East": 7408.5338015592715,
+        "North West": 7991.981662383847,
+        "South East": 7749.964408530652,
+        "South South": 7655.160466786471,
+        "South West": 7416.269331203904
+      },
+      {
+        "item": "Tomatoes, fresh",
+        "North Central": 1451.2524832720458,
+        "North East": 1450.2027180502935,
+        "North West": 1182.392933339163,
+        "South East": 1838.404550236592,
+        "South South": 1821.6008085210333,
+        "South West": 1747.0487668044734
+      },
+      {
+        "item": "Vegetable Oil, 75cl",
+        "North Central": 3151.150438558338,
+        "North East": 3211.450007039863,
+        "North West": 2768.4620893137203,
+        "South East": 3924.666036900106,
+        "South South": 3706.176856150794,
+        "South West": 3030.4964483021017
+      },
+      {
+        "item": "Watermelon whole, medium size fresh",
+        "North Central": 1919.6005553499083,
+        "North East": 1734.8901860057167,
+        "North West": 1611.3025694825315,
+        "South East": 2514.847096593106,
+        "South South": 2462.525627273215,
+        "South West": 2448.722927740208
+      },
+      {
+        "item": "Wheat Flour, Prepacked (2kg)",
+        "North Central": 3988.6597985141966,
+        "North East": 3462.5560421134064,
+        "North West": 3591.878627765407,
+        "South East": 3578.300389487156,
+        "South South": 3747.157772672222,
+        "South West": 3614.18253332672
+      },
+      {
+        "item": "Yam Tuber",
+        "North Central": 2119.7269509309103,
+        "North East": 2172.7063552842815,
+        "North West": 2234.3192354118796,
+        "South East": 2540.669839429408,
+        "South South": 2632.07546046005,
+        "South West": 2471.974316221613
+      }
+    ],
+    "limitations": [
+      "The NBS item labels are retained as published; package sizes and units are not uniform across all items.",
+      "Do not compare different item rows as if they share a common kilogram or litre unit.",
+      "The workbook provides six-zone averages and highest/lowest state summaries, not a complete public state-by-item or LGA-by-item matrix.",
+      "Reported prices are period averages, not live shop prices or a household-specific food bill."
+    ],
+    "itemCount": 41,
+    "zoneCount": 6
+  }
+}
