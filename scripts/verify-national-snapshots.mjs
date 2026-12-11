@@ -26,7 +26,7 @@ assert.ok(sourceById.has('nbs-cost-healthy-diet'), 'NBS Cost of a Healthy Diet s
 const cohdCatalogue = data.catalogOnlySources.find((item) => item.id === 'nbs-cost-healthy-diet');
 assert.ok(cohdCatalogue && cohdCatalogue.status === 'partial', 'NBS CoHD must remain catalogue-only until source tables are extracted');
 assert.match(cohdCatalogue.note, /April 2026/);
-assert.match(cohdCatalogue.note, /excludes transport and meal preparation/);
+assert.match(cohdCatalogue.note, /(?:excludes|excluding) transport and meal preparation/);
 assert.ok(!data.observations.some((item) => item.sourceId === 'nbs-cost-healthy-diet'), 'do not publish CoHD values before source extraction');
 assert.ok(sourceById.has('nbs-food-price-watch'), 'NBS Selected Food Price Watch source must be registered');
 const foodPriceCatalogue = data.catalogOnlySources.find((item) => item.id === 'nbs-food-price-watch');
