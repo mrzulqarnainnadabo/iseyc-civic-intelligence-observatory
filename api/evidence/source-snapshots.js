@@ -13,7 +13,10 @@ function validProvenance(item) {
     item.id === 'nbs-cpi-all-items-yoy-2026-10';
   if (item.provenanceStatus === undefined && item.provenanceNote === undefined) return !requiresProvenance;
   return allowedProvenanceStatuses.has(item.provenanceStatus) &&
-    typeof item.provenanceNote === 'string' && item.provenanceNote.trim();
+    typeof item.provenanceNote === 'string' && item.provenanceNote.trim() &&
+    /^[a-f0-9]{64}$/i.test(item.sourceArchiveHash || '') &&
+    /^[a-f0-9]{64}$/i.test(item.sourceFileHash || '') &&
+    typeof item.extractionNote === 'string' && item.extractionNote.trim();
 }
 
 function sameHost(url, registeredUrl) {
