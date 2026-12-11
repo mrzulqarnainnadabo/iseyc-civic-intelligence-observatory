@@ -92,3 +92,19 @@
 .state-budget-coverage__performance label { display:block; margin:9px 0 4px; color:#526357; font-size:10px; font-weight:800; }
 .state-budget-coverage__performance select { width:100%; max-width:320px; min-height:34px; padding:6px 9px; border:1px solid #d7e1d8; border-radius:6px; background:#fff; color:#2f4939; font:inherit; font-size:11px; }
 .state-budget-coverage__performance-table { min-width:430px !important; }
+
+
+/* Citizen-facing economic context and explicit source-provenance disclosure. */
+.national-snapshot__provenance { margin:9px 0 0; padding:9px 10px; border-left:3px solid #9b783d; border-radius:0 5px 5px 0; background:#f7f5ef; color:#6d624d; font-size:10px; line-height:1.55; }
+.national-snapshot__provenance strong { color:#51442f; }
+.national-economy-explainer { margin-top:18px; padding:18px; border:1px solid #dfe6df; border-radius:9px; background:#f6f8f5; }
+.national-economy-explainer__head>span { color:#98743b; font-size:9px; font-weight:850; letter-spacing:.13em; text-transform:uppercase; }
+.national-economy-explainer__head h3 { max-width:720px; margin:6px 0; color:#263b2f; font:650 clamp(16px,2vw,21px)/1.2 var(--font); letter-spacing:-.025em; }
+.national-economy-explainer__head p { max-width:720px; margin:0; color:#657269; font-size:11px; line-height:1.55; }
+.national-economy-explainer__grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; margin-top:14px; }
+.national-economy-explainer__grid article { min-width:0; padding:13px; border:1px solid #e0e7e0; border-radius:7px; background:#fff; }
+.national-economy-explainer__grid article>span { display:block; color:#7d6a49; font-size:9px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; }
+.national-economy-explainer__grid article>strong { display:block; margin:8px 0; color:#173d30; font-size:clamp(18px,2.2vw,24px); line-height:1.15; letter-spacing:-.035em; font-variant-numeric:tabular-nums; }
+.national-economy-explainer__grid article>p { margin:0; color:#647168; font-size:10px; line-height:1.6; }
+.national-economy-explainer__caveat { margin:12px 0 0; padding-top:10px; border-top:1px solid #e0e7e0; color:#6b756d; font-size:10px; line-height:1.55; }
+@media(max-width:700px) { .national-economy-explainer__grid { grid-template-columns:1fr; } .national-economy-explainer { padding:14px; } }
