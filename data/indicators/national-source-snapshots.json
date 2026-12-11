@@ -2720,9 +2720,21 @@
       "id": "nbs-cost-healthy-diet",
       "publisher": "National Bureau of Statistics (NBS)",
       "title": "Cost of a Healthy Diet (CoHD) — monthly reports and tables",
-      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/146",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/146/related-materials",
       "status": "partial",
-      "note": "The official NBS catalogue identifies this as a monthly series and currently lists downloadable releases through April 2026. CoHD is the least expensive combination of locally available foods meeting globally consistent food-based dietary guidelines: a lower-bound cost per adult per day that excludes transport and meal preparation. The catalogue describes monthly retail-price collection from 10,534 informants across urban and rural outlets in each State and the FCT. This is not the same measure as food CPI. No numeric observation has been published from this source in this review: the April 2026 ZIP could not be retrieved, and table extraction plus release-specific geographic granularity remain pending.",
+      "note": "The official NBS catalogue lists the April 2026 CoHD report, published 29 June 2026, with PDF and XLSX previews inside a downloadable ZIP. CoHD is the least expensive combination of locally available foods meeting globally consistent food-based dietary guidelines: a lower-bound cost per adult per day excluding transport and meal preparation. NBS describes monthly retail-price collection from 10,534 informants across urban and rural outlets in each State and the FCT. This is not the same measure as food CPI. The archive is listed but could not be retrieved in this review; table extraction and release-specific geographic granularity remain pending, so no numeric CoHD observation is published.",
+      "departments": [
+        "health",
+        "civic"
+      ]
+    },
+    {
+      "id": "nbs-food-price-watch",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "title": "Selected Food Price Watch — monthly commodity prices by state",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/related-materials",
+      "status": "partial",
+      "note": "The official NBS catalogue lists the May 2026 Selected Food Price Watch report, published 25 June 2026, with a PDF report and Excel table in a downloadable ZIP. NBS says fieldwork is carried out by over 700 staff and prices are collected across all 774 LGAs in all states and the FCT from more than 10,000 respondents and locations. Collection across LGAs does not prove that the public workbook publishes LGA-level estimates; verify actual table geography. Commodity prices must retain exact unit, quality/grade, location and reference month. The archive is listed but could not be retrieved in this review, so no numeric commodity or state prices have been added.",
       "departments": [
         "health",
         "civic"
