@@ -1128,15 +1128,15 @@
     "dataType": "Monthly CPI and inflation reports with PDF and spreadsheet tables; 2024 base year and 2023 weight reference period",
     "updateFrequency": "Monthly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS Microdata Catalog verified September 2026 CPI report (published 15 October 2026) and 2024 rebasing metadata",
+    "lastChecked": "2026-12-11",
+    "checkedHow": "NBS Microdata Catalog verified October 2026 CPI report (published 16 November 2026), downloadable workbook listing and 2024 rebasing metadata; national all-items year-on-year observation transcribed.",
     "limitations": [
       "Do not compare pre- and post-rebasing rates without a documented bridge and source methodology.",
       "Headline, food, core, urban, rural and other CPI series are different measures; label each.",
       "A national CPI rate is not a household-specific cost-of-living measure or a Kaduna South price.",
       "The latest listed report is not necessarily the latest available by the time a user reads the product; refresh the catalogue before presenting it as current."
     ],
-    "notes": "The NBS catalogue lists the September 2026 report as published 15 October 2026. CPI base year is 2024; weight reference period is 2023; the rebased basket covers 934 product varieties across 13 COICOP divisions."
+    "notes": "The NBS catalogue lists the October 2026 report as published 16 November 2026. The national all-items year-on-year headline rate is transcribed from the October workbook; urban/rural, state-profile and COICOP tables remain unextracted. CPI base year is 2024; weight reference period is 2023; the rebased basket covers 934 product varieties across 13 COICOP divisions."
   },
   {
     "id": "nbs-gdp-quarterly",
@@ -1157,15 +1157,15 @@
     "dataType": "Quarterly GDP reports and downloadable PDF/Excel tables; rebased national accounts",
     "updateFrequency": "Quarterly",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS GDP catalog reviewed; Q2 2026 report listed as published 31 August 2026 and Q1 2026 report as published 25 May 2026",
+    "lastChecked": "2026-12-11",
+    "checkedHow": "NBS GDP catalogue verified Q3 2026 report (published 30 November 2026), workbook listing and national-accounts definitions; Q2 and Q3 2026 real GDP growth observations transcribed.",
     "limitations": [
       "GDP is a national accounts estimate; it does not measure household welfare or local public-service quality.",
       "Retain the GDP base year, current/constant price basis, sector, quarter and year-on-year/quarter-on-quarter definition.",
       "Do not compare series across the 2025 rebasing without checking NBS methodological notes.",
       "A report listing is not proof that every table has been ingested or validated."
     ],
-    "notes": "NBS Q1 2026 release reported real GDP growth of 3.89% year-on-year. Q2 2026 report is listed in the catalogue; no Q2 rate is transcribed here until its table is extracted and checked."
+    "notes": "NBS Q1 2026 real GDP growth was 3.89% year-on-year; Q2 2026 was 4.43%; Q3 2026 was 4.99%. These are national year-on-year estimates at 2019 constant basic prices. The observations do not establish subnational growth or household welfare."
   },
   {
     "id": "nbs-food-price-watch",
