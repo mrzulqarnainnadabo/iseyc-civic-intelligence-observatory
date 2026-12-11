@@ -52,6 +52,9 @@ assert.ok(Math.abs(foodAffordability.cohd.nationalAverageNairaPerAdultDay - 1589
 assert.equal(foodAffordability.cohd.zonalAverages.length, 6);
 assert.equal(foodAffordability.foodPriceWatch.items.length, 42);
 assert.equal(foodAffordability.foodPriceWatch.zonalPrices.length, 42);
+assert.ok(foodAffordability.foodPriceWatch.items.some((item) => item.item === 'Agric hen eggs,'), 'first published NBS commodity row must not be skipped');
+assert.ok(foodAffordability.foodPriceWatch.items.every((item) => foodAffordability.foodPriceWatch.zonalPrices.some((zone) => zone.item === item.item)), 'every national food item must have a matched six-zone row');
+assert.ok(foodAffordability.foodPriceWatch.zonalPrices.some((item) => item.item === 'Smoked fish (Mackerel)' && item.sourceItemLabel === 'Smoked fish'), 'regional workbook label alias must retain source wording');
 const tomatoes = foodAffordability.foodPriceWatch.items.find((item) => item.item === 'Tomatoes, fresh');
 assert.ok(tomatoes && Math.abs(tomatoes.may2026Naira - 1560.5582277761139) < 0.000001);
 assert.ok(Math.abs(tomatoes.monthOnMonthPct - 32.48408567802964) < 0.000001);
