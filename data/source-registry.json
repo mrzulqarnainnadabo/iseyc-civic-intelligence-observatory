@@ -1152,18 +1152,18 @@
     "geographicCoverage": "Nigeria; underlying retail price collection is described across urban and rural outlets in each State and FCT; output granularity must be verified per release",
     "geoLevel": "varies",
     "dataType": "Monthly cost-of-healthy-diet reports and tables; minimum-cost healthy diet basket per adult per day",
-    "updateFrequency": "Monthly catalogue; observed release lag varies (latest listed report April 2026)",
+    "updateFrequency": "Monthly catalogue; latest listed report April 2026 (published 29 June 2026)",
     "licence": "NBS Microdata Catalog terms and report-specific reuse conditions apply; verify before redistribution.",
     "lastChecked": "2026-12-11",
-    "checkedHow": "Official NBS Microdata Catalog entry reviewed; it identifies the series as monthly and lists downloadable releases through April 2026.",
+    "checkedHow": "Official NBS Microdata Catalog CoHD related-materials listing and study description rechecked on 11 December 2026; April 2026 report is listed as published 29 June 2026, with PDF and XLSX in the ZIP preview.",
     "limitations": [
       "The CoHD is a lower-bound food-basket cost per adult per day; the published definition excludes transport and meal preparation.",
       "CoHD and food CPI are different measures and must not be compared as if they were interchangeable.",
-      "The latest report listed in the catalogue during this review is April 2026; do not present it as a current December 2026 price.",
+      "The latest report listed in this review is April 2026, published 29 June 2026; do not present it as a current December 2026 price.",
       "The exact geographic breakdown and table structure must be checked in each release before state or urban/rural observations are published.",
-      "No CoHD numeric observation has been ingested in this review because the April 2026 source ZIP could not be retrieved for extraction."
+      "The April 2026 report and XLSX are listed in the NBS catalogue, but the ZIP could not be retrieved for this review; no numeric CoHD observation is published."
     ],
-    "notes": "NBS catalogue reference NGA-NBS-COHD. The catalogue description says retail food prices are collected monthly from 10,534 informants across urban and rural outlets in each State and the FCT, covering more than 200 retail food items, with nearly 150 potentially included in the healthy-diet basket. The basket is based on the globally comparable Healthy Diet Basket standard."
+    "notes": "NBS catalogue reference NGA-NBS-COHD. The April 2026 report is listed as published 29 June 2026, with a PDF and XLSX preview inside the ZIP. The catalogue describes monthly retail-price collection from 10,534 informants across urban and rural outlets in each State and the FCT, covering more than 200 retail food items, with nearly 150 potentially included in the healthy-diet basket. The basket is based on the globally comparable Healthy Diet Basket standard."
   },
   {
     "id": "nbs-gdp-quarterly",
@@ -1210,15 +1210,16 @@
     "dataType": "Monthly food-price survey reports and Excel tables based on price collection from over 10,000 respondents and locations",
     "updateFrequency": "Monthly, with release lag",
     "licence": "NBS microdata catalogue terms and report-specific reuse conditions apply; verify before redistribution",
-    "lastChecked": "2026-11-09",
-    "checkedHow": "NBS May 2026 Selected Food Price Watch report listing and survey methodology reviewed",
+    "lastChecked": "2026-12-11",
+    "checkedHow": "Official NBS Microdata Catalog Selected Food Price Watch related-materials listing and study description rechecked on 11 December 2026; May 2026 is the latest report listed, published 25 June 2026.",
     "limitations": [
-      "The source reports state and national averages; LGA-level collection does not automatically mean public LGA-level estimates are published.",
-      "Prices are specific to commodity, unit, location, market and reference month; do not compare mismatched units or quality grades.",
-      "A national average does not represent every household or market.",
-      "The catalogue currently lists May 2026 as the latest food-price report found in this review; refresh before describing it as current."
+      "The source describes fieldwork across all 774 LGAs, but public estimates in the downloadable report must be checked before claiming LGA-level output; collection geography is not the same as publication geography.",
+      "The currently listed latest release in this review is May 2026, published 25 June 2026; do not describe it as a December 2026 price.",
+      "Prices are specific to commodity, unit, location, market, quality grade and reference month; do not compare mismatched units or qualities.",
+      "A state or national average does not represent every household, market or neighbourhood.",
+      "No numeric food-price observations are included until the May 2026 workbook has been retrieved, its tables inspected and units/geography validated."
     ],
-    "notes": "The May 2026 report is listed as published 25 June 2026. NBS describes fieldwork by over 700 staff, more than 10,000 respondents/locations and collection across all 774 LGAs; use the actual published tables for any numeric value."
+    "notes": "NBS reference NGA-NBS-FOODPW. The May 2026 Selected Food Price Watch is listed as published 25 June 2026. NBS describes fieldwork by over 700 staff, more than 10,000 respondents/locations and collection across all 774 LGAs in all states and the FCT. The report and workbook are listed in the catalogue; extraction and validation of actual commodity/state tables remain pending."
   },
   {
     "id": "isn-hubs-directory-2026",
