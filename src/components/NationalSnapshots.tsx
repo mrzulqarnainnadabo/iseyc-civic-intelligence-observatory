@@ -61,10 +61,12 @@ export default function NationalSnapshots({ departmentId, compact = false }: { d
   const observations = useMemo(() => (bundle?.observations || []).filter((item) => !departmentId || item.departments.includes(departmentId)), [bundle, departmentId]);
   const catalogOnly = useMemo(() => (bundle?.catalogOnlySources || []).filter((item) => !departmentId || item.departments.includes(departmentId)), [bundle, departmentId]);
   const visibleObservations = showAll ? observations : observations.slice(0, 6);
-  const economyObservations = observations.filter((item) => ['nbs-real-gdp-growth-q2-2026', 'nbs-real-gdp-growth-q3-2026', 'nbs-cpi-all-items-yoy-2026-10'].includes(item.id));
+  const economyObservations = observations.filter((item) => ['nbs-real-gdp-growth-q2-2026', 'nbs-real-gdp-growth-q3-2026', 'nbs-cpi-all-items-yoy-2026-10', 'cbn-oct-2026-food-inflation-yoy', 'cbn-oct-2026-core-inflation-yoy'].includes(item.id));
   const q2Gdp = economyObservations.find((item) => item.id === 'nbs-real-gdp-growth-q2-2026');
   const q3Gdp = economyObservations.find((item) => item.id === 'nbs-real-gdp-growth-q3-2026');
   const octoberCpi = economyObservations.find((item) => item.id === 'nbs-cpi-all-items-yoy-2026-10');
+  const octoberFoodInflation = economyObservations.find((item) => item.id === 'cbn-oct-2026-food-inflation-yoy');
+  const octoberCoreInflation = economyObservations.find((item) => item.id === 'cbn-oct-2026-core-inflation-yoy');
   const visibleCatalogue = showAllCatalogue ? catalogOnly : catalogOnly.slice(0, 3);
   const reconciliationNotes = bundle?.reconciliationNotes ?? [];
   const selectedAgoraMetric = AGORA_METRICS.find((item) => item.key === agoraMetric) || AGORA_METRICS[0];
@@ -98,6 +100,8 @@ export default function NationalSnapshots({ departmentId, compact = false }: { d
              <div className="national-economy-explainer__grid">
                {q3Gdp && <article><span>Economic output · Q3 2026</span><strong>{valueLabel(q3Gdp.value, q3Gdp.unit)}</strong><p>Real GDP growth compares the value of goods and services produced with the same quarter a year earlier, after adjusting for prices. It does not mean every Nigerian's income rose by this amount.</p><a href={q3Gdp.sourceUrl} target="_blank" rel="noopener noreferrer">NBS GDP source ↗</a></article>}
                {octoberCpi && <article><span>Price change · October 2026</span><strong>{valueLabel(octoberCpi.value, octoberCpi.unit)}</strong><p>Headline inflation measures how the overall consumer price index changed from a year earlier. A positive rate means the general price level was still higher; a slower rate would not mean prices had returned to old levels.</p><a href={octoberCpi.sourceUrl} target="_blank" rel="noopener noreferrer">NBS CPI source ↗</a></article>}
+               {octoberFoodInflation && <article><span>Food prices · October 2026 · CBN report</span><strong>{valueLabel(octoberFoodInflation.value, octoberFoodInflation.unit)}</strong><p>Food inflation eased from 19.59% in September, but remained positive. Food prices were still higher than a year earlier; a slower rate does not mean they became cheaper.</p><a href={octoberFoodInflation.sourceUrl} target="_blank" rel="noopener noreferrer">CBN communiqué ↗</a></article>}
+               {octoberCoreInflation && <article><span>Core price pressure · October 2026 · CBN report</span><strong>{valueLabel(octoberCoreInflation.value, octoberCoreInflation.unit)}</strong><p>Core inflation eased from 12.95% in September. It is a separate national price-change measure, not the exact cost of living for any one household.</p><a href={octoberCoreInflation.sourceUrl} target="_blank" rel="noopener noreferrer">CBN communiqué ↗</a></article>}
                {q2Gdp && q3Gdp && <article><span>GDP growth-rate comparison · Q2 to Q3</span><strong>{(q3Gdp.value - q2Gdp.value).toFixed(2)} percentage points</strong><p>Calculated from the two rounded NBS year-on-year rates. This compares annual growth rates in two different quarters; it is not quarter-on-quarter GDP growth.</p></article>}
              </div>
              <p className="national-economy-explainer__caveat">National averages can conceal differences by state, occupation, income and household spending pattern. Use these figures as economic context, not as a personal cost-of-living estimate or proof that public services improved.</p>
