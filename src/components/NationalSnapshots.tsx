@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from 'react';
 type Snapshot = {
   id: string; title: string; value: number; unit: string; valueQualifier?: string; referencePeriod: string;
   measurementType: string; geoLevel: string; geographicCoverage: string; sourceId: string; sourceUpdateDate?: string;
-  sourcePublisher: string; sourceUrl: string; departments: string[]; interpretation: string;
+  sourcePublisher: string; sourceUrl: string; publicationDate?: string; retrievedAt?: string; departments: string[]; interpretation: string;
   limitations: string[];
 };
 type CatalogueSource = { id: string; publisher: string; title: string; url: string; status: string; note: string; departments: string[] };
@@ -81,7 +81,7 @@ export default function NationalSnapshots({ departmentId, compact = false }: { d
                <div className="national-snapshot__top"><span>{item.measurementType}</span><span>{item.geographicCoverage}</span></div>
                <h3>{item.title}</h3>
                <strong className="national-snapshot__value">{valueLabel(item.value, item.unit, item.valueQualifier)}</strong>
-               <p className="national-snapshot__period">Reference period · {item.referencePeriod}{item.sourceUpdateDate ? ' · Source generated ' + item.sourceUpdateDate : ''}</p>
+               <p className="national-snapshot__period">Reference period · {item.referencePeriod}{item.publicationDate ? ' · Published ' + item.publicationDate : ''}{item.retrievedAt ? ' · Retrieved ' + item.retrievedAt : item.sourceUpdateDate ? ' · Source updated ' + item.sourceUpdateDate : ''}</p>
                <p className="national-snapshot__publisher">{item.sourcePublisher}</p>
                <p className="national-snapshot__interpretation">{item.interpretation}</p>
                <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">Original source ↗</a>
