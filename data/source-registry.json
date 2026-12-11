@@ -862,15 +862,15 @@
   "dataType": "Exchange rates, inflation, GDP, financial data, money/credit, reserves, government securities, statistical bulletins and surveys",
   "updateFrequency": "Daily, monthly, quarterly and annual depending on series",
   "licence": "Check CBN publication and data-use terms for each dataset.",
-  "lastChecked": "2026-11-04",
-  "checkedHow": "Official CBN Data & Statistics index and linked Statistics Database / Statistical Bulletins reviewed.",
+  "lastChecked": "2026-12-11",
+  "checkedHow": "Official CBN Data & Statistics index and Monetary Policy Communique No.165 dated 24 November 2026 reviewed; the communiqué reports October 2026 headline, food and core inflation.",
   "limitations": [
    "The index aggregates series with different definitions, units, frequencies and revisions.",
    "National macroeconomic indicators do not describe local household experience or state-level outcomes unless a state series is explicitly published.",
    "Some values may be revised; retain vintage, retrieval date and source table.",
    "CBN inflation, exchange-rate and GDP series should not be treated as direct measures of individual household welfare."
   ],
-  "notes": "Index lists crude oil, exchange rates, GDP, inflation, money and credit, reserves, statistical database, annual/quarterly bulletins, PMI and expectations surveys."
+  "notes": "Index lists crude oil, exchange rates, GDP, inflation, money and credit, reserves, statistical database, annual/quarterly bulletins, PMI and expectations surveys. MPC Communique No.165 is retained as a separately attributed CBN source for October 2026 food and core inflation; it corroborates but does not replace the NBS CPI workbook."
  },
  {
   "id": "worldbank-wdi-population",
