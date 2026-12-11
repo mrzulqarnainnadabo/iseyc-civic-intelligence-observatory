@@ -6,7 +6,7 @@ type Snapshot = {
   id: string; title: string; value: number; unit: string; valueQualifier?: string; referencePeriod: string;
   measurementType: string; geoLevel: string; geographicCoverage: string; sourceId: string; sourceUpdateDate?: string;
   sourcePublisher: string; sourceUrl: string; publicationDate?: string; retrievedAt?: string; departments: string[]; interpretation: string;
-  limitations: string[]; provenanceStatus?: string; provenanceNote?: string;
+  limitations: string[]; provenanceStatus?: string; provenanceNote?: string; sourceArchiveHash?: string; sourceFileHash?: string; extractionNote?: string;
 };
 type CatalogueSource = { id: string; publisher: string; title: string; url: string; status: string; note: string; departments: string[] };
 type ReconciliationNote = { id: string; severity: 'high' | 'medium' | 'low'; title: string; detail: string; action: string };
@@ -88,7 +88,7 @@ export default function NationalSnapshots({ departmentId, compact = false }: { d
                <p className="national-snapshot__period">Reference period · {item.referencePeriod}{item.publicationDate ? ' · Published ' + item.publicationDate : ''}{item.retrievedAt ? ' · Retrieved ' + item.retrievedAt : item.sourceUpdateDate ? ' · Source updated ' + item.sourceUpdateDate : ''}</p>
                <p className="national-snapshot__publisher">{item.sourcePublisher}</p>
                <p className="national-snapshot__interpretation">{item.interpretation}</p>
-               {item.provenanceNote && <p className="national-snapshot__provenance"><strong>Provenance status:</strong> {item.provenanceStatus === 'handoff_recorded_not_independently_recomputed' ? 'Workbook hash and extraction details recorded in handoff; not independently recomputed in this review.' : 'Publisher file independently retrieved.'} {item.provenanceNote}</p>}
+               {item.provenanceNote && <><p className="national-snapshot__provenance"><strong>Provenance status:</strong> {item.provenanceStatus === 'handoff_recorded_not_independently_recomputed' ? 'Archive and workbook hashes are handoff-recorded, not independently recomputed in this review.' : 'Publisher file independently retrieved.'} {item.provenanceNote}</p><details className="national-snapshot__provenance-details"><summary>Recorded ingestion details</summary><p><strong>ZIP archive SHA-256 (handoff):</strong> <code>{item.sourceArchiveHash}</code></p><p><strong>Workbook SHA-256 (handoff):</strong> <code>{item.sourceFileHash}</code></p><p><strong>Extraction reference:</strong> {item.extractionNote}</p></details></>}
                <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">Original source ↗</a>
                <details><summary>Limitations</summary><ul>{item.limitations.map((limit) => <li key={limit}>{limit}</li>)}</ul></details>
              </article>
