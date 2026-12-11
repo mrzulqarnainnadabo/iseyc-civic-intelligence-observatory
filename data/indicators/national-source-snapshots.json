@@ -3064,7 +3064,7 @@
       "severity": "medium",
       "title": "Direct NBS workbook extraction for Q2/Q3 2026 GDP and October 2026 CPI",
       "detail": "Three observations were extracted from original NBS workbooks and retain workbook SHA-256 hashes and worksheet/row references. The Federal Ministry of Finance economic update reports overlapping GDP and headline CPI values; those records must remain separately attributed to the Ministry because their immediate publisher is the Ministry. The full snapshot checkedAt date remains 2026-11-12; these new records were retrieved on 2026-12-11.",
-      "action": "Keep the direct NBS records and Ministry-reported records separately source-attributed. Do not merge them into one observation or imply the full snapshot was revalidated. Re-run the source-snapshot API contract and national snapshot verifier before review."
+      "action": "Keep direct NBS and Ministry-reported records separately attributed. Preserve the 2026-11-12 bundle checkedAt until the other 104 observations are revalidated; refresh this reconciliation note only when source coverage or the underlying workbook extracts change."
     }
   ],
   "limitations": [
