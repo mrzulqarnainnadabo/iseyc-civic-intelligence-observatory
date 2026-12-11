@@ -21,7 +21,8 @@ function validDataset() {
     Number.isFinite(cohd?.nationalAverageNairaPerAdultDay) &&
     food?.items?.length === 42 &&
     food?.zonalPrices?.length === 42 &&
-    food.items.every((item) => Number.isFinite(item.may2026Naira) && Number.isFinite(item.monthOnMonthPct) && Number.isFinite(item.yearOnYearPct));
+    food.items.every((item) => Number.isFinite(item.may2026Naira) && Number.isFinite(item.monthOnMonthPct) && Number.isFinite(item.yearOnYearPct)) &&
+    food.items.every((item) => food.zonalPrices.some((zone) => zone.item === item.item && ['North Central', 'North East', 'North West', 'South East', 'South South', 'South West'].every((key) => Number.isFinite(zone[key]))));
 }
 
 export default function handler(req, res) {
