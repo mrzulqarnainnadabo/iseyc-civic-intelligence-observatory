@@ -28,6 +28,13 @@ assert.ok(cohdCatalogue && cohdCatalogue.status === 'partial', 'NBS CoHD must re
 assert.match(cohdCatalogue.note, /April 2026/);
 assert.match(cohdCatalogue.note, /excludes transport and meal preparation/);
 assert.ok(!data.observations.some((item) => item.sourceId === 'nbs-cost-healthy-diet'), 'do not publish CoHD values before source extraction');
+assert.ok(sourceById.has('nbs-food-price-watch'), 'NBS Selected Food Price Watch source must be registered');
+const foodPriceCatalogue = data.catalogOnlySources.find((item) => item.id === 'nbs-food-price-watch');
+assert.ok(foodPriceCatalogue && foodPriceCatalogue.status === 'partial', 'NBS food-price series must remain partial until workbook extraction');
+assert.match(foodPriceCatalogue.note, /May 2026/);
+assert.match(foodPriceCatalogue.note, /774 LGAs/);
+assert.ok(!data.observations.some((item) => item.sourceId === 'nbs-food-price-watch'), 'do not publish food prices before workbook extraction');
+assert.match(cohdCatalogue.note, /29 June 2026/);
 assert.ok(data.observations.some((item) => item.id === 'cbn-oct-2026-food-inflation-yoy' && item.value === 19.13 && item.sourceId === 'cbn-statistics'), 'food inflation must remain attributed to CBN');
 assert.ok(data.observations.some((item) => item.id === 'cbn-oct-2026-core-inflation-yoy' && item.value === 10.78 && item.sourceId === 'cbn-statistics'), 'core inflation must remain attributed to CBN');
 assert.match(component, /octoberFoodInflation/);
