@@ -2543,6 +2543,163 @@
         "National average hides state, rural/urban, gender, age and income gaps."
       ],
       "sourceType": "official_source"
+    },
+    {
+      "id": "nbs-real-gdp-growth-q2-2026",
+      "title": "Real GDP growth, Q2 2026",
+      "value": 4.43,
+      "unit": "% year-on-year",
+      "referencePeriod": "2026-Q2",
+      "measurementType": "NBS production approach, 2019 constant basic prices",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "nbs-gdp-quarterly",
+      "sourcePublisher": "National Bureau of Statistics, Nigeria",
+      "sourceUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/download/1442",
+      "departments": [
+        "education",
+        "health",
+        "civic"
+      ],
+      "interpretation": "National real GDP year-on-year growth rate at 2019 constant basic prices. Not a measure of household welfare or sub-national performance.",
+      "limitations": [
+        "National aggregate only; no state or LGA breakdown in this observation.",
+        "Production approach estimate; not a direct count of physical output.",
+        "Base year is 2019 constant prices.",
+        "Value extracted from workbook sheet 'real gdp growth rate %', row 63 (label 'GDP at 2019 constant price'), Q2 2026 column."
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-30",
+      "retrievedAt": "2026-12-11",
+      "sourceFileHash": "3366f5a10a988ff6fc5cd3ae7ab258f32185c79bc2a83221f976057984ca1e05",
+      "extractionNote": "Q3_2026_GDP.xlsx · sheet 'real gdp growth rate %' · row 63 · Q2 2026 · raw 4.433717867728126 rounded to 4.43",
+      "provenanceStatus": "handoff_recorded_not_independently_recomputed",
+      "provenanceNote": "The ingestion handoff records the ZIP/workbook hashes and worksheet extraction reference. The original binaries were not independently retrieved or re-hashed during this review; these values remain handoff provenance.",
+      "sourceArchiveHash": "0a52b480a3e30a58ceec692256195fd3149df7979812a31f63a85e6b05c3ae14"
+    },
+    {
+      "id": "nbs-real-gdp-growth-q3-2026",
+      "title": "Real GDP growth, Q3 2026",
+      "value": 4.99,
+      "unit": "% year-on-year",
+      "referencePeriod": "2026-Q3",
+      "measurementType": "NBS production approach, 2019 constant basic prices",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "nbs-gdp-quarterly",
+      "sourcePublisher": "National Bureau of Statistics, Nigeria",
+      "sourceUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/download/1442",
+      "departments": [
+        "education",
+        "health",
+        "civic"
+      ],
+      "interpretation": "National real GDP year-on-year growth rate at 2019 constant basic prices. Not a measure of household welfare or sub-national performance.",
+      "limitations": [
+        "National aggregate only; no state or LGA breakdown in this observation.",
+        "Production approach estimate; not a direct count of physical output.",
+        "Base year is 2019 constant prices.",
+        "Value extracted from workbook sheet 'real gdp growth rate %', row 63 (label 'GDP at 2019 constant price'), Q3 2026 column."
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-30",
+      "retrievedAt": "2026-12-11",
+      "sourceFileHash": "3366f5a10a988ff6fc5cd3ae7ab258f32185c79bc2a83221f976057984ca1e05",
+      "extractionNote": "Q3_2026_GDP.xlsx · sheet 'real gdp growth rate %' · row 63 · Q3 2026 · raw 4.991267794729093 rounded to 4.99",
+      "provenanceStatus": "handoff_recorded_not_independently_recomputed",
+      "provenanceNote": "The ingestion handoff records the ZIP/workbook hashes and worksheet extraction reference. The original binaries were not independently retrieved or re-hashed during this review; these values remain handoff provenance.",
+      "sourceArchiveHash": "0a52b480a3e30a58ceec692256195fd3149df7979812a31f63a85e6b05c3ae14"
+    },
+    {
+      "id": "nbs-cpi-all-items-yoy-2026-10",
+      "title": "Headline CPI, all items, year-on-year",
+      "value": 14.06,
+      "unit": "% year-on-year",
+      "referencePeriod": "2026-10",
+      "measurementType": "NBS Consumer Price Index, base year 2024=100, weight reference 2023",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "nbs-cpi-monthly",
+      "sourcePublisher": "National Bureau of Statistics, Nigeria",
+      "sourceUrl": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/download/1441",
+      "departments": [
+        "education",
+        "health",
+        "civic"
+      ],
+      "interpretation": "National all-items Consumer Price Index year-on-year change for October 2026. Reflects the 2024 rebasing and 2023 weight reference period.",
+      "limitations": [
+        "National headline index; urban/rural and state series exist in the same workbook but are not included in this observation.",
+        "Base year 2024 = 100; weight reference 2023; 934 product varieties under COICOP 2018.",
+        "Not a household-specific inflation rate.",
+        "Value extracted from cpi_1New_October2026.xlsx sheet 'Table1', October 2026 row, Year-on change (%) column for All Items."
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-16",
+      "retrievedAt": "2026-12-11",
+      "sourceFileHash": "01cddfbc75ea943da26a391380f789dc050790cbed8058c2f335bfacc2165e7a",
+      "extractionNote": "cpi_1New_October2026.xlsx · Table1 · October 2026 YoY all-items · raw 14.062537822949821 rounded to 14.06",
+      "provenanceStatus": "handoff_recorded_not_independently_recomputed",
+      "provenanceNote": "The ingestion handoff records the ZIP/workbook hashes and worksheet extraction reference. The original binaries were not independently retrieved or re-hashed during this review; these values remain handoff provenance.",
+      "sourceArchiveHash": "7f0386edaf151d17785895f0f582e1b2fd8992fb03f8b7d2383afa587f375ec7"
+    },
+    {
+      "id": "cbn-oct-2026-food-inflation-yoy",
+      "title": "Food inflation, year-on-year",
+      "value": 19.13,
+      "measurementType": "CBN Monetary Policy Communique No.165 · food inflation",
+      "referencePeriod": "2026-10",
+      "unit": "% year-on-year",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "cbn-statistics",
+      "sourcePublisher": "Central Bank of Nigeria (CBN), Monetary Policy Communique No.165",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "departments": [
+        "education",
+        "health",
+        "civic"
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-24",
+      "retrievedAt": "2026-12-11",
+      "sourceUpdateDate": "2026-11-24",
+      "interpretation": "The CBN's 24 November 2026 communiqué reports October 2026 food inflation at 19.13%, down from 19.59% in September. Food prices were still higher than a year earlier; the annual rate of increase eased.",
+      "limitations": [
+        "National year-on-year rate; it is not a naira food-basket price or a household-specific inflation rate.",
+        "A lower positive annual rate does not mean food prices have fallen back to earlier levels.",
+        "The communiqué is CBN's official reporting of national inflation developments; retain CBN attribution and do not relabel this as a direct NBS workbook extraction.",
+        "This observation does not establish state, LGA, market or household-level food-price conditions."
+      ]
+    },
+    {
+      "id": "cbn-oct-2026-core-inflation-yoy",
+      "title": "Core inflation, year-on-year",
+      "value": 10.78,
+      "measurementType": "CBN Monetary Policy Communique No.165 · core inflation",
+      "referencePeriod": "2026-10",
+      "unit": "% year-on-year",
+      "geoLevel": "national",
+      "geographicCoverage": "Nigeria",
+      "sourceId": "cbn-statistics",
+      "sourcePublisher": "Central Bank of Nigeria (CBN), Monetary Policy Communique No.165",
+      "sourceUrl": "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+      "departments": [
+        "education",
+        "health",
+        "civic"
+      ],
+      "sourceType": "official_source",
+      "publicationDate": "2026-11-24",
+      "retrievedAt": "2026-12-11",
+      "sourceUpdateDate": "2026-11-24",
+      "interpretation": "The CBN's 24 November 2026 communiqué reports October 2026 core inflation at 10.78%, down from 12.95% in September. This is a separate national price-change measure, not a household-specific cost-of-living rate.",
+      "limitations": [
+        "National year-on-year rate; it is not a household-specific inflation rate or a price level.",
+        "Do not substitute core inflation for headline inflation or interpret it as the exact price experience of any household.",
+        "The communiqué is CBN's official reporting of national inflation developments; retain CBN attribution and do not relabel this as a direct NBS workbook extraction.",
+        "This observation does not establish state, LGA or market-level price conditions."
+      ]
     }
   ],
   "catalogOnlySources": [
@@ -2551,12 +2708,35 @@
       "publisher": "National Bureau of Statistics (NBS)",
       "title": "Consumer Price Index and inflation reports catalogue",
       "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
-      "status": "catalogue",
-      "note": "The official catalogue lists the September 2026 CPI report, published 15 October 2026, as a downloadable ZIP with PDF and XLSX tables. The report tables have not yet been extracted and validated into observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
+      "status": "partial",
+      "note": "The official catalogue lists the October 2026 CPI report, published 16 November 2026, as a downloadable ZIP with PDF and XLSX tables. The national all-items year-on-year headline rate (14.06%) is integrated as a source-attributed observation from the October workbook. Urban/rural, state-profile and COICOP detail tables have not been extracted into separate observations. CPI metadata uses a 2024 price base and 2023 weight reference.",
+      "departments": [
+        "education",
+        "health",
+        "civic"
+      ]
+    },
+    {
+      "id": "nbs-cost-healthy-diet",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "title": "Cost of a Healthy Diet (CoHD) — monthly reports and tables",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/146/related-materials",
+      "status": "partial",
+      "note": "The April 2026 NBS CoHD report (published 29 June 2026) and XLSX were retrieved from the official catalogue and independently hashed and extracted. The Observatory now publishes the national average, all 36 states and FCT, six zonal averages, and state urban/rural values. CoHD is a modeled lower-bound cost per adult per day, excluding transport and meal preparation. The workbook does not provide LGA-level estimates. This source remains partial because only the April 2026 release is integrated; it is not a live or current-month price.",
       "departments": [
         "health",
-        "education",
-        "software-technology",
+        "civic"
+      ]
+    },
+    {
+      "id": "nbs-food-price-watch",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "title": "Selected Food Price Watch — monthly commodity prices by state",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/162/related-materials",
+      "status": "partial",
+      "note": "The May 2026 NBS Selected Food Price Watch report and XLSX were retrieved from the official catalogue and independently hashed and extracted. The Observatory now publishes 42 national item-price records and their six geopolitical-zone averages, including month-on-month/year-on-year changes and the report's highest/lowest state summaries. Item labels are preserved because units and package sizes are not uniform. The workbook does not provide a complete public state-by-item or LGA-by-item matrix. This source remains partial because only the May 2026 release is integrated.",
+      "departments": [
+        "health",
         "civic"
       ]
     },
@@ -2974,6 +3154,13 @@
       "title": "Digital access indicators use different denominators and must not be conflated",
       "detail": "NCC's 59.05% broadband penetration is subscription-based and can include multiple subscriptions per person; the World Bank/ITU 41.21% indicator measures individuals who used the internet in the previous three months (2024); NITDA DL4ALL's 5.57% is progress against a 50 million programme target, not national digital literacy prevalence.",
       "action": "Present each measure with its exact definition, denominator and period. Obtain state-level NCC access/quality data and DL4ALL LGA-level verified training records before making state or community comparisons."
+    },
+    {
+      "id": "nbs-gdp-cpi-2026-q3-oct-extraction",
+      "severity": "medium",
+      "title": "Direct NBS workbook extraction for Q2/Q3 2026 GDP and October 2026 CPI",
+      "detail": "Three observations were extracted from original NBS workbooks and retain workbook SHA-256 hashes and worksheet/row references. The Federal Ministry of Finance economic update reports overlapping GDP and headline CPI values; those records must remain separately attributed to the Ministry because their immediate publisher is the Ministry. The full snapshot checkedAt date remains 2026-11-12; these new records were retrieved on 2026-12-11.",
+      "action": "Keep direct NBS and Ministry-reported records separately attributed. Preserve the 2026-11-12 bundle checkedAt until the other 104 observations are revalidated; refresh this reconciliation note only when source coverage or the underlying workbook extracts change."
     }
   ],
   "limitations": [
