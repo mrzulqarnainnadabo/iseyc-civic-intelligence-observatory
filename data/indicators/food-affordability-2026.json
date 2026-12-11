@@ -1105,13 +1105,14 @@
         "South West": 1861.1725187780214
       },
       {
-        "item": "Smoked fish",
+        "item": "Smoked fish (Mackerel)",
         "North Central": 6334.402010315447,
         "North East": 6694.5385486225705,
         "North West": 4825.068519262585,
         "South East": 7415.549870892462,
         "South South": 6767.805291338842,
-        "South West": 6319.2187905046
+        "South West": 6319.2187905046,
+        "sourceItemLabel": "Smoked fish"
       },
       {
         "item": "Sweet potatoes",
