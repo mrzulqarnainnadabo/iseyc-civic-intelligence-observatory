@@ -81,6 +81,15 @@ assert.ok(data.observations.some((item) => item.id === 'budgit-h1-2026-lagos-rev
 assert.ok(data.observations.some((item) => item.id === 'budgit-h1-2026-combined-expenditure-rate' && item.value === 24.4));
 assert.ok(data.observations.some((item) => item.id === 'budgit-h1-2026-education-total' && item.value === 1.049));
 assert.ok(data.observations.some((item) => item.id === 'federal-2026-total-appropriation' && item.value === 68.32));
+const nbsIds = ['nbs-real-gdp-growth-q2-2026', 'nbs-real-gdp-growth-q3-2026', 'nbs-cpi-all-items-yoy-2026-10'];
+for (const id of nbsIds) {
+  const item = data.observations.find((row) => row.id === id);
+  assert.ok(item, 'expected NBS observation: ' + id);
+  assert.equal(item.provenanceStatus, 'handoff_recorded_not_independently_recomputed', id + ' must disclose workbook verification status');
+  assert.match(item.provenanceNote || '', /not independently retrieved and re-hashed/i, id + ' must explain the provenance limitation');
+  assert.match(item.sourceFileHash || '', /^[a-f0-9]{64}$/i, id + ' must retain the recorded workbook hash');
+}
+
 
 const states = coverage.jurisdictions.filter((item) => item.type === 'state');
 const fct = coverage.jurisdictions.filter((item) => item.type === 'fct');
@@ -113,6 +122,7 @@ assert.ok(coverage.comparativeSources.some((item) => item.coverage.includes('35 
 assert.ok(coverage.comparativeSources.some((item) => item.coverage.includes('34 of 36')));
 
 assert.match(api, /validObservation/);
+assert.match(api, /validProvenance/);
 assert.match(api, /validCatalogueSource/);
 assert.match(api, /validReconciliationNote/);
 assert.ok(api.includes('/^\\d{4}-\\d{2}-\\d{2}$/'), 'API must validate ISO dates with a real digit regex');
