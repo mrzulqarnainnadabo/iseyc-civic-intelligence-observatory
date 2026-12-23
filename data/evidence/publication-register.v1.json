@@ -12,13 +12,14 @@
       "PUBLISHED"
     ],
     "rule": "A canonical dataset is publicly served by /api/evidence/canonical-records only when its lifecycle stage is PUBLISHED and an approval entry records reviewer identity, approver identity, approval timestamp, approval decision and published version.",
-    "currentStateNote": "The founder approved the institutional architecture. No individual dataset approval record was supplied with this migration, so every canonical dataset remains VALIDATED and not published on the canonical contract. Legacy public endpoints remain unchanged for compatibility."
+    "currentStateNote": "All canonical datasets remain VALIDATED and not published because no individual dataset approval record was supplied. The former public snapshot, source-snapshot and food-affordability compatibility endpoints have been retired: they return HTTP 410, no-store and no evidence values. Public consumers must use the canonical publication-gated endpoint."
   },
   "datasets": [
     {
       "datasetId": "ndeo-nbs-food-affordability-2026",
       "title": "NBS food affordability: Cost of a Healthy Diet April 2026 and Selected Food Price Watch May 2026",
-      "canonicalPath": "data/indicators/food-affordability-2026.json", "companionPath": "data/indicators/food-affordability-metadata-2026.v1.json",
+      "canonicalPath": "data/indicators/food-affordability-2026.json",
+      "companionPath": "data/indicators/food-affordability-metadata-2026.v1.json",
       "publisher": "National Bureau of Statistics (NBS)",
       "datasetVersion": "2026-05-cohd-apr-2026-v1",
       "referencePeriods": [
@@ -103,18 +104,18 @@
   "legacyEndpoints": [
     {
       "path": "/api/evidence/snapshots",
-      "status": "legacy_compatibility",
-      "note": "Curated 9-record snapshot contract retained for existing consumers; not the canonical publication gate."
+      "status": "retired",
+      "note": "Returns HTTP 410 with Cache-Control: no-store and an empty records array. Use /api/evidence/canonical-records; only PUBLISHED canonical records are returned."
     },
     {
       "path": "/api/evidence/source-snapshots",
-      "status": "legacy_compatibility",
-      "note": "Curated 109-observation snapshot contract retained for compatibility."
+      "status": "retired",
+      "note": "Returns HTTP 410 with Cache-Control: no-store and an empty records array. Use /api/evidence/canonical-records; only PUBLISHED canonical records are returned."
     },
     {
       "path": "/api/evidence/food-affordability",
-      "status": "legacy_compatibility",
-      "note": "Returns the consolidated food dataset for existing UI; canonical publication status is read from /api/evidence/canonical-records."
+      "status": "retired",
+      "note": "Returns HTTP 410 with Cache-Control: no-store and an empty records array. Use /api/evidence/canonical-records; only PUBLISHED canonical records are returned."
     },
     {
       "path": "/api/evidence/observations",
