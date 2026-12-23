@@ -378,11 +378,12 @@ describe("NDEO public product identity and canonical UI boundary", () => {
   });
 });
 
-describe("NDEO document identity regression", () => {
-  it("keeps browser and social titles aligned with the official NDEO name", () => {
-    const html = readFileSync(resolve(process.cwd(), "index.html"), "utf8");
-    expect(html).toContain("<title>Nigeria Development &amp; Evidence Observatory | ISEYC</title>");
-    expect(html).toContain('<meta name="twitter:title" content="Nigeria Development & Evidence Observatory | ISEYC" />');
-    expect(html).not.toContain("National Intelligence Observatory");
+describe("NDEO publication register matches retired public endpoint behaviour", () => {
+  it("does not describe retired public evidence endpoints as compatibility feeds", () => {
+    const register = publicationRegister;
+    const retired = register.legacyEndpoints.filter((entry) => entry.path !== "/api/evidence/observations");
+    expect(retired).toHaveLength(3);
+    expect(retired.every((entry) => entry.status === "retired")).toBe(true);
+    expect(register.policy.currentStateNote).toContain("HTTP 410");
   });
 });
