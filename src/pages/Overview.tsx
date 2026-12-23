@@ -54,39 +54,39 @@ export default function Overview() {
   const latestRecords = records.slice(-6).reverse();
 
   return <>
-    <section className="observatory-hero">
-      <div className="observatory-hero__copy"><span className="observatory-kicker">ISEYC · Nigeria Development & Evidence Observatory</span><span className="observatory-mode">{isDemo ? "Demonstration data" : "Published Civic Mandate feed"}</span><h1>Nigeria</h1><p className="observatory-hero__dek">Understanding public needs. Interpreting evidence. Strengthening accountability.</p><p>Explore public records, national indicators and source material. Every figure keeps its publisher, reference period and limitations attached.</p><div className="observatory-hero__actions"><Link to="/evidence">Explore evidence <span aria-hidden="true">↗</span></Link><Link to="/geography">Open national map</Link></div></div>
-      <div className="observatory-hero__seal" aria-hidden="true"><span>ISEYC</span><strong>Evidence<br/>before<br/>conclusion</strong><i>National observatory</i></div>
+    <section className="NDEO-hero">
+      <div className="NDEO-hero__copy"><span className="NDEO-kicker">ISEYC · NDEO</span><span className="NDEO-mode">{isDemo ? "Demonstration data" : "Published Civic Mandate feed"}</span><h1>Nigeria</h1><p className="NDEO-hero__dek">Understanding public needs. Interpreting evidence. Strengthening accountability.</p><p>Explore public records, national indicators and source material. Every figure keeps its publisher, reference period and limitations attached.</p><div className="NDEO-hero__actions"><Link to="/evidence">Explore evidence <span aria-hidden="true">↗</span></Link><Link to="/geography">Open national map</Link></div></div>
+      <div className="NDEO-hero__seal" aria-hidden="true"><span>ISEYC</span><strong>Evidence<br/>before<br/>conclusion</strong><i>Development evidence</i></div>
     </section>
 
-    <div className="workspace-grid observatory-kpis" aria-label={isDemo ? 'Demonstration coverage' : 'Published civic record coverage'}>
+    <div className="workspace-grid NDEO-kpis" aria-label={isDemo ? 'Demonstration coverage' : 'Published civic record coverage'}>
       <div className="workspace-stat"><span className="workspace-stat__label">{isDemo ? 'Demonstration records' : 'Published records'}</span><strong className="workspace-stat__value">{records.length}</strong><span className="workspace-stat__period">{isDemo ? 'Synthetic test set' : 'Current published feed'}</span></div>
       <div className="workspace-stat"><span className="workspace-stat__label">States represented</span><strong className="workspace-stat__value">{representedStates} <small>/ {states.length}</small></strong><span className="workspace-stat__period">{isDemo ? 'In synthetic test set' : 'In published community feed'}</span></div>
       <div className="workspace-stat"><span className="workspace-stat__label">Live indicator pilots</span><strong className="workspace-stat__value">{indicators.length}</strong><span className="workspace-stat__period">World Bank WDI · national only</span></div>
     </div>
 
-    {isDemo && <p className="observatory-demo-note">Demonstration mode: synthetic records are not real community submissions or national statistics.</p>}
+    {isDemo && <p className="NDEO-demo-note">Demonstration mode: synthetic records are not real community submissions or national statistics.</p>}
 
     <NationalSnapshotGrid />
 
-    <section className="observatory-section" aria-labelledby="indicators-heading">
-      <div className="observatory-section__head"><div><span className="observatory-kicker observatory-kicker--dark">National data</span><h2 id="indicators-heading">Indicators that help explain the picture</h2><p>Source-retrieved series. Values are not ISEYC-produced statistics.</p></div><Link to="/evidence">Evidence library ↗</Link></div>
+    <section className="NDEO-section" aria-labelledby="indicators-heading">
+      <div className="NDEO-section__head"><div><span className="NDEO-kicker NDEO-kicker--dark">National data</span><h2 id="indicators-heading">Indicators that help explain the picture</h2><p>Source-retrieved series. Values are not ISEYC-produced statistics.</p></div><Link to="/evidence">Evidence library ↗</Link></div>
       <div className="sector-filter" role="group" aria-label="Filter indicators by sector">
         <button type="button" className={sector === 'all' ? 'is-active' : ''} aria-pressed={sector === 'all'} onClick={() => setSector('all')}>All indicators</button>
         {SECTORS.filter((item) => indicators.some((indicator) => indicator.sector === item)).map((item) => <button type="button" key={item} className={sector === item ? 'is-active' : ''} aria-pressed={sector === item} onClick={() => setSector(item)}>{SECTOR_LABEL[item]}</button>)}
       </div>
       <div className="indicator-grid">{visibleIndicators.map((indicator) => <IndicatorCard key={indicator.id} indicator={indicator} />)}</div>
-      <p className="observatory-caveat"><strong>Read carefully.</strong> These indicators are national aggregates. They cannot establish differences between states or LGAs, facility-level service quality, programme delivery or causal impact. Missing observations are not zero.</p>
+      <p className="NDEO-caveat"><strong>Read carefully.</strong> These indicators are national aggregates. They cannot establish differences between states or LGAs, facility-level service quality, programme delivery or causal impact. Missing observations are not zero.</p>
     </section>
 
     <NationalSnapshots />
 
-    <section className="observatory-lower-grid">
-      <div className="observatory-panel"><div className="observatory-panel__head"><div><span className="observatory-kicker observatory-kicker--dark">Public voice</span><h2>{isDemo ? 'Demonstration records' : 'Latest published community records'}</h2></div><Link to="/issues">All records →</Link></div>
+    <section className="NDEO-lower-grid">
+      <div className="NDEO-panel"><div className="NDEO-panel__head"><div><span className="NDEO-kicker NDEO-kicker--dark">Public voice</span><h2>{isDemo ? 'Demonstration records' : 'Latest published community records'}</h2></div><Link to="/issues">All records →</Link></div>
         {latestRecords.length === 0 ? <p className="workspace-empty">{isDemo ? "No demonstration records" : "No published records are available in this feed."}</p> : <div className="workspace-records">{latestRecords.map((record) => <Link className="workspace-record" key={record.id} to="/issues"><span><span className="workspace-record__title">{record.title}</span><span className="workspace-record__meta">{states.find((state) => state.id === record.stateId)?.name || record.stateId} · {record.sector ? SECTOR_LABEL[record.sector] : 'Unclassified'} · {isDemo ? 'Demonstration' : 'Published'}</span></span><span className="workspace-record__date">{record.publishedMonth === 'unknown' ? '' : record.publishedMonth}</span></Link>)}</div>}
-        <p className="observatory-small-note">Community submissions are published voices, not a representative survey or prevalence estimate.</p>
+        <p className="NDEO-small-note">Community submissions are published voices, not a representative survey or prevalence estimate.</p>
       </div>
-      <aside className="observatory-panel observatory-panel--dark"><span className="observatory-kicker">Explore the system</span><h2>From a public question to accountable evidence.</h2><div className="observatory-shortcuts"><Link to="/geography"><span>01</span><strong>Places & geography</strong><i>Explore coverage →</i></Link><Link to="/accountability"><span>02</span><strong>Institutional responsibility</strong><i>Trace the mandate →</i></Link><Link to="/briefs"><span>03</span><strong>Evidence briefs</strong><i>Build a draft →</i></Link></div></aside>
+      <aside className="NDEO-panel NDEO-panel--dark"><span className="NDEO-kicker">Explore the system</span><h2>From a public question to accountable evidence.</h2><div className="NDEO-shortcuts"><Link to="/geography"><span>01</span><strong>Places & geography</strong><i>Explore coverage →</i></Link><Link to="/accountability"><span>02</span><strong>Institutional responsibility</strong><i>Trace the mandate →</i></Link><Link to="/briefs"><span>03</span><strong>Evidence briefs</strong><i>Build a draft →</i></Link></div></aside>
     </section>
   </>;
 }
