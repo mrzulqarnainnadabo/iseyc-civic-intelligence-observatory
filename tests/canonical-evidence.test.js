@@ -362,7 +362,8 @@ describe("NDEO public product identity and canonical UI boundary", () => {
     const html = readFileSync(resolve(process.cwd(), "index.html"), "utf8");
     const layout = readFileSync(resolve(process.cwd(), "src/design/layout.tsx"), "utf8");
     const overview = readFileSync(resolve(process.cwd(), "src/pages/Overview.tsx"), "utf8");
-    expect(html).toContain("Nigeria Development & Evidence Observatory");
+    expect(html).toContain("Nigeria Development &amp; Evidence Observatory");
+    expect(html).toContain("https://iseyc-ndeo.vercel.app/");
     expect(layout).toContain("Nigeria Development &amp; Evidence Observatory");
     expect(layout).toContain(">NDEO</a>");
     expect(overview).toContain("ISEYC · Nigeria Development & Evidence Observatory");
