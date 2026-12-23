@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import foodDataset from "../data/indicators/food-affordability-2026.json" with { type: "json" };
 import foodMetadata from "../data/indicators/food-affordability-metadata-2026.v1.json" with { type: "json" };
 import macroDataset from "../data/indicators/ndeo-macro-2026.v1.json" with { type: "json" };
@@ -358,9 +359,9 @@ describe("Legacy evidence endpoint retirement", () => {
 
 describe("NDEO public product identity and canonical UI boundary", () => {
   it("uses the official NDEO name in page metadata and navigation", () => {
-    const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-    const layout = readFileSync(new URL("../src/design/layout.tsx", import.meta.url), "utf8");
-    const overview = readFileSync(new URL("../src/pages/Overview.tsx", import.meta.url), "utf8");
+    const html = readFileSync(resolve(process.cwd(), "index.html"), "utf8");
+    const layout = readFileSync(resolve(process.cwd(), "src/design/layout.tsx"), "utf8");
+    const overview = readFileSync(resolve(process.cwd(), "src/pages/Overview.tsx"), "utf8");
     expect(html).toContain("Nigeria Development & Evidence Observatory");
     expect(layout).toContain("Nigeria Development &amp; Evidence Observatory");
     expect(layout).toContain(">NDEO</a>");
@@ -368,7 +369,7 @@ describe("NDEO public product identity and canonical UI boundary", () => {
   });
 
   it("renders national evidence from the canonical API and never from retired snapshot routes", () => {
-    const component = readFileSync(new URL("../src/components/NationalSnapshots.tsx", import.meta.url), "utf8");
+    const component = readFileSync(resolve(process.cwd(), "src/components/NationalSnapshots.tsx"), "utf8");
     expect(component).toContain("/api/evidence/canonical-records?index=1");
     expect(component).toContain("/api/evidence/canonical-records?dataset=");
     expect(component).not.toContain("/api/evidence/source-snapshots");
