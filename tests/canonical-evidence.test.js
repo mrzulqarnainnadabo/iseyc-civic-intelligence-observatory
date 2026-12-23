@@ -377,3 +377,12 @@ describe("NDEO public product identity and canonical UI boundary", () => {
     expect(component).toContain("No canonical evidence is currently published");
   });
 });
+
+describe("NDEO document identity regression", () => {
+  it("keeps browser and social titles aligned with the official NDEO name", () => {
+    const html = readFileSync(resolve(process.cwd(), "index.html"), "utf8");
+    expect(html).toContain("<title>Nigeria Development &amp; Evidence Observatory | ISEYC</title>");
+    expect(html).toContain('<meta name="twitter:title" content="Nigeria Development & Evidence Observatory | ISEYC" />');
+    expect(html).not.toContain("National Intelligence Observatory");
+  });
+});
