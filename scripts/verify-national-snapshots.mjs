@@ -71,6 +71,9 @@ assert.doesNotMatch(component, /FoodAffordability/);
 assert.ok(data.observations.some((item) => item.id === 'cbn-oct-2026-food-inflation-yoy' && item.value === 19.13 && item.sourceId === 'cbn-statistics'), 'food inflation must remain attributed to CBN');
 assert.ok(data.observations.some((item) => item.id === 'cbn-oct-2026-core-inflation-yoy' && item.value === 10.78 && item.sourceId === 'cbn-statistics'), 'core inflation must remain attributed to CBN');
 assert.match(component, /canonical-records/);
+assert.doesNotMatch(component, /\/api\/evidence\/(?:snapshots|source-snapshots|food-affordability)/, 'public interface must not call retired legacy evidence routes');
+assert.match(component, /NDEO publication register/);
+
 assert.match(component, /No canonical evidence is currently published/);
 assert.doesNotMatch(component, /octoberFoodInflation|octoberCoreInflation|AGORA_METRICS/);
 const softwareEvidence = data.observations.filter((item) => item.departments.includes('software-technology'));
