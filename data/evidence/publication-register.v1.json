@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0.0",
+  "contractVersion": "2.0.0",
+  "title": "NDEO canonical publication register",
+  "policy": {
+    "owner": "Nigeria Development and Evidence Observatory (NDEO)",
+    "lifecycle": [
+      "INGESTED",
+      "VALIDATED",
+      "REVIEWED",
+      "APPROVED",
+      "PUBLISHED"
+    ],
+    "rule": "A canonical dataset is publicly served by /api/evidence/canonical-records only when its lifecycle stage is PUBLISHED and an approval entry records reviewer identity, approver identity, approval timestamp, approval decision and published version.",
+    "currentStateNote": "The founder approved the institutional architecture. No individual dataset approval record was supplied with this migration, so every canonical dataset remains VALIDATED and not published on the canonical contract. Legacy public endpoints remain unchanged for compatibility."
+  },
+  "datasets": [
+    {
+      "datasetId": "ndeo-nbs-food-affordability-2026",
+      "title": "NBS food affordability: Cost of a Healthy Diet April 2026 and Selected Food Price Watch May 2026",
+      "canonicalPath": "data/indicators/food-affordability-2026.json", "companionPath": "data/indicators/food-affordability-metadata-2026.v1.json",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "datasetVersion": "2026-05-cohd-apr-2026-v1",
+      "referencePeriods": [
+        "2026-04",
+        "2026-05"
+      ],
+      "recordCount": 80,
+      "integrityStatus": "independently_hash_recorded",
+      "validationStatus": "passed",
+      "lifecycleStage": "VALIDATED",
+      "publicationStatus": "not_published",
+      "reviewer": null,
+      "approver": null,
+      "approvalTimestamp": null,
+      "approvalDecision": "pending",
+      "publishedVersion": null,
+      "correctionHistory": [],
+      "knownLimitations": [
+        "Highest and lowest state summaries only for food items; no full state-by-item table.",
+        "Abuja raw label mapped explicitly to FCT (Abuja); raw label retained."
+      ],
+      "evidenceVersion": "2026-05-cohd-apr-2026-v1"
+    },
+    {
+      "datasetId": "ndeo-nbs-macro-2026",
+      "title": "NBS national macro: real GDP Q2–Q3 2026 and CPI October–November 2026",
+      "canonicalPath": "data/indicators/ndeo-macro-2026.v1.json",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "datasetVersion": "2026-12-v1",
+      "referencePeriods": [
+        "2026-Q2",
+        "2026-Q3",
+        "2026-10",
+        "2026-11"
+      ],
+      "recordCount": 9,
+      "integrityStatus": "partial_handoff_only",
+      "validationStatus": "passed",
+      "lifecycleStage": "VALIDATED",
+      "publicationStatus": "not_published",
+      "reviewer": null,
+      "approver": null,
+      "approvalTimestamp": null,
+      "approvalDecision": "pending",
+      "publishedVersion": null,
+      "correctionHistory": [],
+      "knownLimitations": [
+        "October and November 2026 CPI are distinct periods.",
+        "November 2026 CPI has no source hash.",
+        "CBN context is separately attributed."
+      ],
+      "evidenceVersion": "2026-12-v1"
+    },
+    {
+      "datasetId": "ndeo-nbs-electricity-2025-q4",
+      "title": "NBS Nigeria Electricity Report Q4 2025 — connections, billed energy and revenue by DISCO",
+      "canonicalPath": "data/indicators/ndeo-electricity-2025-q4.v1.json",
+      "publisher": "National Bureau of Statistics (NBS)",
+      "datasetVersion": "2025-q4-v1",
+      "referencePeriods": [
+        "2025-Q4"
+      ],
+      "recordCount": 12,
+      "integrityStatus": "not_available",
+      "validationStatus": "passed",
+      "lifecycleStage": "VALIDATED",
+      "publicationStatus": "not_published",
+      "reviewer": null,
+      "approver": null,
+      "approvalTimestamp": null,
+      "approvalDecision": "pending",
+      "publishedVersion": null,
+      "correctionHistory": [],
+      "knownLimitations": [
+        "No source hash recorded.",
+        "Operational distribution measure, not an access-to-electricity indicator.",
+        "Aba Power excluded by source."
+      ],
+      "evidenceVersion": "2025-q4-v1"
+    }
+  ],
+  "legacyEndpoints": [
+    {
+      "path": "/api/evidence/snapshots",
+      "status": "legacy_compatibility",
+      "note": "Curated 9-record snapshot contract retained for existing consumers; not the canonical publication gate."
+    },
+    {
+      "path": "/api/evidence/source-snapshots",
+      "status": "legacy_compatibility",
+      "note": "Curated 109-observation snapshot contract retained for compatibility."
+    },
+    {
+      "path": "/api/evidence/food-affordability",
+      "status": "legacy_compatibility",
+      "note": "Returns the consolidated food dataset for existing UI; canonical publication status is read from /api/evidence/canonical-records."
+    },
+    {
+      "path": "/api/evidence/observations",
+      "status": "pilot_gateway",
+      "note": "World Bank WDI pilot indicator gateway; unchanged."
+    }
+  ]
+}

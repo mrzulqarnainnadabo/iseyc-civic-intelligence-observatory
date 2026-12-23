@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iseyc.org/contracts/evidence/canonical-evidence-record.v1.schema.json",
+  "title": "NDEO CanonicalEvidenceRecord v1",
+  "description": "One canonical public evidence record owned by the Nigeria Development and Evidence Observatory. Use explicit null or not_available states when a source does not supply a field. Do not invent values.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "recordId",
+    "datasetId",
+    "datasetVersion",
+    "indicatorId",
+    "title",
+    "publisher",
+    "sourceUrl",
+    "publicationDate",
+    "referencePeriod",
+    "geography",
+    "unit",
+    "value",
+    "disaggregation",
+    "methodology",
+    "retrievedAt",
+    "integrity",
+    "evidenceType",
+    "validation",
+    "limitations",
+    "supersession"
+  ],
+  "properties": {
+    "recordId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "datasetId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "datasetVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "indicatorId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "publicationDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "referencePeriod": {
+      "type": "string",
+      "minLength": 1
+    },
+    "geography": {
+      "type": "object",
+      "required": [
+        "level",
+        "label"
+      ],
+      "properties": {
+        "level": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "disaggregationIncluded": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "disaggregation": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "methodology": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retrievedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "integrity": {
+      "type": "object",
+      "required": [
+        "status",
+        "archiveSha256",
+        "workbookSha256",
+        "note"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "verified_independently_recomputed",
+            "independently_hash_recorded",
+            "handoff_recorded_not_independently_recomputed",
+            "not_available",
+            "verified_hash_recorded"
+          ]
+        },
+        "archiveSha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "workbookSha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "evidenceType": {
+      "enum": [
+        "original_source",
+        "curated_transcription",
+        "derived_calculation",
+        "community_report",
+        "model_interpretation"
+      ]
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "status",
+        "checks"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "not_validated"
+          ]
+        },
+        "checks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "passed",
+              "detail"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "passed": {
+                "type": "boolean"
+              },
+              "detail": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "supersession": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "current",
+            "superseded",
+            "corrected"
+          ]
+        },
+        "supersededBy": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "correctedBy": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "description": "Added only by the publication gate after approval evidence exists.",
+      "properties": {
+        "reviewer": {
+          "type": "string"
+        },
+        "approver": {
+          "type": "string"
+        },
+        "approvalTimestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "approvalDecision": {
+          "type": "string",
+          "const": "approved"
+        }
+      }
+    },
+    "publication": {
+      "type": "object",
+      "description": "Added only by the publication gate after approval evidence exists.",
+      "properties": {
+        "status": {
+          "type": "string",
+          "const": "published"
+        },
+        "publishedVersion": {
+          "type": "string"
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "sourceRecordLocator": {
+      "type": "object"
+    }
+  }
+}

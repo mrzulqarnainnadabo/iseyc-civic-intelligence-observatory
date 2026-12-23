@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iseyc.org/contracts/evidence/publication-register.v1.schema.json",
+  "title": "NDEO publication register v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "contractVersion",
+    "policy",
+    "datasets",
+    "evidenceVersion"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "contractVersion": {
+      "type": "string",
+      "const": "2.0.0"
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "owner",
+        "lifecycle",
+        "rule"
+      ],
+      "properties": {
+        "owner": {
+          "type": "string"
+        },
+        "lifecycle": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "INGESTED",
+              "VALIDATED",
+              "REVIEWED",
+              "APPROVED",
+              "PUBLISHED"
+            ]
+          }
+        },
+        "rule": {
+          "type": "string"
+        },
+        "currentStateNote": {
+          "type": "string"
+        }
+      }
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "datasetId",
+          "title",
+          "canonicalPath",
+          "publisher",
+          "datasetVersion",
+          "recordCount",
+          "lifecycleStage",
+          "publicationStatus",
+          "reviewer",
+          "approver",
+          "approvalTimestamp",
+          "approvalDecision",
+          "evidenceVersion",
+          "publishedVersion",
+          "correctionHistory"
+        ],
+        "properties": {
+          "datasetId": {
+            "type": "string"
+          },
+          "lifecycleStage": {
+            "enum": [
+              "INGESTED",
+              "VALIDATED",
+              "REVIEWED",
+              "APPROVED",
+              "PUBLISHED"
+            ]
+          },
+          "publicationStatus": {
+            "enum": [
+              "not_published",
+              "published"
+            ]
+          },
+          "reviewer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "approver": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "approvalTimestamp": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "approvalDecision": {
+            "enum": [
+              "approved",
+              "rejected",
+              "pending"
+            ]
+          },
+          "evidenceVersion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publishedVersion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "correctionHistory": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "version",
+                "reason",
+                "recordedAt",
+                "recordedBy"
+              ],
+              "properties": {
+                "version": {
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "recordedAt": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "recordedBy": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
