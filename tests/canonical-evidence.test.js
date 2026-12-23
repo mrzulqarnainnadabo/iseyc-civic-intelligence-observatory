@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import foodDataset from "../data/indicators/food-affordability-2026.json" with { type: "json" };
 import foodMetadata from "../data/indicators/food-affordability-metadata-2026.v1.json" with { type: "json" };
