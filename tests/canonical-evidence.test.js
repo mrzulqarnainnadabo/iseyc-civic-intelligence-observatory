@@ -380,7 +380,7 @@ describe("NDEO public product identity and canonical UI boundary", () => {
 
 describe("NDEO publication register matches retired public endpoint behaviour", () => {
   it("does not describe retired public evidence endpoints as compatibility feeds", () => {
-    const register = JSON.parse(readFileSync(new URL("../data/evidence/publication-register.v1.json", import.meta.url), "utf8"));
+    const register = publicationRegister;
     const retired = register.legacyEndpoints.filter((entry) => entry.path !== "/api/evidence/observations");
     expect(retired).toHaveLength(3);
     expect(retired.every((entry) => entry.status === "retired")).toBe(true);
