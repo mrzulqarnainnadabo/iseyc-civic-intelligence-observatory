@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import foodDataset from "../data/indicators/food-affordability-2026.json" with { type: "json" };
 import foodMetadata from "../data/indicators/food-affordability-metadata-2026.v1.json" with { type: "json" };
@@ -375,5 +376,15 @@ describe("NDEO public product identity and canonical UI boundary", () => {
     expect(component).not.toContain("/api/evidence/source-snapshots");
     expect(component).not.toContain("/api/evidence/snapshots");
     expect(component).toContain("No canonical evidence is currently published");
+  });
+});
+
+describe("NDEO publication register matches retired public endpoint behaviour", () => {
+  it("does not describe retired public evidence endpoints as compatibility feeds", () => {
+    const register = JSON.parse(readFileSync(new URL("../data/evidence/publication-register.v1.json", import.meta.url), "utf8"));
+    const retired = register.legacyEndpoints.filter((entry) => entry.path !== "/api/evidence/observations");
+    expect(retired).toHaveLength(3);
+    expect(retired.every((entry) => entry.status === "retired")).toBe(true);
+    expect(register.policy.currentStateNote).toContain("HTTP 410");
   });
 });
