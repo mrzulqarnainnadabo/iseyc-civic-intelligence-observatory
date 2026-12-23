@@ -12,42 +12,22 @@ try {
     isMobile: true,
     hasTouch: true,
   });
-
-  const response = await page.goto(baseUrl, {
-    waitUntil: "networkidle",
-    timeout: 45_000,
-  });
-
+  const response = await page.goto(baseUrl, { waitUntil: "networkidle", timeout: 45_000 });
   if (!response || response.status() >= 500) {
-    throw new Error(\`Homepage did not load successfully: \${response?.status() ?? "no response"}\`);
+    throw new Error("Homepage did not load successfully: " + (response ? response.status() : "no response"));
   }
-
   const title = await page.title();
   if (!title.trim()) throw new Error("Homepage has an empty document title");
-
-  const results = await new AxeBuilder({ page })
-    .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
-    .analyze();
-
+  const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
   console.log(JSON.stringify({
-    url: baseUrl,
-    title,
-    violationCount: results.violations.length,
+    url: baseUrl, title, violationCount: results.violations.length,
     violations: results.violations.map(({ id, impact, help, nodes }) => ({
-      id,
-      impact,
-      help,
-      affectedElements: nodes.length,
+      id, impact, help, affectedElements: nodes.length,
       selectors: nodes.slice(0, 5).map((node) => node.target),
     })),
   }, null, 2));
-
-  const blockers = results.violations.filter(({ impact }) =>
-    impact === "critical" || impact === "serious"
-  );
-  if (blockers.length) {
-    throw new Error(\`Accessibility audit found \${blockers.length} serious/critical violation(s)\`);
-  }
+  const blockers = results.violations.filter(({ impact }) => impact === "critical" || impact === "serious");
+  if (blockers.length) throw new Error("Accessibility audit found " + blockers.length + " serious/critical violation(s)");
 } finally {
   await browser.close();
 }
