@@ -2,26 +2,75 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 
 const data = JSON.parse(fs.readFileSync('data/indicators/national-source-snapshots.json', 'utf8'));
+const foodAffordability = JSON.parse(fs.readFileSync('data/indicators/food-affordability-2026.json', 'utf8'));
 const registry = JSON.parse(fs.readFileSync('data/source-registry.json', 'utf8'));
 const registryCopy = JSON.parse(fs.readFileSync('src/data/source-registry.json', 'utf8'));
 const coverage = JSON.parse(fs.readFileSync('data/indicators/state-budget-source-coverage.v1.json', 'utf8'));
 const api = fs.readFileSync('api/evidence/source-snapshots.js', 'utf8');
+const foodApi = fs.readFileSync('api/evidence/food-affordability.js', 'utf8');
 const existingApi = fs.readFileSync('api/evidence/snapshots.js', 'utf8');
 const overview = fs.readFileSync('src/pages/Overview.tsx', 'utf8');
 const departments = fs.readFileSync('src/pages/Departments.tsx', 'utf8');
 const component = fs.readFileSync('src/components/NationalSnapshots.tsx', 'utf8');
+const foodComponent = fs.readFileSync('src/components/FoodAffordability.tsx', 'utf8');
 
 assert.equal(data.schemaVersion, '1.0.0');
 assert.equal(data.checkedAt, '2026-11-12');
-assert.ok(data.observations.length >= 104, 'source snapshots must cover national, state and sector domains');
-assert.ok(data.catalogOnlySources.length >= 28, 'catalogue must include all current source gaps and partial integrations');
-assert.ok(registry.length >= 105, 'registry must retain current source coverage');
+assert.equal(data.observations.length, 109, 'curated observation inventory must match the reviewed release checkpoint');
+assert.equal(data.catalogOnlySources.length, 30, 'catalogue-only/partial inventory must match the reviewed release checkpoint');
+assert.equal(registry.length, 106, 'registered source inventory must match the reviewed release checkpoint');
 assert.deepEqual(registryCopy, registry, 'source registry copies must remain identical');
 const sourceById = new Map(registry.map((item) => [item.id, item]));
 assert.ok(data.observations.some((item) => item.id === 'nitda-dl4all-target-progress-2026' && item.value === 5.57));
 assert.ok(data.observations.some((item) => item.id === 'ncc-broadband-penetration-sep-2026' && item.value === 59.05));
 assert.ok(data.observations.some((item) => item.id === 'ncc-broadband-subscriptions-sep-2026' && item.value === 128020463));
 assert.ok(data.observations.some((item) => item.id === 'world-bank-nigeria-internet-use-2024' && item.value === 41.21));
+assert.ok(sourceById.has('nbs-cost-healthy-diet'), 'NBS Cost of a Healthy Diet source must be registered');
+const cohdCatalogue = data.catalogOnlySources.find((item) => item.id === 'nbs-cost-healthy-diet');
+assert.ok(cohdCatalogue && cohdCatalogue.status === 'partial', 'NBS CoHD remains partial because only the April 2026 release is integrated');
+assert.match(cohdCatalogue.note, /April 2026/);
+assert.match(cohdCatalogue.note, /(?:excludes|excluding) transport and meal preparation/);
+assert.match(cohdCatalogue.note, /all 36 states and FCT/);
+assert.ok(sourceById.has('nbs-food-price-watch'), 'NBS Selected Food Price Watch source must be registered');
+const foodPriceCatalogue = data.catalogOnlySources.find((item) => item.id === 'nbs-food-price-watch');
+assert.ok(foodPriceCatalogue && foodPriceCatalogue.status === 'partial', 'NBS food-price series remains partial because only the May 2026 release is integrated');
+assert.match(foodPriceCatalogue.note, /May 2026/);
+assert.match(foodPriceCatalogue.note, /LGA-by-item matrix/);
+assert.match(foodPriceCatalogue.note, /42 national item-price records/);
+assert.match(cohdCatalogue.note, /29 June 2026/);
+assert.equal(foodAffordability.schemaVersion, '1.0.0');
+assert.equal(foodAffordability.sources.cohd.referencePeriod, '2026-04');
+assert.equal(foodAffordability.sources.foodPriceWatch.referencePeriod, '2026-05');
+for (const source of [foodAffordability.sources.cohd, foodAffordability.sources.foodPriceWatch]) {
+  assert.match(source.archiveSha256, /^[a-f0-9]{64}$/);
+  assert.match(source.workbookSha256, /^[a-f0-9]{64}$/);
+}
+assert.equal(foodAffordability.cohd.stateAverages.length, 37, 'CoHD must include all 36 states and FCT, excluding the separate national aggregate');
+assert.equal(foodAffordability.cohd.urbanRural.length, 37, 'CoHD urban/rural breakdown must include all 36 states and FCT');
+assert.ok(foodAffordability.cohd.stateAverages.some((item) => item.state === 'Federal Capital Territory'));
+assert.ok(Math.abs(foodAffordability.cohd.nationalAverageNairaPerAdultDay - 1589.4645300175655) < 0.000001);
+assert.equal(foodAffordability.cohd.zonalAverages.length, 6);
+assert.equal(foodAffordability.foodPriceWatch.items.length, 42);
+assert.equal(foodAffordability.foodPriceWatch.zonalPrices.length, 42);
+assert.ok(foodAffordability.foodPriceWatch.items.some((item) => item.item === 'Agric hen eggs,'), 'first published NBS commodity row must not be skipped');
+assert.ok(foodAffordability.foodPriceWatch.items.every((item) => foodAffordability.foodPriceWatch.zonalPrices.some((zone) => zone.item === item.item)), 'every national food item must have a matched six-zone row');
+assert.ok(foodAffordability.foodPriceWatch.zonalPrices.some((item) => item.item === 'Smoked fish (Mackerel)' && item.sourceItemLabel === 'Smoked fish'), 'regional workbook label alias must retain source wording');
+const tomatoes = foodAffordability.foodPriceWatch.items.find((item) => item.item === 'Tomatoes, fresh');
+assert.ok(tomatoes && Math.abs(tomatoes.may2026Naira - 1560.5582277761139) < 0.000001);
+assert.ok(Math.abs(tomatoes.monthOnMonthPct - 32.48408567802964) < 0.000001);
+assert.match(foodApi, /validDataset/);
+assert.match(foodComponent, /foodPriceWatch/);
+assert.match(foodComponent, /stateAverages/);
+assert.match(foodComponent, /LGA-level CoHD estimate is published/);
+assert.match(component, /FoodAffordability/);
+assert.ok(data.observations.some((item) => item.id === 'cbn-oct-2026-food-inflation-yoy' && item.value === 19.13 && item.sourceId === 'cbn-statistics'), 'food inflation must remain attributed to CBN');
+assert.ok(data.observations.some((item) => item.id === 'cbn-oct-2026-core-inflation-yoy' && item.value === 10.78 && item.sourceId === 'cbn-statistics'), 'core inflation must remain attributed to CBN');
+assert.match(component, /octoberFoodInflation/);
+assert.match(component, /octoberCoreInflation/);
+assert.match(component, /Food prices were still higher than a year earlier/);
+assert.match(component, /national-food-affordability/);
+assert.match(component, /Three measures answer three different questions/);
+assert.match(component, /published item label, unit, location and month/);
 const softwareEvidence = data.observations.filter((item) => item.departments.includes('software-technology'));
 const nonTechnologyRows = softwareEvidence.filter((item) => !/digital|technology|software|internet|broadband|telecom|ict|innovation|connectivity|literacy|fibre|fiber/i.test(item.title + ' ' + item.measurementType + ' ' + item.sourcePublisher));
 assert.equal(nonTechnologyRows.length, 0, 'general fiscal indicators must not be labelled Software & Technology evidence');
@@ -81,6 +130,17 @@ assert.ok(data.observations.some((item) => item.id === 'budgit-h1-2026-lagos-rev
 assert.ok(data.observations.some((item) => item.id === 'budgit-h1-2026-combined-expenditure-rate' && item.value === 24.4));
 assert.ok(data.observations.some((item) => item.id === 'budgit-h1-2026-education-total' && item.value === 1.049));
 assert.ok(data.observations.some((item) => item.id === 'federal-2026-total-appropriation' && item.value === 68.32));
+const nbsIds = ['nbs-real-gdp-growth-q2-2026', 'nbs-real-gdp-growth-q3-2026', 'nbs-cpi-all-items-yoy-2026-10'];
+for (const id of nbsIds) {
+  const item = data.observations.find((row) => row.id === id);
+  assert.ok(item, 'expected NBS observation: ' + id);
+  assert.equal(item.provenanceStatus, 'handoff_recorded_not_independently_recomputed', id + ' must disclose workbook verification status');
+  assert.match(item.provenanceNote || '', /not independently retrieved (?:and|or) re-hashed/i, id + ' must explain the provenance limitation');
+  assert.match(item.sourceArchiveHash || '', /^[a-f0-9]{64}$/i, id + ' must retain the recorded ZIP archive hash');
+  assert.match(item.sourceFileHash || '', /^[a-f0-9]{64}$/i, id + ' must retain the recorded workbook hash');
+  assert.ok(item.extractionNote, id + ' must retain its worksheet extraction reference');
+}
+
 
 const states = coverage.jurisdictions.filter((item) => item.type === 'state');
 const fct = coverage.jurisdictions.filter((item) => item.type === 'fct');
@@ -113,6 +173,7 @@ assert.ok(coverage.comparativeSources.some((item) => item.coverage.includes('35 
 assert.ok(coverage.comparativeSources.some((item) => item.coverage.includes('34 of 36')));
 
 assert.match(api, /validObservation/);
+assert.match(api, /validProvenance/);
 assert.match(api, /validCatalogueSource/);
 assert.match(api, /validReconciliationNote/);
 assert.ok(api.includes('/^\\d{4}-\\d{2}-\\d{2}$/'), 'API must validate ISO dates with a real digit regex');

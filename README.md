@@ -50,6 +50,7 @@ Examples for review only: `/#/?demo=1`, `/#/?demo=empty`, `/#/?demo=error`. Remo
 - Published does not mean independently verified.
 - Community reports do not establish prevalence or public opinion.
 - National observations are not state or LGA observations.
+- A recorded source-file hash is not the same as an independently recomputed hash; provenance status must remain visible when source binaries could not be retrieved.
 - A budget allocation is not expenditure; expenditure is not verified delivery.
 - A named office in a submission is not a verified legal responsibility.
 - Empty, unavailable, stale, partial and failed retrieval are different states.
@@ -90,7 +91,7 @@ The source snapshot pack contains dated observations, catalogue-only sources and
 
 ## Current evidence inventory
 
-This feature branch contains 105 registered sources, 104 curated dated observations and 28 catalogue-only or partially integrated sources. The snapshot pack is manually transcribed and source-attributed; it is not a live feed or a complete 36-state dataset. See [state budget source readiness](docs/STATE-BUDGET-SOURCE-READINESS-2026-11.md) for the current state-by-state coverage and limitations.
+This feature branch contains 106 registered sources, 109 curated dated observations and 30 catalogue-only or partially integrated sources. The bundle baseline remains 2026-11-12; later observations retain their own publication and retrieval dates. The three December 2026 NBS additions carry ZIP archive/workbook hashes and extraction references recorded in the ingestion handoff, but those original workbook binaries were not independently retrieved and re-hashed in this review. The snapshot pack is manually transcribed and source-attributed; it is not a live feed or a complete 36-state dataset. The NBS Cost of a Healthy Diet April 2026 workbook and Selected Food Price Watch May 2026 workbook have now been retrieved from the official catalogue, archive/workbook SHA-256 hashes recomputed, and tables extracted. The dedicated food-affordability dataset includes the national CoHD, all 36 states and FCT, six zonal averages, urban/rural CoHD values, 42 national selected-food prices and six-zone comparisons. The sources remain partial because only these two release months are integrated; the food-price workbook does not provide a complete state-by-item or LGA-by-item matrix. Item labels and non-uniform units are preserved. See [state budget source readiness](docs/STATE-BUDGET-SOURCE-READINESS-2026-11.md) for the current state-by-state coverage and limitations.
 
 
 ## Automated quality gates

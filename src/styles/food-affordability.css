@@ -1,0 +1,76 @@
+.food-affordability { margin:24px 0 34px; padding:clamp(16px,2.4vw,24px); border:1px solid #dfe6df; border-radius:12px; background:linear-gradient(145deg,#fbfcfa 0%,#f2f5f1 100%); color:#26372d; }
+.food-affordability__heading { display:flex; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:16px; }
+.food-affordability__kicker { color:#8b6d3a; font-size:9px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+.food-affordability__heading h3 { margin:6px 0 6px; font:650 clamp(19px,2.4vw,27px)/1.15 var(--font); letter-spacing:-.035em; }
+.food-affordability__heading p { max-width:720px; margin:0; color:#68766d; font-size:11px; line-height:1.55; }
+.food-affordability__retrieved { flex:none; color:#758078; font-size:9px; }
+.food-affordability__summary { display:grid; grid-template-columns:1.1fr .8fr 1fr; gap:9px; margin:15px 0; }
+.food-affordability__summary article { min-width:0; padding:14px; border:1px solid #e1e8e1; border-radius:8px; background:#fff; }
+.food-affordability__summary span,.food-affordability__price-main>span { display:block; color:#78847b; font-size:9px; font-weight:750; letter-spacing:.05em; text-transform:uppercase; }
+.food-affordability__summary strong { display:block; margin:7px 0 3px; color:#173e30; font-size:clamp(19px,2.5vw,27px); letter-spacing:-.04em; }
+.food-affordability__summary p { margin:0; color:#778178; font-size:9px; line-height:1.45; }
+.food-affordability__panels { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:12px; align-items:start; }
+.food-affordability__panel { min-width:0; padding:16px; border:1px solid #e0e6df; border-radius:9px; background:#fff; }
+.food-affordability__panel-head { display:flex; align-items:flex-end; justify-content:space-between; gap:10px; }
+.food-affordability__panel-head span { color:#a07a40; font-size:9px; font-weight:800; letter-spacing:.09em; text-transform:uppercase; }
+.food-affordability__panel-head h4 { margin:4px 0 0; color:#26372d; font:650 16px/1.2 var(--font); }
+.food-affordability__panel-head small { color:#89938b; font-size:9px; white-space:nowrap; }
+.food-affordability__definition { margin:10px 0; color:#6d7970; font-size:10px; line-height:1.55; }
+.food-affordability__search { display:grid; gap:5px; margin:12px 0 9px; color:#536257; font-size:10px; font-weight:700; }
+.food-affordability__search input,.food-affordability__search select { width:100%; min-height:38px; padding:8px 10px; border:1px solid #dce4dc; border-radius:6px; background:#fff; color:#26372d; font:inherit; font-weight:500; }
+.food-affordability__table-wrap { max-height:420px; overflow:auto; border:1px solid #edf0ec; border-radius:6px; }
+.food-affordability__table-wrap table { width:100%; border-collapse:collapse; font-size:10px; font-variant-numeric:tabular-nums; }
+.food-affordability__table-wrap th,.food-affordability__table-wrap td { padding:8px 7px; border-bottom:1px solid #edf0ec; text-align:right; white-space:nowrap; }
+.food-affordability__table-wrap thead th { position:sticky; top:0; z-index:1; background:#f2f5f1; color:#68756c; font-size:9px; }
+.food-affordability__table-wrap th:first-child,.food-affordability__table-wrap td:first-child { text-align:left; }
+.food-affordability__table-wrap tbody th { color:#3b4c40; font-weight:650; }
+.food-affordability__table-wrap tbody td { color:#59685e; }
+.food-affordability__table-wrap tbody tr:last-child th,.food-affordability__table-wrap tbody tr:last-child td { border-bottom:0; }
+.food-affordability__empty,.food-affordability__state { padding:12px; color:#738077; font-size:11px; }
+.food-affordability__zones { margin-top:13px; }
+.food-affordability__zones>strong,.food-affordability__zone-prices>strong { display:block; margin-bottom:7px; color:#415247; font-size:10px; }
+.food-affordability__zones>div { display:grid; grid-template-columns:1fr 1fr; gap:5px 12px; }
+.food-affordability__zones span { display:flex; justify-content:space-between; gap:8px; padding:6px 0; border-bottom:1px solid #edf0ec; color:#6e7b71; font-size:9px; }
+.food-affordability__zones span b:last-child { color:#34493b; font-variant-numeric:tabular-nums; }
+.food-affordability__footnote { margin:11px 0 0; color:#7b867e; font-size:9px; line-height:1.55; }
+.food-affordability__price-main { margin:16px 0 10px; padding:14px; border-radius:7px; background:#f3f6f2; }
+.food-affordability__price-main strong { display:block; margin:5px 0 2px; color:#173e30; font-size:clamp(25px,3vw,34px); letter-spacing:-.04em; }
+.food-affordability__price-main p { margin:0; color:#748077; font-size:9px; }
+.food-affordability__price-main i { padding:0 3px; color:#b2b9b3; font-style:normal; }
+.food-affordability__changes { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.food-affordability__changes div { padding:10px; border:1px solid #e9eee8; border-radius:6px; }
+.food-affordability__changes span { display:block; color:#849087; font-size:9px; }
+.food-affordability__changes strong { display:block; margin-top:4px; color:#425248; font-size:18px; font-variant-numeric:tabular-nums; }
+.food-affordability__changes .is-up { color:#9a553c; }
+.food-affordability__changes .is-down { color:#287052; }
+.food-affordability__extremes { display:grid; gap:6px; margin:11px 0; color:#78847b; font-size:9px; }
+.food-affordability__extremes span { display:flex; justify-content:space-between; gap:10px; }
+.food-affordability__extremes b { color:#46564b; text-align:right; font-weight:650; }
+.food-affordability__zone-prices { margin-top:13px; }
+.food-affordability__zone-row { display:grid; grid-template-columns:82px minmax(30px,1fr) auto; align-items:center; gap:7px; margin:8px 0; color:#657369; font-size:9px; }
+.food-affordability__zone-row>div { height:6px; overflow:hidden; border-radius:10px; background:#edf1ed; }
+.food-affordability__zone-row i { display:block; height:100%; border-radius:10px; background:#8ba393; }
+.food-affordability__zone-row>b { color:#3f5145; font-size:9px; font-variant-numeric:tabular-nums; }
+.food-affordability__provenance { margin-top:13px; padding-top:10px; border-top:1px solid #dfe6df; }
+.food-affordability__provenance summary { color:#536358; font-size:10px; font-weight:750; cursor:pointer; }
+.food-affordability__provenance p,.food-affordability__provenance li { color:#718077; font-size:9px; line-height:1.55; }
+.food-affordability__provenance>div { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.food-affordability__provenance article { display:grid; gap:5px; min-width:0; padding:10px; border:1px solid #e0e6df; border-radius:6px; background:#fff; }
+.food-affordability__provenance article b { color:#405146; font-size:10px; }
+.food-affordability__provenance article span { color:#768279; font-size:9px; }
+.food-affordability__provenance article code { overflow-wrap:anywhere; color:#627167; font-size:8px; }
+.food-affordability__provenance a { color:#285844; text-decoration:underline; text-underline-offset:2px; }
+@media(max-width:850px) { .food-affordability__panels { grid-template-columns:1fr; } }
+@media(max-width:560px) {
+ .food-affordability { padding:13px; }
+ .food-affordability__heading { display:block; }
+ .food-affordability__retrieved { display:block; margin-top:8px; }
+ .food-affordability__summary { grid-template-columns:1fr 1fr; }
+ .food-affordability__summary article:first-child { grid-column:1/-1; }
+ .food-affordability__panel { padding:12px; }
+ .food-affordability__panel-head { align-items:flex-start; flex-direction:column; gap:5px; }
+ .food-affordability__zones>div { grid-template-columns:1fr; }
+ .food-affordability__extremes span { align-items:flex-start; flex-direction:column; gap:2px; }
+ .food-affordability__zone-row { grid-template-columns:74px minmax(20px,1fr) auto; gap:5px; }
+ .food-affordability__provenance>div { grid-template-columns:1fr; }
+}
