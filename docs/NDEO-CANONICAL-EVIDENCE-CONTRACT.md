@@ -138,9 +138,7 @@ it is not retargeted or merged by this work.
 - The World Bank WDI pilot gateway `/api/evidence/observations` remains a separate pilot route and is not a substitute for a published canonical dataset.
 - All public evidence consumers must use the canonical endpoint. They must not read repository JSON files or
   the legacy snapshot endpoints as canonical national evidence.
-- Deprecation: the legacy snapshot contracts are documented as compatibility interfaces.
-  They remain until Civic Brain and IDCC finish migration and the founder approves
-  retirement.
+- Retirement: the three former public evidence routes are already retired and return HTTP 410 with no evidence values. Consumer migration must use the canonical publication-gated endpoint.
 
 ## Consumer contract
 
@@ -161,8 +159,7 @@ it is not retargeted or merged by this work.
 2. Source integrity: November 2026 CPI and Q4 2025 electricity have no recorded hashes;
    October 2026 CPI and Q2/Q3 2026 GDP hashes are handoff provenance only. Re-retrieval and
    independent hashing are required before stronger integrity claims.
-3. Observatory legacy endpoints still serve previously published values under their old
-   contracts. Retiring them requires consumer migration and founder approval.
+3. The former snapshot, source-snapshot and food-affordability routes are retired. They return HTTP 410, `Cache-Control: no-store` and no evidence values.
 4. Vercel preview/runtime verification is separate from GitHub Actions. A passing build
    does not prove a deployment exists.
 5. Vercel confirms the canonical NDEO main deployment is READY. A direct unauthenticated browser/API smoke test was not available in this run; deployment readiness is not a substitute for runtime endpoint verification.
