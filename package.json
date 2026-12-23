@@ -1,8 +1,8 @@
 {
-  "name": "iseyc-civic-intelligence-observatory",
+  "name": "iseyc-ndeo",
   "private": true,
   "version": "0.2.1",
-  "description": "ISEYC Civic Intelligence Observatory — public evidence workspace",
+  "description": "ISEYC NDEO — development evidence and public indicators",
   "type": "module",
   "scripts": {
     "dev": "vite",
