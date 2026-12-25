@@ -20,13 +20,14 @@ const Accountability = lazy(() => import('./pages/Accountability'));
 const Briefs = lazy(() => import('./pages/Briefs'));
 const Departments = lazy(() => import('./pages/Departments'));
 import { adapterSearchFromLocation } from './lib/adapter-search';
+import { SeoMetadata } from './lib/seo';
 function AppRoutes() {
   const location = useLocation();
   const searchKey = adapterSearchFromLocation(location.search, location.hash);
   const adapter = useMemo(() => selectAdapter(searchKey), [searchKey]);
   const [lite, setLiteState] = useState(initialLite);
   const setLite = (value: boolean) => { setLiteState(value); persistLite(value); };
-  return <AdapterContext.Provider value={adapter} key={adapter.mode + ':' + adapter.label}>
+  return <><SeoMetadata pathname={location.pathname} /><AdapterContext.Provider value={adapter} key={adapter.mode + ':' + adapter.label}>
     <LiteContext.Provider value={{ lite, setLite }}><DataProvider>
       <Suspense fallback={<div className="app-main__inner"><Loading /></div>}>
         <Routes><Route element={<AppShell />}>
@@ -37,7 +38,7 @@ function AppRoutes() {
         </Route></Routes>
       </Suspense>
     </DataProvider></LiteContext.Provider>
-  </AdapterContext.Provider>;
+  </AdapterContext.Provider></>;
 }
 function App() { return <BrowserRouter><AppRoutes /></BrowserRouter>; }
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);

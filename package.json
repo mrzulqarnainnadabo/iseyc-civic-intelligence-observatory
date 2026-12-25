@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/prerender-seo.mjs && node scripts/verify-seo-prerender.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run && node scripts/verify-community-record-schema.mjs && node scripts/verify-inec-pvc-pilot.mjs && node scripts/verify-national-snapshots.mjs",

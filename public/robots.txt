@@ -1,4 +1,22 @@
+# Public search access for the public Observatory only.
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
 User-agent: *
 Allow: /
+Disallow: /api/
 
-Sitemap: https://iseyc-civic-intelligence-observatory.vercel.app/sitemap.xml
+Sitemap: https://iseyc-ndeo.vercel.app/sitemap.xml
