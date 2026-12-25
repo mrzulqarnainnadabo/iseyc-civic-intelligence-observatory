@@ -14,4 +14,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://iseyc-civic-intelligence-observatory.vercel.app/sitemap.xml
+Sitemap: https://iseyc-ndeo.vercel.app/sitemap.xml
