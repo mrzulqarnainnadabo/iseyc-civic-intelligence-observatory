@@ -34,8 +34,9 @@ function setMeta(attribute: "name" | "property", key: string, content: string) {
 
 export function SeoMetadata({ pathname }: { pathname: string }) {
   useEffect(() => {
-    const metadata = getSeoMetadata(pathname);
-    const canonical = new URL(pathname, window.location.origin).toString();
+    const normalizedPath = pathname.replace(/\\/+$/, "") || "/";
+    const metadata = getSeoMetadata(normalizedPath);
+    const canonical = new URL(normalizedPath, window.location.origin).toString();
     document.title = metadata.title;
     setMeta("name", "description", metadata.description);
     setMeta("name", "robots", metadata.indexable ? "index,follow,max-image-preview:large" : "noindex,follow");
