@@ -34,7 +34,7 @@ function setMeta(attribute: "name" | "property", key: string, content: string) {
 
 export function SeoMetadata({ pathname }: { pathname: string }) {
   useEffect(() => {
-    const normalizedPath = pathname.replace(/\\/+$/, "") || "/";
+    const normalizedPath = pathname.replace(/\/+$/, "") || "/";
     const metadata = getSeoMetadata(normalizedPath);
     const canonical = new URL(normalizedPath, window.location.origin).toString();
     document.title = metadata.title;
