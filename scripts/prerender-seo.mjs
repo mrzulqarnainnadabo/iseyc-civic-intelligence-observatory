@@ -34,7 +34,7 @@ function replaceMeta(html, attribute, key, value) {
 async function main() {
   const template = await readFile(path.join(DIST, "index.html"), "utf8");
   for (const route of ROUTES) {
-    let html = template.replace(/<noscript>[\\s\\S]*?<\\/noscript>/i, "");
+    let html = template.replace(/<noscript>[\s\S]*?<\/noscript>/i, "");
     const canonical = BASE + (route.path === "/" ? "/" : route.path);
     html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(route.title)}</title>`);
     html = replaceMeta(html, "name", "description", route.description);
